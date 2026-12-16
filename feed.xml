@@ -5,7 +5,7 @@
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:17:18 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:08:20 +0900</lastBuildDate>
     <item>
       <title>Honor X90 Pro Maxの予約開始を公式発表</title>
       <description>大容量バッテリーを売りにするXシリーズの新旗艦Honor X90 Pro Maxの予約開始が公式発表され、赤色外観などが公開された。</description>
@@ -89,6 +89,48 @@
       <link>https://pc.watch.impress.co.jp/docs/news/2165261.html</link>
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
       <guid isPermaLink="false">2026-12-17-13</guid>
+    </item>
+    <item>
+      <title>タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委の指導で判明</title>
+      <description>ITmedia：システムのWebサーバで利用していたフレームワークの脆弱性を悪用された。</description>
+      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004102/</link>
+      <pubDate>Thu, 17 Dec 2026 07:41:12 +0900</pubDate>
+      <guid isPermaLink="false">wire-c67fbb36d9af</guid>
+    </item>
+    <item>
+      <title>Google、学校や保護者が検索の「AIモード」をオフ可能に　FTCと10億ドルで和解</title>
+      <description>ITmedia：Googleは、世界のK-12の学校管理者や保護者が、「AIによる概要」「AIモード」「Googleレンズ」を省いたGoogle検索を選べるようにすると発表した。</description>
+      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004101/</link>
+      <pubDate>Thu, 17 Dec 2026 07:28:11 +0900</pubDate>
+      <guid isPermaLink="false">wire-fc93de38f485</guid>
+    </item>
+    <item>
+      <title>腕時計がボイスレコーダーに。文字起こしにも対応するNothingのスマートウォッチが1万2420円</title>
+      <description>ASCII.jp：Nothingのスマートウォッチ「CMF Watch 3 Pro」がAmazonのタイムセール対象。</description>
+      <link>https://ascii.jp/elem/000/004/461/4461287/?rss</link>
+      <pubDate>Thu, 17 Dec 2026 07:10:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-c545525cc90a</guid>
+    </item>
+    <item>
+      <title>【本日から】でっか！ ココイチに肉厚「大きいとんかつ」登場！ 衣サクサク、数量限定</title>
+      <description>ASCII.jp：カレーハウスCoCo壱番屋は本日より数量限定で「手仕込大きいとん勝つカレー」（1837円）を販売します。</description>
+      <link>https://ascii.jp/elem/000/004/461/4461620/?rss</link>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-a587472c51ad</guid>
+    </item>
+    <item>
+      <title>専門書籍や公的資料をAIで横断検索、根拠を確認できるサービス</title>
+      <description>ASCII.jp：株式会社Kaguyaは12月8日、税務・会計実務者向けのAIリサーチサービス「Okina 税務リサーチ」の正式版を公開したと発表した。</description>
+      <link>https://ascii.jp/elem/000/004/461/4461213/?rss</link>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-085fd83bec8f</guid>
+    </item>
+    <item>
+      <title>現場の「手元」を捉え、知見につなぐ。首掛けデバイスが描く技術継承と新たな現場活用</title>
+      <description>ASCII.jp：11月30日に開催された「ASCII STARTUP TechDay 2026」の会場で、首掛けデバイスを開発するFairy Devices株式会社の展示を訪れた。</description>
+      <link>https://ascii.jp/elem/000/004/460/4460787/?rss</link>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-001225234547</guid>
     </item>
   </channel>
 </rss>
