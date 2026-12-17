@@ -1,136 +1,304 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:08:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:08:36 +0900</lastBuildDate>
     <item>
+      
+      
       <title>Honor X90 Pro Maxの予約開始を公式発表</title>
+      
+      
       <description>大容量バッテリーを売りにするXシリーズの新旗艦Honor X90 Pro Maxの予約開始が公式発表され、赤色外観などが公開された。</description>
+      
+      
       <link>https://www.ithome.com/1/042/874.htm</link>
+      
+      
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      
+      
       <guid isPermaLink="false">2026-12-17-01</guid>
+      
+    
     </item>
+    
+    
     <item>
+      
+      
       <title>ASUS ProArt P16／P14の24GBメモリ構成を国内発売</title>
+      
+      
       <description>RTX Spark搭載クリエイターノートASUS ProArt P16／P14に24GBメモリ構成が追加され、P16が54万9,800円、P14が49万9,800円で国内発売された。</description>
+      
+      
       <link>https://www.itmedia.co.jp/pcuser/articles/2612/16/news088.html</link>
+      
+      
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      
+      
       <guid isPermaLink="false">2026-12-17-03</guid>
+      
+    
     </item>
+    
+    
     <item>
+      
+      
       <title>Dasung Paperlike 103C発表、10.3型Kaleido 4採用</title>
+      
+      
       <description>10.3型E Ink Kaleido 4と60Hz高速リフレッシュを採用したカラー電子ペーパーモニターDasung Paperlike 103Cが発表された。</description>
+      
+      
       <link>https://www.notebookcheck.net/Paperlike-103C-brings-color-e-ink-to-10-inch-60-Hz-monitor.1480616.0.html</link>
+      
+      
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      
+      
       <guid isPermaLink="false">2026-12-17-04</guid>
+      
+    
     </item>
+    
+    
     <item>
+      
+      
       <title>Anbernic RG DDS、中国JDで予約開始</title>
+      
+      
       <description>3DS風デュアルスクリーン携帯ゲーム機Anbernic RG DDSの中国JDでの予約が始まり、価格は1,999元からとなった。</description>
+      
+      
       <link>https://newshot.cc/article/20261214/starting-at-1-999-yuan-anbernic-rg-dds-dual-screen-handheld-now-available-for</link>
+      
+      
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      
+      
       <guid isPermaLink="false">2026-12-17-05</guid>
+      
+    
     </item>
+    
+    
     <item>
+      
+      
       <title>MemoMind One中框版が中国で現貨発売、XREAL AURAも大型アップデート</title>
+      
+      
       <description>MemoMind Oneに中框版が加わり中国で2,999元で現貨発売され、3框型が揃ったほか、XREAL AURAの大型ソフトウェアアップデート配信も始まった。</description>
+      
+      
       <link>http://news.17173.com/content/12152026/153448715.shtml</link>
+      
+      
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      
+      
       <guid isPermaLink="false">2026-12-17-06</guid>
+      
+    
     </item>
+    
+    
     <item>
+      
+      
       <title>llama.cpp v1.2.0安定版公開、ggml v1.3.0とVulkan native FP8対応</title>
+      
+      
       <description>llama.cppの安定版v1.2.0がggml v1.3.0と同時公開され、Vulkanでのnative FP8対応やMoEキャッシュ刷新、llama-serverのservice modeなどが入った。</description>
+      
+      
       <link>https://aicoder.com/news/news-20261216-llama-cpp-v1-2-0-ggml-v1-3-0-nemotron-decision-moe-service-mode</link>
+      
+      
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      
+      
       <guid isPermaLink="false">2026-12-17-07</guid>
+      
+    
     </item>
+    
+    
     <item>
+      
+      
       <title>Magnitude CLI 0.3.35公開、16GB GPU向けVRAMプランナ改善</title>
+      
+      
       <description>MoEの重みを階層配置するRust製推論エンジンMagnitude CLI 0.3.35が公開され、16GB GPUで重みをVRAM常駐させやすくするプランナ改善が入った。</description>
+      
+      
       <link>https://rust.dev/news/magnitude-035-rust-inference-resident-gpu-planner</link>
+      
+      
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      
+      
       <guid isPermaLink="false">2026-12-17-08</guid>
+      
+    
     </item>
+    
+    
     <item>
+      
+      
       <title>MSI DRACO EPIC EDITION 40周年限定5製品を国内発表</title>
+      
+      
       <description>MSIが40周年限定のDRACO EPIC EDITIONとしてケースやマザーボード、RTX 5080など5製品を国内発表し、合計価格は91万7,400円となった。</description>
+      
+      
       <link>https://pr-cast.jp/en/releases/8894</link>
+      
+      
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      
+      
       <guid isPermaLink="false">2026-12-17-09</guid>
+      
+    
     </item>
+    
+    
     <item>
+      
+      
       <title>HUAWEI WATCH D3、Makuakeで先行販売開始</title>
+      
+      
       <description>管理医療機器認証の血圧測定に対応するHUAWEI WATCH D3がMakuakeで先行販売を開始し、価格は7万6,780円となった。</description>
+      
+      
       <link>https://k-tai.watch.impress.co.jp/docs/news/2162637.html</link>
+      
+      
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      
+      
       <guid isPermaLink="false">2026-12-17-10</guid>
+      
+    
     </item>
+    
+    
     <item>
+      
+      
       <title>issinスマートリカバリーリングに「リングを探す」機能開始</title>
+      
+      
       <description>issinのスマートリカバリーリング向けアプリで、近づくほどスマホが速く振動する「リングを探す」機能と買い直しサポートが開始された。</description>
+      
+      
       <link>https://news.infoseek.co.jp/article/prtimes_000000131_000103350/</link>
+      
+      
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      
+      
       <guid isPermaLink="false">2026-12-17-11</guid>
+      
+    
     </item>
+    
+    
     <item>
+      
+      
       <title>Portronics Twins Sleep A1がインド発売</title>
+      
+      
       <description>睡眠特化の完全ワイヤレスイヤホンPortronics Twins Sleep A1がインドでRs 1,149で発売され、合計最大30時間再生に対応する。</description>
+      
+      
       <link>https://timesofindia.indiatimes.com/technology/wearables/portronics-twins-sleep-a1-earbuds-and-portronics-doze-smart-eye-relaxer-launched-price-starts-at-rs-1149/articleshow/136788353.cms</link>
+      
+      
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      
+      
       <guid isPermaLink="false">2026-12-17-12</guid>
+      
+    
+    </item>
+    
+    
+    <item>
+      
+      
+      <title>Dell Creator Edition Desktop国内発売、RTX Spark搭載</title>
+      
+      
+      <description>容積1.2Lの筐体にRTX Sparkと128GBユニファイドメモリを搭載したDell Creator Edition Desktopが149万9,900円で国内発売された。</description>
+      
+      
+      <link>https://pc.watch.impress.co.jp/docs/news/2165261.html</link>
+      
+      
+      <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
+      
+      
+      <guid isPermaLink="false">2026-12-17-13</guid>
+      
+    
+    </item>
+    
+    
+    <item>
+      <title>年末年始の旅行や帰省に100GBを持っていこう！ ギガの有効期間は365日、月額料金なしのモバイルWi-Fiが1万2980円</title>
+      <description>ASCII.jp：日本テレメッセージが展開する「インスタントWi-Fi」のモバイルルーター「T8」の100GB付きモデルがAmazonのタイムセール対象。</description>
+      <link>https://ascii.jp/elem/000/004/461/4461356/?rss</link>
+      <pubDate>Thu, 17 Dec 2026 20:30:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-5f4c2edd6cce</guid>
     </item>
     <item>
-      <title>Dell Creator Edition Desktop国内発売、RTX Spark搭載</title>
-      <description>容積1.2Lの筐体にRTX Sparkと128GBユニファイドメモリを搭載したDell Creator Edition Desktopが149万9,900円で国内発売された。</description>
-      <link>https://pc.watch.impress.co.jp/docs/news/2165261.html</link>
-      <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-17-13</guid>
+      <title>【GPS10】PCもモニターも揃えたなら、次は「音」だ！ ゲーム体験を格上げするサウンド機器【紹介製品はすべてプレゼント】</title>
+      <description>ASCII.jp：ゲームの勝敗に直結する「音」の環境、妥協していませんか？ FPSでの足音の把握から、ボイスチャットや配信の音質向上まで、ゲーム体験を劇的に変える厳選ヘッドセット＆マイクなどを一挙紹介します！</description>
+      <link>https://ascii.jp/elem/000/004/460/4460451/?rss</link>
+      <pubDate>Thu, 17 Dec 2026 20:30:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-3ce8e3d547fb</guid>
+    </item>
+    <item>
+      <title>「Apple TV」年末年始のおすすめ10選、話題の映画や完結控えるドラマを紹介</title>
+      <description>ケータイ Watch：Appleは、映像配信サービス「Apple TV」で年末年始の休暇シーズンにおすすめの10作品を紹介している。</description>
+      <link>https://k-tai.watch.impress.co.jp/docs/news/2165839.html</link>
+      <pubDate>Thu, 17 Dec 2026 20:12:20 +0900</pubDate>
+      <guid isPermaLink="false">wire-60039f9f2441</guid>
     </item>
     <item>
       <title>フロント2面ガラスの個性派ケースを採用！ Ryzen 7搭載ゲーミングPCがクリスマス特価</title>
       <description>ASCII.jp：STORMのゲーミングPC「GKB-PSK57X56TiM」は、Ryzen 7とRTX 5060 Ti、32GBメモリーを搭載。</description>
       <link>https://ascii.jp/elem/000/004/461/4461972/?rss</link>
-      <pubDate>Thu, 17 Dec 2026 11:00:00 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 +0900</pubDate>
       <guid isPermaLink="false">wire-10d70ac02f86</guid>
     </item>
     <item>
       <title>晩酌はサン生で決まり ！「サントリー生ビール」24本がAmazonタイムセールでお得</title>
       <description>ASCII.jp：「サントリー生ビール」350ml缶24本セットがAmazonタイムセールに登場。</description>
       <link>https://ascii.jp/elem/000/004/461/4461662/?rss</link>
-      <pubDate>Thu, 17 Dec 2026 11:00:00 GMT</pubDate>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 +0900</pubDate>
       <guid isPermaLink="false">wire-4d4de07b4c9e</guid>
     </item>
     <item>
-      <title>バッファロー、外付けSSD最大6割値下げ　半導体バブルの最中になぜ？</title>
-      <description>ITmedia：バッファローが外付けSSD30製品やカードリーダー・ライター3製品の値下げを発表した、最低でも現行価格から0.9％、最高で60.1％値下げする。</description>
-      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004155/</link>
-      <pubDate>Thu, 17 Dec 2026 10:03:13 GMT</pubDate>
-      <guid isPermaLink="false">wire-8bb80ea65413</guid>
-    </item>
-    <item>
-      <title>約1.4kgの14型ノートPC！ 「mouse B4-I5U01SR-A」は持ち歩き仕事にちょうどいい</title>
-      <description>ASCII.jp：外出先でも効率よく資料をチェックしたい。</description>
-      <link>https://ascii.jp/elem/000/004/461/4461836/?rss</link>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="false">wire-3ad214ff30df</guid>
-    </item>
-    <item>
-      <title>タッチ対応14型で8万円台！ レノボ「IdeaPad Slim 3i Chromebook Plus Gen 8」はブラウザ仕事にピッタリ</title>
-      <description>ASCII.jp：調べものと文書作成をブラウザで済ませる日は、起動の軽さと画面の見やすさが効いてくる。</description>
-      <link>https://ascii.jp/elem/000/004/461/4461833/?rss</link>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="false">wire-adf15e6f121d</guid>
-    </item>
-    <item>
-      <title>レジェンドを超えてエンプレス（女帝）に！ デビュー23周年の花井美理が35th DVDリリース</title>
-      <description>ASCII.jp：語り継がれる伝説のグラドルでありながら、昔と変わらない愛らしさと親しみやすさでファンを魅了する花井美理さんが、35th DVD「エンプレス・ローズ」の発売記念イベントを12月5日、ソフマップAKIBA アミューズメント館で開催した。</description>
-      <link>https://ascii.jp/elem/000/004/460/4460795/?rss</link>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="false">wire-caaade262788</guid>
+      <title>ドコモ、11月の5G SA通信障害は6月にも不具合の兆しか　再発時は1時間以内復旧へ</title>
+      <description>ケータイ Watch：NTTドコモは17日、11月に3度発生した5G SAの通信障害について説明会を開いた。</description>
+      <link>https://k-tai.watch.impress.co.jp/docs/news/2165806.html</link>
+      <pubDate>Thu, 17 Dec 2026 19:31:55 +0900</pubDate>
+      <guid isPermaLink="false">wire-c6792dc8e746</guid>
     </item>
   </channel>
 </rss>
