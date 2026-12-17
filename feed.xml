@@ -1,11 +1,11 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:08:32 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:08:15 +0900</lastBuildDate>
     <item>
       <title>Honor X90 Pro Maxの予約開始を公式発表</title>
       <description>大容量バッテリーを売りにするXシリーズの新旗艦Honor X90 Pro Maxの予約開始が公式発表され、赤色外観などが公開された。</description>
@@ -90,5 +90,47 @@
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
       <guid isPermaLink="false">2026-12-17-13</guid>
     </item>
-    <item><title>JAPANNEXT、USB-C最大90W給電の40型5K2K湾曲モニターを11万9980円で発売</title><description>ASCII.jp：JAPANNEXTは、40型5K2K（5120×2160）の湾曲ウルトラワイドモニター「JN-X5K40」を12月17日に直販価格11万9980円で発売。</description><link>https://ascii.jp/elem/000/004/461/4461715/?rss</link><pubDate>Thu, 17 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-050567e059b5</guid></item><item><title>144Hz・1ms（MPRT）対応、JAPANNEXTの34型ウルトラワイドゲーミングモニター</title><description>ASCII.jp：JAPANNEXTは34型UWQHD（3440×1440）の湾曲ゲーミングモニター「JN-VC34G144UQ-HS」を12月17日に発売。</description><link>https://ascii.jp/elem/000/004/461/4461349/?rss</link><pubDate>Thu, 17 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-d1f9fd16596b</guid></item><item><title>Mini LEDで明暗を細かく制御、JAPANNEXTの65型4Kモニターが12月17日発売</title><description>ASCII.jp：JAPANNEXTは、65型4K IPSモニター「JN-IPSM65U」を12月17日に直販価格17万9800円で発売。</description><link>https://ascii.jp/elem/000/004/461/4461260/?rss</link><pubDate>Thu, 17 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-3dbd966383c4</guid></item><item><title>JAPANNEXT、USBメモリで動画を再生できる60型4Kモニターを10万9800円で発売</title><description>ASCII.jp：JAPANNEXTは、60型4K IPSモニター「JN-IPS60U-M」を12月17日に直販価格10万9800円で発売。</description><link>https://ascii.jp/elem/000/004/461/4461152/?rss</link><pubDate>Thu, 17 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-e4e8f050d3c8</guid></item><item><title>JAPANNEXT、USB-C最大65W給電の29型ウルトラワイドモニターを3万1980円で発売</title><description>ASCII.jp：JAPANNEXTは、29インチ・21:9のウルトラワイドモニター「JN-IPS29WF-C6」を12月17日に発売。</description><link>https://ascii.jp/elem/000/004/461/4461091/?rss</link><pubDate>Thu, 17 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-5779c24c91c4</guid></item><item><title>【奈良博の春日若宮おん祭展Best5】891年の伝統を絵巻と国宝でひも解く！ 今年の恒例展はひと味違う</title><description>ASCII.jp：保延2年（1136）に関白・藤原忠通が始めたとされる春日若宮おん祭は、2026年で891回目を迎えた。</description><link>https://ascii.jp/elem/000/004/460/4460390/?rss</link><pubDate>Thu, 17 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-efba19b982da</guid></item></channel>
+    <item>
+      <title>磁気タイプのQUOカード、2月から順次販売終了 後継「QUOカード プラス」は有効期限に注意</title>
+      <description>ASCII.jp：磁気タイプのQUOカードが2027年2月から順次販売終了となる。3月1日から提供する後継の「QUOカード プラス」は、利用可能店舗が拡大し、アプリにも対応する一方、発行から原則5年間の有効期限が設けられる。</description>
+      <link>https://ascii.jp/elem/000/004/461/4461762/?rss</link>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-0b666dd1c418</guid>
+    </item>
+    <item>
+      <title>赤と黒って最高だよなぁ……！「The Duskbloods」特別モデルのNintendo Switch 2が予約受付中！</title>
+      <description>ASCII.jp：Amazon.co.jpにて、特別デザインをあしらった「Nintendo Switch 2 （日本語・国内専用） The Duskbloods Limited Edition」が予約受付中です。価格は6万2979円で、発売は2027年3月18日予定です。</description>
+      <link>https://ascii.jp/elem/000/004/461/4461665/?rss</link>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-ca262dd6b058</guid>
+    </item>
+    <item>
+      <title>リアルなサッカー体験を手軽に楽しめる！「EA SPORTS FC 27」Switch版が28％オフ</title>
+      <description>ASCII.jp：Amazon.co.jpにて、サッカーゲーム「EA SPORTS FC 27」がセールを実施中。参考価格7600円のところ28％オフの5490円となっています。</description>
+      <link>https://ascii.jp/elem/000/004/461/4461648/?rss</link>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-4272ad526d0b</guid>
+    </item>
+    <item>
+      <title>約1.53kgでRTX 5070！ 「DAIV Z5-I7G70SR-A」は持ち歩けるクリエイティブマシン</title>
+      <description>ASCII.jp：動画や写真の制作を外出先でも止めたくない。そんな人にお勧めしたいのがマウスコンピューターの「DAIV Z5-I7G70SR-A」だ。</description>
+      <link>https://ascii.jp/elem/000/004/461/4461645/?rss</link>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-c152e0e61486</guid>
+    </item>
+    <item>
+      <title>大容量32GBメモリー搭載！ レノボ「ThinkPad T14 Gen 6 ILL」は仕事の相棒にピッタリ</title>
+      <description>ASCII.jp：事務作業から軽めのグラフィック系のタスクまで1台でこなしたい！そんな人にピッタリのマシンが、レノボの「ThinkPad T14 Gen 6 ILL」だ。</description>
+      <link>https://ascii.jp/elem/000/004/461/4461616/?rss</link>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-d976fef82ad9</guid>
+    </item>
+    <item>
+      <title>やさぐれキジトラも70〜90年代の色に染まる。シグマFP2の「RICH」で撮る外猫がたまらない</title>
+      <description>ASCII.jp：シグマのミラーレス「FP2」で猫を撮った第2弾です。RICH、POWDER BLUE、WARM GOLD、CALM、TEAL AND ORANGEとカラーモードを猫の毛色や場面で使い分けて撮影しました。小型軽量でチルトモニターを備え、猫スナップに向いたカメラです。</description>
+      <link>https://ascii.jp/elem/000/004/460/4460612/?rss</link>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-ec0c5e4a2bda</guid>
+    </item>
+  </channel>
 </rss>
