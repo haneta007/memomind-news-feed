@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:08:20 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:08:23 +0900</lastBuildDate>
     <item>
       <title>Honor X90 Pro Maxの予約開始を公式発表</title>
       <description>大容量バッテリーを売りにするXシリーズの新旗艦Honor X90 Pro Maxの予約開始が公式発表され、赤色外観などが公開された。</description>
@@ -90,47 +90,5 @@
       <pubDate>Thu, 17 Dec 2026 06:45:00 +0900</pubDate>
       <guid isPermaLink="false">2026-12-17-13</guid>
     </item>
-    <item>
-      <title>タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委の指導で判明</title>
-      <description>ITmedia：システムのWebサーバで利用していたフレームワークの脆弱性を悪用された。</description>
-      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004102/</link>
-      <pubDate>Thu, 17 Dec 2026 07:41:12 +0900</pubDate>
-      <guid isPermaLink="false">wire-c67fbb36d9af</guid>
-    </item>
-    <item>
-      <title>Google、学校や保護者が検索の「AIモード」をオフ可能に　FTCと10億ドルで和解</title>
-      <description>ITmedia：Googleは、世界のK-12の学校管理者や保護者が、「AIによる概要」「AIモード」「Googleレンズ」を省いたGoogle検索を選べるようにすると発表した。</description>
-      <link>https://www.itmedia.co.jp/news/article/2612/17/2000004101/</link>
-      <pubDate>Thu, 17 Dec 2026 07:28:11 +0900</pubDate>
-      <guid isPermaLink="false">wire-fc93de38f485</guid>
-    </item>
-    <item>
-      <title>腕時計がボイスレコーダーに。文字起こしにも対応するNothingのスマートウォッチが1万2420円</title>
-      <description>ASCII.jp：Nothingのスマートウォッチ「CMF Watch 3 Pro」がAmazonのタイムセール対象。</description>
-      <link>https://ascii.jp/elem/000/004/461/4461287/?rss</link>
-      <pubDate>Thu, 17 Dec 2026 07:10:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-c545525cc90a</guid>
-    </item>
-    <item>
-      <title>【本日から】でっか！ ココイチに肉厚「大きいとんかつ」登場！ 衣サクサク、数量限定</title>
-      <description>ASCII.jp：カレーハウスCoCo壱番屋は本日より数量限定で「手仕込大きいとん勝つカレー」（1837円）を販売します。</description>
-      <link>https://ascii.jp/elem/000/004/461/4461620/?rss</link>
-      <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-a587472c51ad</guid>
-    </item>
-    <item>
-      <title>専門書籍や公的資料をAIで横断検索、根拠を確認できるサービス</title>
-      <description>ASCII.jp：株式会社Kaguyaは12月8日、税務・会計実務者向けのAIリサーチサービス「Okina 税務リサーチ」の正式版を公開したと発表した。</description>
-      <link>https://ascii.jp/elem/000/004/461/4461213/?rss</link>
-      <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-085fd83bec8f</guid>
-    </item>
-    <item>
-      <title>現場の「手元」を捉え、知見につなぐ。首掛けデバイスが描く技術継承と新たな現場活用</title>
-      <description>ASCII.jp：11月30日に開催された「ASCII STARTUP TechDay 2026」の会場で、首掛けデバイスを開発するFairy Devices株式会社の展示を訪れた。</description>
-      <link>https://ascii.jp/elem/000/004/460/4460787/?rss</link>
-      <pubDate>Thu, 17 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-001225234547</guid>
-    </item>
-  </channel>
+    <item><title>GALLERIA、動画編集向けNVIDIA Studio認定PCを3モデル発売　48万9980円から</title><description>ASCII.jp：GALLERIAは動画編集・映像制作向けのNVIDIA Studio認定PCを3モデル発売。GeForce RTX GPUとStudio Driverを標準搭載し、価格は48万9980円から。RTX 5080搭載の「XUC9A-R58-CB」は、メモリ64GBとSSD 2TBを備え、92万9980円。</description><link>https://ascii.jp/elem/000/004/461/4461716/?rss</link><pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate><guid isPermaLink="false">wire-e59a094faeb7</guid></item><item><title>AIはスキルギャップを縮小すると同時に拡大。AI時代に向けた人材育成が重要な要素</title><description>ASCII.jp：AIはサイバーセキュリティスキルのギャップを解消しているわけではありません。AIはそれを変革しつつあります。</description><link>https://ascii.jp/elem/000/004/460/4460477/?rss</link><pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate><guid isPermaLink="false">wire-a35cf6b64306</guid></item><item><title>産業用ラズパイ reComputer R1100 に LTE モジュールを挿して SORACOM につないでみた</title><description>ASCII.jp：産業用ラズパイ reComputer R1100 に LTE モジュールを挿して SORACOM につないでみた</description><link>https://ascii.jp/elem/000/004/461/4461701/?rss</link><pubDate>Thu, 17 Dec 2026 08:30:00 +0900</pubDate><guid isPermaLink="false">wire-e39ef9d78938</guid></item><item><title>忍者ツールズの「忍者ブログ」に不正アクセス、メアドや暗号化パスワード流出</title><description>ITmedia：ログイン用パスワードは暗号化していたが「元のパスワードを割り出されるおそれがある」とし、対象ユーザーのパスワードをリセットした。全ユーザーにパスワードの変更を呼び掛けている。</description><link>https://www.itmedia.co.jp/news/article/2612/17/2000004103/</link><pubDate>Thu, 17 Dec 2026 08:17:01 +0900</pubDate><guid isPermaLink="false">wire-89dc44257a9e</guid></item><item><title>AIは税理士事務所の仕事を奪うのか？　業務システムを自作した税理士の答え</title><description>ITmedia：プログラミング未経験の税理士がAIで記帳システムを自作し、市販の仕訳サービスの契約を縮小した。事務所は今も職員の募集を続ける。税理士事務所で人に残る仕事と、市販SaaSの行方をどう見るか、本人に聞いた。</description><link>https://www.itmedia.co.jp/news/article/2612/17/2000004083/</link><pubDate>Thu, 17 Dec 2026 08:10:00 +0900</pubDate><guid isPermaLink="false">wire-6b5c6d9b7cec</guid></item><item><title>“真のARグラス”の実力は？　アプリ操作から原稿執筆まで「XREAL AURA」を仕事で使ってみた</title><description>ITmedia：グラスと端末のセットで22万9800円。Android XRを載せた初のグラス「XREAL AURA」は、仮想空間に手を伸ばして操作できる“真のARグラス”だ。空間コンピューティングというくらいだから仕事にも使いたい。キーボードをつないで原稿執筆を試し、MacBook Proの拡張ディスプレイとしても試した。さて、どこまで仕事になるのか。</description><link>https://www.itmedia.co.jp/news/article/2612/17/2000004099/</link><pubDate>Thu, 17 Dec 2026 08:00:00 +0900</pubDate><guid isPermaLink="false">wire-06feb2f1cbb3</guid></item></channel>
 </rss>
