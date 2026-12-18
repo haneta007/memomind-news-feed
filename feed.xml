@@ -1,86 +1,94 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>ガジェットニュース by レオパ</title><link>https://github.com/haneta007/memomind-news-feed</link><description>ガジェットニュース by レオパ</description><language>ja</language><lastBuildDate>Fri, 18 Dec 2026 22:08:17 GMT</lastBuildDate><item>
-<title>OPPO Find X10／Find X10 Pro Max 国内販売開始</title>
-<description>OPPOの国内フラッグシップFind X10シリーズが17万9,800円からで販売開始され、8,000mAhバッテリーと約2億画素カメラを搭載する。</description>
-<link>https://orefolder.jp/2026/12/oppo-find-x10-series-on-sale/</link>
-<pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-18-01</guid>
-</item>
-<item>
-<title>TCL TAB A1 NXTPAPER 米国で販売開始</title>
-<description>紙風ディスプレイを採用した11型AndroidタブレットTCL TAB A1 NXTPAPERが米国で249.99ドルで販売開始された。</description>
-<link>https://www.einpresswire.com/article/963112241/tcl-tab-a1-nxtpaper-tablet-now-available-at-barnes-noble-stores-and-online</link>
-<pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-18-02</guid>
-</item>
-<item>
-<title>Acer Extensa 14／15 計4機種 国内発売</title>
-<description>NPU搭載の法人向けノートPC Acer Extensa 14／15計4機種が国内発売され、全機種Windows 11 Proと16GBメモリを搭載する。</description>
-<link>https://www.nikkan.co.jp/releases/view/231564</link>
-<pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-18-03</guid>
-</item>
-<item>
-<title>Panic Playdate 値下げ・再販開始</title>
-<description>クランク付き携帯ゲーム機Panic Playdateが229ドルから199ドルへ値下げされ、同梱ゲームをSeason Zeroに変更して米国で再販開始された。</description>
-<link>https://computing.net/panic-cuts-playdate-price-to-199-and-hands-hardware-to-teenage-engineering/</link>
-<pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-18-05</guid>
-</item>
-<item>
-<title>VITURE Luma Cyber Ultra 国内予約開始</title>
-<description>サイバーパンクコラボのXRグラスVITURE Luma Cyber Ultraが99,880円で国内予約開始され、6DoFトラッキング内蔵とDolby Atmos対応をうたう。</description>
-<link>https://antenna.jp/articles/36769180?utm_source=app</link>
-<pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-18-06</guid>
-</item>
-<item>
-<title>llama.cpp b13435公開、MoEキャッシュ自動調整を追加</title>
-<description>llama.cppがb13435まで進み、MoEキャッシュをメモリとハード情報から自動決定する--moe-cache-fitが追加された。</description>
-<link>https://kettlenews.com/news/2026/12/17/llama-cpp-b13435-adds-moe-cache-fitting-and-revises-memory-estimates</link>
-<pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-18-07</guid>
-</item>
-<item>
-<title>Ollama v0.40.23正式版公開、判断専用モデル3種に対応</title>
-<description>Ollama v0.40.23正式版が公開され、判断専用モデル3種のローカル対応が確定した。</description>
-<link>https://kettlenews.com/news/2026/12/17/ollama-v0-40-23-adds-three-locally-supported-decision-models</link>
-<pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-18-08</guid>
-</item>
-<item>
-<title>ASRock B760 Pro RS/D4 Gen5 WiFi 2機種 ドスパラ限定発売</title>
-<description>DDR4対応ながらPCIe 5.0をうたうASRockのB760マザーボード2機種が19,980円と18,980円でドスパラ限定発売される。</description>
-<link>https://ascii.jp/en/elem/000/004/462/4462056/</link>
-<pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-18-09</guid>
-</item>
-<item>
-<title>GARMIN MARQ Gen 3発表、12月下旬国内発売</title>
-<description>用途別6モデルを揃えたGARMIN MARQ Gen 3が39万6,000円からで発表され、12月下旬から国内発売される。</description>
-<link>https://www.kazi-online.com/articles/garmin_new_smartwatches_marqgen3_2026/</link>
-<pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-18-10</guid>
-</item>
-<item>
-<title>シャープ「LINC Biz health」発表、からだメイト Ring活用</title>
-<description>シャープがウェアラブルで従業員の健康状態を管理する法人向けサービス「LINC Biz health」を発表し、2027年1月下旬に開始する。</description>
-<link>https://www.nikkei.com/article/DGXZQOUF1765P0X11C26A2000000/</link>
-<pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-18-11</guid>
-</item>
-<item>
-<title>EVM EnClips OWS インド発売</title>
-<description>耳に入れないオープンイヤー型イヤホンEVM EnClips OWSがインドでMRP 4,199ルピーで発売された。</description>
-<link>https://www.gadgetsnews101.com/2026/12/17/listen-to-music-without-inserting-anything-into-your-ears-evm-enclips-ows-earbuds-launched-in-india</link>
-<pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-18-12</guid>
-</item>
-<item>
-<title>ASUS ProArt GR1X 量販店・EC展開発表</title>
-<description>RTX Spark搭載の1.1LミニPC ASUS ProArt GR1Xが108万5,220円からで量販店・EC展開が発表され、12月18日に発売される。</description>
-<link>https://prtimes.jp/main/html/rd/p/000001843.000017808.html</link>
-<pubDate>Fri, 18 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-18-13</guid>
-</item>
-<item><title>楽天シンフォニー、ベトナム国有通信グループとオープンRAN試験や経済圏構築で協業へ</title><link>https://k-tai.watch.impress.co.jp/docs/news/2165061.html</link><description>ケータイ Watch: 楽天シンフォニーは15日、ベトナム郵便電気通信グループ（VNPT）と通信事業の変革に向けた協業に関する覚書（MoU）を締結したと発表した。</description><pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate><guid isPermaLink="false">wire-7d0165dd6b4a</guid></item><item><title>AI時代だからこそ面白い、工業用ミシンの世界！</title><link>https://ascii.jp/elem/000/004/461/4461571/?rss</link><description>ASCII.jp: ビーズを縫い付けたり、レーザーで布を切ったり。</description><pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate><guid isPermaLink="false">wire-c18dd2b57f07</guid></item><item><title>レトロゲーム機を彷彿とさせるAYANEOのAndroidゲーム機</title><link>https://pc.watch.impress.co.jp/docs/news/2166090.html</link><description>PC Watch: 天空は12月18日、AYANEO製のAndroid搭載携帯ゲーム機「AYANEO POCKET MICRO 2 国内正規版」の予約を開始した。</description><pubDate>Fri, 18 Dec 2026 21:11:00 GMT</pubDate><guid isPermaLink="false">wire-84dd6c50b93a</guid></item><item><title>明日から雪降る寒さ(&amp;gt;_</title><link>https://pc.watch.impress.co.jp/docs/topic/feature/2166083.html</link><description>PC Watch: 12月も半ばに差し掛かり、デスクワーク中の冷えが本格的に堪える季節になってきた。</description><pubDate>Fri, 18 Dec 2026 21:03:00 GMT</pubDate><guid isPermaLink="false">wire-7bfc0edb4a58</guid></item><item><title>ノートPCの電池劣化を抑える100W充電器、Ankerから登場</title><link>https://pc.watch.impress.co.jp/docs/news/2166067.html</link><description>PC Watch: アンカー・ジャパンは、専用のデスクトップアプリからノートPCの充電上限を設定できる最大100W出力のUSB Type-C充電器「Anker Laptop Charger Pro」を12月25日に発売する。</description><pubDate>Fri, 18 Dec 2026 21:01:00 GMT</pubDate><guid isPermaLink="false">wire-1133d7c96202</guid></item><item><title>グーグル、高速判定特化AI「Gemini Decision 2」提供開始</title><link>https://k-tai.watch.impress.co.jp/docs/news/2165295.html</link><description>ケータイ Watch: 米グーグルは15日（現地時間）、最新の意思決定モデル「Gemini Decision 2」を発表した。</description><pubDate>Fri, 18 Dec 2026 21:00:00 GMT</pubDate><guid isPermaLink="false">wire-da3b71630ad6</guid></item><item><title>パソコンショップSEVEN、ゲーミングPCなど全10商品が最大9万6000円引き　12月19日限定</title><link>https://ascii.jp/elem/000/004/462/4462354/?rss</link><description>ASCII.jp: パソコンショップSEVENは12月19日、全10商品が対象の24時間限定セールを開催。</description><pubDate>Fri, 18 Dec 2026 15:00:00 GMT</pubDate><guid isPermaLink="false">wire-e97e7542f609</guid></item><item><title>本体だけ買うより福袋のほうが安い！ ARグラス「XREAL 1S」が入って5万6780円</title><link>https://ascii.jp/elem/000/004/462/4462050/?rss</link><description>ASCII.jp: XREALのARグラス「XREAL 1S」の初夢福袋がAmazonで販売中。</description><pubDate>Fri, 18 Dec 2026 13:30:00 GMT</pubDate><guid isPermaLink="false">wire-35bd4689eb9d</guid></item><item><title>AIの10年、石山洸氏らが「答え合わせ」　記念番組を公開</title><link>https://ascii.jp/elem/000/004/462/4462511/?rss</link><description>ASCII.jp: MITテクノロジーレビュー［日本版］は、創刊10周年を記念したYouTube番組「Breakthrough—or Not」の配信を開始した。</description><pubDate>Fri, 18 Dec 2026 13:22:58 GMT</pubDate><guid isPermaLink="false">wire-6e36d3a60a8a</guid></item><item><title>「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」　LINEヤフーが告知を修正【更新】</title><link>https://www.itmedia.co.jp/news/article/2612/18/2000004184/</link><description>ITmedia</description><pubDate>Fri, 18 Dec 2026 12:31:04 GMT</pubDate><guid isPermaLink="false">wire-a65837c18b3f</guid></item><item><title>猫舌にもありがたい保温マグ。40～70℃まで1℃刻みで温度を選べるCIOの「MugWarmer Ⅱ」</title><link>https://ascii.jp/elem/000/004/462/4462084/?rss</link><description>ASCII.jp: CIOのカップウォーマー「MugWarmer Ⅱ」がAmazonのタイムセール対象。</description><pubDate>Fri, 18 Dec 2026 12:30:00 GMT</pubDate><guid isPermaLink="false">wire-9b817bc38281</guid></item><item><title>JRPGの金字塔『空の軌跡 the 2nd』が25％オフ 続編『the 3rd』のフルリメイク発表でやらない理由は無くなった</title><link>https://ascii.jp/elem/000/004/462/4462430/?rss</link><description>ASCII.jp: Amazon.co.jpにて、日本ファルコムのRPG『空の軌跡 the 2nd』がセールを実施中。</description><pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate><guid isPermaLink="false">wire-3203305d218f</guid></item></channel></rss>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>ガジェットニュース by レオパ</title>
+    <link>https://github.com/haneta007/memomind-news-feed</link>
+    <description>ガジェットニュース by レオパ</description>
+    <language>ja</language>
+    <lastBuildDate>Sat, 19 Dec 2026 07:16:50 +0900</lastBuildDate>
+    <item>
+      <title>OnePlus Turbo 7／Turbo 7 Proが中国で発表・発売、冷却ファン付きケース同梱</title>
+      <description>9,000〜10,000mAhの大容量電池と最大165HzのOLEDを備えたゲーミング寄りシリーズが中国で発売され、Proには冷却ファン内蔵ケースが同梱される。</description>
+      <link>https://garumax.com/oneplus-turbo-7-pro-announcement</link>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-19-01</guid>
+    </item>
+    <item>
+      <title>aiwa tab WB10-2が法人向けに先行発売</title>
+      <description>10.1型のWindows 11 Proタブレットが法人向けに先行発売され、専用キーボードと組み合わせてノートPC風にも使える。</description>
+      <link>https://www.nikkan.co.jp/releases/view/231568</link>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-19-02</guid>
+    </item>
+    <item>
+      <title>マウスコンピューター G TUNE W5が国内発売</title>
+      <description>約1.58kgの15.3型ゲーミングノートが国内発売され、メモリ増設可能な構成で軽さと拡張性を両立している。</description>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165219.html</link>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-19-03</guid>
+    </item>
+    <item>
+      <title>AYANEO POCKET MICRO 2の国内正規版が発表、2027年1月6日発売</title>
+      <description>小型レトロ携帯ゲーム機の後継モデルが国内正規版として発表され、SoC刷新とバッテリー増量を果たして2027年1月6日に発売される。</description>
+      <link>https://m2.4gamer.net/games/557/G055725/20261218014/</link>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-19-05</guid>
+    </item>
+    <item>
+      <title>INMO GO3と豆包工作（Doubao Work）のAIグラス提携が発表</title>
+      <description>ByteDanceの企業向けオフィスプラットフォームをINMO GO3に統合し、音声で仕事を呼び出せるAIグラスとして2027年1月に正式提供される。</description>
+      <link>https://ainewscove.com/news/19327/</link>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-19-06</guid>
+    </item>
+    <item>
+      <title>llama.cpp b13465が公開、HIP埋め込みコード圧縮をデフォルト化</title>
+      <description>HIPビルドの埋め込みデバイスコード圧縮がデフォルト有効化され埋め込みが約8分の1に縮小したほか、サーバーでのプレフィックスKVキャッシュ再利用も入った。</description>
+      <link>https://oossa.com/en/llama-cpp-shrinks-embedded-gpu-code-about-eightfold-and-keeps-every-kernel</link>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-19-07</guid>
+    </item>
+    <item>
+      <title>Mistral 5 Nano／Flashがオープンウェイトで公開、llama.cppも即日対応</title>
+      <description>総95.2Bと422.1BのMoEモデルがオープンウェイトで公開され、発表から数時間でllama.cpp対応と公式GGUFまで進んだ。</description>
+      <link>https://www.neurosint.com/en/blog/posts/mistral-5-nano-flash.html</link>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-19-08</guid>
+    </item>
+    <item>
+      <title>MSI PRO H610M-S DDR4 IIがパソコン工房限定で発売</title>
+      <description>DDR4対応のMicro-ATXマザーボードが11,980円でパソコン工房限定発売され、3年間の長期保証が付く。</description>
+      <link>https://www.nikkan.co.jp/releases/view/231701</link>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-19-09</guid>
+    </item>
+    <item>
+      <title>Mibro Watch AeroPaceが国内発売</title>
+      <description>約32gのランニング特化スマートウォッチが26,800円で国内発売され、デュアルバンドGNSSと最大2,000ニトのAMOLEDを備える。</description>
+      <link>https://www.nikkan.co.jp/releases/view/231666</link>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-19-10</guid>
+    </item>
+    <item>
+      <title>Ultrahuman Ring PRO「DUNE: PART THREE Edition」が発売</title>
+      <description>映画「デューン 砂の惑星 PART3」とのコラボ限定版スマートリングが通常モデルと同価格で発売された。</description>
+      <link>https://imamura-stg-dot-kiji2-dot-nordot-prod-us.appspot.com/1506226731899241389</link>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-19-11</guid>
+    </item>
+    <item>
+      <title>Edifier WH950NB Proが国内発売</title>
+      <description>デュアルドライバーと適応型ノイズキャンセリング、LDAC対応を備えたワイヤレスヘッドフォンが28,980円で国内発売された。</description>
+      <link>https://topics.smt.docomo.ne.jp/article/av_watch/trend/av_watch-2166097</link>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-19-12</guid>
+    </item>
+    <item>
+      <title>エレコムの半固体モバイルバッテリー DE-C101-10K／EC-C101が発売</title>
+      <description>半固体リチウムイオン電池で発火しにくく、劣化状況を本体表示で確認できる10,000mAhモバイルバッテリーが発売された。</description>
+      <link>https://www.elecom.co.jp/news/new/20261216-03/</link>
+      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-19-13</guid>
+    </item>
+  </channel>
+</rss>
