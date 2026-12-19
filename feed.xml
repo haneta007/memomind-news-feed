@@ -1,94 +1,80 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:08:15 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:17:05 +0900</lastBuildDate>
     <item>
-      <title>OnePlus Turbo 7／Turbo 7 Proが中国で発表・発売、冷却ファン付きケース同梱</title>
-      <description>9,000〜10,000mAhの大容量電池と最大165HzのOLEDを備えたゲーミング寄りシリーズが中国で発売され、Proには冷却ファン内蔵ケースが同梱される。</description>
-      <link>https://garumax.com/oneplus-turbo-7-pro-announcement</link>
-      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-19-01</guid>
+      <title>REDMI Note 18 Pro Max 公式ティザー公開、10,080mAhバッテリー搭載で12月22日発表</title>
+      <description>10,080mAhの金沙江バッテリーを搭載したREDMI Note 18 Pro Maxの公式ティザーが公開され、12月22日の発表会で詳細が明かされる。</description>
+      <link>https://daily-gadget.net/smartphone_tablet/126292/</link>
+      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-20-01</guid>
     </item>
     <item>
-      <title>aiwa tab WB10-2が法人向けに先行発売</title>
-      <description>10.1型のWindows 11 Proタブレットが法人向けに先行発売され、専用キーボードと組み合わせてノートPC風にも使える。</description>
-      <link>https://www.nikkan.co.jp/releases/view/231568</link>
-      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-19-02</guid>
+      <title>Xiaomi REDMI Pad 3 中国発表、2.5K・90Hz画面で1,799元から</title>
+      <description>Xiaomiが11型2.5K・90Hzディスプレイと10,000mAhバッテリーを備えたREDMI Pad 3を中国で1,799元から発表した。</description>
+      <link>https://yasu-suma.jp/redmi-pad-3</link>
+      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-20-02</guid>
     </item>
     <item>
-      <title>マウスコンピューター G TUNE W5が国内発売</title>
-      <description>約1.58kgの15.3型ゲーミングノートが国内発売され、メモリ増設可能な構成で軽さと拡張性を両立している。</description>
-      <link>https://pc.watch.impress.co.jp/docs/news/2165219.html</link>
-      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-19-03</guid>
+      <title>Samsung Googlebook「Origin」14型／16型の認証情報が判明</title>
+      <description>ChromeOS後継とされるSamsungのGooglebook「Origin」14型／16型の認証情報が判明し、プラットフォームの世代交代が進んでいる。</description>
+      <link>https://www.ithome.com/1/044/368.htm</link>
+      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-20-03</guid>
     </item>
     <item>
-      <title>AYANEO POCKET MICRO 2の国内正規版が発表、2027年1月6日発売</title>
-      <description>小型レトロ携帯ゲーム機の後継モデルが国内正規版として発表され、SoC刷新とバッテリー増量を果たして2027年1月6日に発売される。</description>
-      <link>https://m2.4gamer.net/games/557/G055725/20261218014/</link>
-      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-19-05</guid>
+      <title>Anbernic RG 47G1 発売開始、4.7型120Hz画面で$149.99から</title>
+      <description>Anbernicが4.7型4:3・120Hz画面とSnapdragon G1 Gen 2を搭載した縦型携帯ゲーム機RG 47G1を$149.99から発売した。</description>
+      <link>https://brikfall.com/retro_games_blog/view.php/topic/2026-12-191022344b36c</link>
+      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-20-05</guid>
     </item>
     <item>
-      <title>INMO GO3と豆包工作（Doubao Work）のAIグラス提携が発表</title>
-      <description>ByteDanceの企業向けオフィスプラットフォームをINMO GO3に統合し、音声で仕事を呼び出せるAIグラスとして2027年1月に正式提供される。</description>
-      <link>https://ainewscove.com/news/19327/</link>
-      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-19-06</guid>
+      <title>llama.cpp b13506公開、Vulkan FAスクラッチバッファ拡張など</title>
+      <description>llama.cppがb13506まで進み、VulkanバックエンドのFAスクラッチバッファ拡張やMeta Muse Glimmer 1.5の視覚・動画対応が入った。</description>
+      <link>https://oossa.com/en/llama-cpp-makes-vulkan-s-scratch-buffer-grow-in-larger-steps</link>
+      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-20-07</guid>
     </item>
     <item>
-      <title>llama.cpp b13465が公開、HIP埋め込みコード圧縮をデフォルト化</title>
-      <description>HIPビルドの埋め込みデバイスコード圧縮がデフォルト有効化され埋め込みが約8分の1に縮小したほか、サーバーでのプレフィックスKVキャッシュ再利用も入った。</description>
-      <link>https://oossa.com/en/llama-cpp-shrinks-embedded-gpu-code-about-eightfold-and-keeps-every-kernel</link>
-      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-19-07</guid>
+      <title>Meta Muse Glimmer 1.5 オープンウェイト公開、約30B denseでApache 2.0</title>
+      <description>Metaが約30BのdenseマルチモーダルモデルMuse Glimmer 1.5をApache 2.0で公開し、専用推論エンジンもOSS化した。</description>
+      <link>https://www.etvbharat.com/en/technology/meta-muse-glimmer-1-5-advanced-agentic-ai-consumer-hardware-enn26121901611</link>
+      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-20-08</guid>
     </item>
     <item>
-      <title>Mistral 5 Nano／Flashがオープンウェイトで公開、llama.cppも即日対応</title>
-      <description>総95.2Bと422.1BのMoEモデルがオープンウェイトで公開され、発表から数時間でllama.cpp対応と公式GGUFまで進んだ。</description>
-      <link>https://www.neurosint.com/en/blog/posts/mistral-5-nano-flash.html</link>
-      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-19-08</guid>
+      <title>Crowxis Radeon RX 9050ロープロ版とATX 3.1電源を国内発表</title>
+      <description>CFD販売の新ブランドCrowxisがRadeon RX 9050ロープロ版GPUとATX 3.1対応電源を国内発表し、12月25日に発売する。</description>
+      <link>https://mantan-web.jp/prtimes/article/20261218prt00m200001251a.html</link>
+      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-20-09</guid>
     </item>
     <item>
-      <title>MSI PRO H610M-S DDR4 IIがパソコン工房限定で発売</title>
-      <description>DDR4対応のMicro-ATXマザーボードが11,980円でパソコン工房限定発売され、3年間の長期保証が付く。</description>
-      <link>https://www.nikkan.co.jp/releases/view/231701</link>
-      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-19-09</guid>
+      <title>Oura「2026 Year in Review」公開、アプリ内で提供開始</title>
+      <description>Ouraが2026年の睡眠・活動などを振り返る「2026 Year in Review」を発表し、12月18日からアプリ内で提供を開始した。</description>
+      <link>https://ouraring.com/blog/2026-year-in-review/</link>
+      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-20-11</guid>
     </item>
     <item>
-      <title>Mibro Watch AeroPaceが国内発売</title>
-      <description>約32gのランニング特化スマートウォッチが26,800円で国内発売され、デュアルバンドGNSSと最大2,000ニトのAMOLEDを備える。</description>
-      <link>https://www.nikkan.co.jp/releases/view/231666</link>
-      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-19-10</guid>
+      <title>Samsung Galaxy Buds Active／Galaxy StudioがBluetooth SIG認証に掲載</title>
+      <description>Samsungの未発表製品Galaxy Buds ActiveとGalaxy StudioがBluetooth SIG認証に掲載され、発売に向けた準備が進んでいる。</description>
+      <link>https://www.sammobile.com/news/galaxy-buds-active-galaxy-studio-clear-another-hurdle-launch/</link>
+      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-20-12</guid>
     </item>
     <item>
-      <title>Ultrahuman Ring PRO「DUNE: PART THREE Edition」が発売</title>
-      <description>映画「デューン 砂の惑星 PART3」とのコラボ限定版スマートリングが通常モデルと同価格で発売された。</description>
-      <link>https://imamura-stg-dot-kiji2-dot-nordot-prod-us.appspot.com/1506226731899241389</link>
-      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-19-11</guid>
+      <title>Anker Laptop Charger Pro発表、充電上限管理対応で8,990円</title>
+      <description>Anker Japanが充電上限を設定できるLaptop Charger Proを8,990円で発表し、12月25日に発売する。</description>
+      <link>https://corp.ankerjapan.com/news/664</link>
+      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-20-13</guid>
     </item>
-    <item>
-      <title>Edifier WH950NB Proが国内発売</title>
-      <description>デュアルドライバーと適応型ノイズキャンセリング、LDAC対応を備えたワイヤレスヘッドフォンが28,980円で国内発売された。</description>
-      <link>https://topics.smt.docomo.ne.jp/article/av_watch/trend/av_watch-2166097</link>
-      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-19-12</guid>
-    </item>
-    <item>
-      <title>エレコムの半固体モバイルバッテリー DE-C101-10K／EC-C101が発売</title>
-      <description>半固体リチウムイオン電池で発火しにくく、劣化状況を本体表示で確認できる10,000mAhモバイルバッテリーが発売された。</description>
-      <link>https://www.elecom.co.jp/news/new/20261216-03/</link>
-      <pubDate>Sat, 19 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-19-13</guid>
-    </item>
-    <item><title>Apple Intelligence、中国でついに提供開始 Siriはアリババの「Qwen」と連携</title><description>ASCII.jp：Appleは中国本土でApple Intelligenceの提供を開始した。</description><link>https://ascii.jp/elem/000/004/462/4462554/?rss</link><pubDate>Sun, 20 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-fccb67cb32ef</guid></item><item><title>Meta「Muse」が日本で音声会話に対応。表情が変化するアバターもかわいい</title><description>ASCII.jp：Metaは12月18日、AIエージェント「Muse」のボイスモードを日本で提供開始した。</description><link>https://ascii.jp/elem/000/004/462/4462551/?rss</link><pubDate>Sun, 20 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-3467b5c42aed</guid></item><item><title>RTX 5090搭載PCが22万3000円引き、パソコンショップSEVENの12月20日セール</title><description>ASCII.jp：パソコンショップSEVENは12月20日、ゲーミングPCなど全10商品を送料無料で販売する24時間限定セールを開催。</description><link>https://ascii.jp/elem/000/004/462/4462355/?rss</link><pubDate>Sun, 20 Dec 2026 00:00:00 +0900</pubDate><guid isPermaLink="false">wire-79545bac2dec</guid></item><item><title>年末年始は配合三昧。Switch 2の「ダービースタリオン２」が12％オフ</title><description>ASCII.jp：Nintendo Switch 2用ソフト「ダービースタリオン２」がAmazonで割引対象。</description><link>https://ascii.jp/elem/000/004/461/4461979/?rss</link><pubDate>Sat, 19 Dec 2026 21:30:00 +0900</pubDate><guid isPermaLink="false">wire-d1535a7fe739</guid></item><item><title>約899gで気軽に持ち歩ける！ 12.5型「VAIO SX12」が最大3万5000円オフ</title><description>ASCII.jp：約899gの軽量ボディに12.5型ディスプレーを搭載したVAIO SX12。</description><link>https://ascii.jp/elem/000/004/462/4462353/?rss</link><pubDate>Sat, 19 Dec 2026 20:00:00 +0900</pubDate><guid isPermaLink="false">wire-d54d5dba3455</guid></item><item><title>配線まで美しく見せるブラック×ゴールド！ Ryzen 7 9700X＋RTX 5060搭載で性能も抜かりなし</title><description>ASCII.jp：STORMの「GKG-PSK97X56」は、ブラック×ゴールドのデザインが特徴のゲーミングPC。</description><link>https://ascii.jp/elem/000/004/461/4461978/?rss</link><pubDate>Sat, 19 Dec 2026 20:00:00 +0900</pubDate><guid isPermaLink="false">wire-e12c3058a9fc</guid></item><item><title>前作を超える「大人の咲ちぃ」に大満足！ 緒方 咲がファンの度肝を抜く3rd写真集を発売</title><description>ASCII.jp：2026年はグラビア活動だけでなく、レースアンバサダーユニット「MODS RACING GIRLS」のメンバーとしても活躍した緒方 咲（おがた・さき）さんが、3rd写真集「ぜんぶキミのせいの発売記念イベントを11月14日、秋葉原の書泉ブックタワーで開催した。</description><link>https://ascii.jp/elem/000/004/462/4462505/?rss</link><pubDate>Sat, 19 Dec 2026 19:00:00 +0900</pubDate><guid isPermaLink="false">wire-65c735013b25</guid></item><item><title>1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし</title><description>ITmedia：「1Password」を手掛けるAgileBitsは、11月の不正アクセスに関する調査結果を公表した。</description><link>https://www.itmedia.co.jp/news/article/2612/19/2000004207/</link><pubDate>Sat, 19 Dec 2026 18:56:09 +0900</pubDate><guid isPermaLink="false">wire-0bd52de74c1d</guid></item><item><title>OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用</title><description>ITmedia：OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。</description><link>https://www.itmedia.co.jp/news/article/2612/19/2000004206/</link><pubDate>Sat, 19 Dec 2026 18:13:57 +0900</pubDate><guid isPermaLink="false">wire-d68c82d56e0c</guid></item><item><title>【GPS10】一日中、秋葉原でガジェットにひたれる幸せ。アスキー主催イベントは大成功！</title><description>ASCII.jp：アスキーが本日、秋葉原で開催した「TOKYO Gaming-PC STREET 10 in LIFORK AKIHABARA II」は、今回も大盛況のうちに終了しました。</description><link>https://ascii.jp/elem/000/004/462/4462550/?rss</link><pubDate>Sat, 19 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-88b79a7e2d2b</guid></item><item><title>8000円台のイヤホンがここまで優秀だと、ちょっと困っちゃうね──HUAWEI FreeBuds SE 5 MAX</title><description>ASCII.jp：8580円の「HUAWEI FreeBuds SE 5 MAX」をレビューします。</description><link>https://ascii.jp/elem/000/004/462/4462104/?rss</link><pubDate>Sat, 19 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-7c01faa0c3c7</guid></item><item><title>ノジマ、モバイル会員のメアドなど最大1848万件漏えい　社内のデータ分析用システムに不正アクセス</title><description>ITmedia：メールアドレス、生年月日、性別、郵便番号、町域レベルの住所、ノジマモバイル会員ポイントカード番号が漏えいした。</description><link>https://www.itmedia.co.jp/news/article/2612/19/2000004205/</link><pubDate>Sat, 19 Dec 2026 17:02:16 +0900</pubDate><guid isPermaLink="false">wire-28709a5d289a</guid></item></channel>
+  </channel>
 </rss>
