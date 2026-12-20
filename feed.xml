@@ -5,7 +5,7 @@
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:08:14 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:08:33 +0900</lastBuildDate>
     <item>
       <title>REDMI Note 18 Pro Max 公式ティザー公開、10,080mAhバッテリー搭載で12月22日発表</title>
       <description>10,080mAhの金沙江バッテリーを搭載したREDMI Note 18 Pro Maxの公式ティザーが公開され、12月22日の発表会で詳細が明かされる。</description>
@@ -75,6 +75,13 @@
       <link>https://corp.ankerjapan.com/news/664</link>
       <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
       <guid isPermaLink="false">2026-12-20-13</guid>
+    </item>
+    <item>
+      <title>名画500点を気分に合わせて飾り替え。SwitchBotのコードレス電子ペーパー額縁「AI アート キャンバス2」が予約受付中</title>
+      <description>ASCII.jp：SwitchBotの「AI アート キャンバス2」（13.3型）がAmazonで予約受付中。</description>
+      <link>https://ascii.jp/elem/000/004/461/4461942/?rss</link>
+      <pubDate>Sun, 20 Dec 2026 21:30:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-611255d72045</guid>
     </item>
     <item>
       <title>20万円以下で買えるゲーミングPC！ RTX 5060 Ti＋Ryzen 7 5700X搭載、白いケースも魅力</title>
@@ -152,13 +159,6 @@
       <link>https://ascii.jp/elem/000/004/462/4462601/?rss</link>
       <pubDate>Sun, 20 Dec 2026 16:00:00 +0900</pubDate>
       <guid isPermaLink="false">wire-28d17c525b9a</guid>
-    </item>
-    <item>
-      <title>Core Ultra 5搭載で24万円台！ FMVの14.0型モバイルノート「FMV WU2-L3」</title>
-      <description>ASCII.jp：FMVパソコン通販サイト「FMV Store」では、複数のモデルを対象にセールを開催中。</description>
-      <link>https://ascii.jp/elem/000/004/462/4462582/?rss</link>
-      <pubDate>Sun, 20 Dec 2026 16:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-35526eea1187</guid>
     </item>
   </channel>
 </rss>
