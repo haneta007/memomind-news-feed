@@ -1,80 +1,87 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 22:08:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:17:17 +0900</lastBuildDate>
     <item>
-      <title>REDMI Note 18 Pro Max 公式ティザー公開、10,080mAhバッテリー搭載で12月22日発表</title>
-      <description>10,080mAhの金沙江バッテリーを搭載したREDMI Note 18 Pro Maxの公式ティザーが公開され、12月22日の発表会で詳細が明かされる。</description>
-      <link>https://daily-gadget.net/smartphone_tablet/126292/</link>
-      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-20-01</guid>
+      <title>OPPO A7 Ultra、約12,000mAh電池で12月24日に中国発売</title>
+      <description>約12,000mAh級の大容量電池と80W充電を備えたOPPO A7 Ultraが12月24日に中国で発売され、予約が始まった。</description>
+      <link>https://www.notebookcheck.net/Oppo-smartphone-with-a-12-000mAh-battery-gets-a-launch-date.1482577.0.html</link>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-21-01</guid>
     </item>
     <item>
-      <title>Xiaomi REDMI Pad 3 中国発表、2.5K・90Hz画面で1,799元から</title>
-      <description>Xiaomiが11型2.5K・90Hzディスプレイと10,000mAhバッテリーを備えたREDMI Pad 3を中国で1,799元から発表した。</description>
-      <link>https://yasu-suma.jp/redmi-pad-3</link>
-      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-20-02</guid>
+      <title>Lenovo Mini 800 5G、8.8型165Hzで中国予約開始</title>
+      <description>8.8型3K・165Hz画面とDimensity 8300を搭載し、5G通話にも対応する小型タブレットLenovo Mini 800 5Gが中国で予約開始した。</description>
+      <link>https://smhn.info/202612-lenovo-mini-800-5g-gaming-tablet-china-preorder</link>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-21-02</guid>
     </item>
     <item>
-      <title>Samsung Googlebook「Origin」14型／16型の認証情報が判明</title>
-      <description>ChromeOS後継とされるSamsungのGooglebook「Origin」14型／16型の認証情報が判明し、プラットフォームの世代交代が進んでいる。</description>
-      <link>https://www.ithome.com/1/044/368.htm</link>
-      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-20-03</guid>
+      <title>LG gram Pro 2027年型発表、16型で990g</title>
+      <description>16型で990gまで軽量化したLG gram Pro 2027年型が発表され、韓国では2027年1月5日から発売される。</description>
+      <link>https://biz.chosun.com/jp/jp-it/2026/12/20/MKDXE7R6DZERTB5QYF2R4YHVKQ/</link>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-21-03</guid>
     </item>
     <item>
-      <title>Anbernic RG 47G1 発売開始、4.7型120Hz画面で$149.99から</title>
-      <description>Anbernicが4.7型4:3・120Hz画面とSnapdragon G1 Gen 2を搭載した縦型携帯ゲーム機RG 47G1を$149.99から発売した。</description>
-      <link>https://brikfall.com/retro_games_blog/view.php/topic/2026-12-191022344b36c</link>
-      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-20-05</guid>
+      <title>Fraimic Mini発表、10.1型Spectra 6搭載で予約開始</title>
+      <description>10.1型E Ink Spectra 6を搭載したデジタルアートフレームFraimic Miniが発表され、199.99ドルから予約が始まった。</description>
+      <link>https://www.e-ink-info.com/</link>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-21-04</guid>
     </item>
     <item>
-      <title>llama.cpp b13506公開、Vulkan FAスクラッチバッファ拡張など</title>
-      <description>llama.cppがb13506まで進み、VulkanバックエンドのFAスクラッチバッファ拡張やMeta Muse Glimmer 1.5の視覚・動画対応が入った。</description>
-      <link>https://oossa.com/en/llama-cpp-makes-vulkan-s-scratch-buffer-grow-in-larger-steps</link>
-      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-20-07</guid>
+      <title>Acer Predator Atlas 8、国内発売</title>
+      <description>Intel Arc G3を搭載した8型ポータブルゲーミングPC、Acer Predator Atlas 8が国内で発売された。</description>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164560.html</link>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-21-05</guid>
     </item>
     <item>
-      <title>Meta Muse Glimmer 1.5 オープンウェイト公開、約30B denseでApache 2.0</title>
-      <description>Metaが約30BのdenseマルチモーダルモデルMuse Glimmer 1.5をApache 2.0で公開し、専用推論エンジンもOSS化した。</description>
-      <link>https://www.etvbharat.com/en/technology/meta-muse-glimmer-1-5-advanced-agentic-ai-consumer-hardware-enn26121901611</link>
-      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-20-08</guid>
+      <title>llama.cpp b13551公開、RPC脆弱性の未修正も指摘</title>
+      <description>llama.cppがb13551まで進みCUDAの再量子化などが入った一方、RPCサーバーの脆弱性CVE-2026-155920が未修正と指摘された。</description>
+      <link>https://oossa.com/en/a-local-ai-program-now-converts-its-smallest-model-files-when-loading-on-nvidia-</link>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-21-07</guid>
     </item>
     <item>
-      <title>Crowxis Radeon RX 9050ロープロ版とATX 3.1電源を国内発表</title>
-      <description>CFD販売の新ブランドCrowxisがRadeon RX 9050ロープロ版GPUとATX 3.1対応電源を国内発表し、12月25日に発売する。</description>
-      <link>https://mantan-web.jp/prtimes/article/20261218prt00m200001251a.html</link>
-      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-20-09</guid>
+      <title>NVIDIA Nemotron Cascade-3-30B-A3B、オープンウェイト公開</title>
+      <description>活性約3BのMoE構成を持つエージェント向けモデルNemotron Cascade-3-30B-A3Bのウェイトが公開された。</description>
+      <link>https://gpujournal.ai/story/nvidia-nemotron-cascade-3-open-weights-dec-19</link>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-21-08</guid>
     </item>
     <item>
-      <title>Oura「2026 Year in Review」公開、アプリ内で提供開始</title>
-      <description>Ouraが2026年の睡眠・活動などを振り返る「2026 Year in Review」を発表し、12月18日からアプリ内で提供を開始した。</description>
-      <link>https://ouraring.com/blog/2026-year-in-review/</link>
-      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-20-11</guid>
+      <title>Antec Phantom S 360 ARGB国内発表、12月26日発売</title>
+      <description>着脱式3.95型液晶を備えた360mm簡易水冷Antec Phantom S 360 ARGBが国内発表され、12月26日に発売される。</description>
+      <link>https://japan.zdnet.com/release/31234319/</link>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-21-09</guid>
     </item>
     <item>
-      <title>Samsung Galaxy Buds Active／Galaxy StudioがBluetooth SIG認証に掲載</title>
-      <description>Samsungの未発表製品Galaxy Buds ActiveとGalaxy StudioがBluetooth SIG認証に掲載され、発売に向けた準備が進んでいる。</description>
-      <link>https://www.sammobile.com/news/galaxy-buds-active-galaxy-studio-clear-another-hurdle-launch/</link>
-      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-20-12</guid>
+      <title>GARMIN MARQ Gen 3、国内予約開始</title>
+      <description>チタンとサファイアを採用しLTEや衛星通信に対応するGARMIN MARQ Gen 3の国内予約が始まった。</description>
+      <link>https://www.athleticmark.com/jp/stories/mibro-watch-aeropace-garmin-marq-gen3-fitbit-edge-dec-2026-jp</link>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-21-10</guid>
     </item>
     <item>
-      <title>Anker Laptop Charger Pro発表、充電上限管理対応で8,990円</title>
-      <description>Anker Japanが充電上限を設定できるLaptop Charger Proを8,990円で発表し、12月25日に発売する。</description>
-      <link>https://corp.ankerjapan.com/news/664</link>
-      <pubDate>Sun, 20 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-20-13</guid>
+      <title>水月雨 PILL 2／PILL 2 Pro発表</title>
+      <description>耳掛け型オープンイヤーの水月雨PILL 2と、平板ドライバー搭載のPILL 2 Proが発表された。</description>
+      <link>https://www.ithome.com/1/044/784.htm</link>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-21-12</guid>
     </item>
-    <item><title>30万円以下で32GBメモリー＋RX 9060 XT搭載！ ゲーム2本がもらえるキャンペーンも実施中</title><description>ASCII.jp：32GB DDR5メモリーとVRAM 16GBのRadeon RX 9060 XTを標準搭載し、28万9800円で購入できるSTORMのデスクトップPC。対象ゲーム7タイトルから好きな2本を選べる購入特典も用意されています。</description><link>https://ascii.jp/elem/000/004/462/4462324/?rss</link><pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-b65e2a9ce513</guid></item><item><title>最短当日着金や最大85％の為替手数料削減を目指す、法人向け海外送金サービス</title><description>ASCII.jp：株式会社RemitAidは12月14日、法人向け海外送金サービス「ラクヤス決済 送金」を12月1日に正式提供開始したと発表した。</description><link>https://ascii.jp/elem/000/004/461/4461685/?rss</link><pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-02a71b66644a</guid></item><item><title>脳科学デバイスでJR東夜勤社員の仮眠をサポート</title><description>ASCII.jp：JR東日本スタートアップ株式会社は12月11日、ニューロテクノロジーの社会実装を推進するVIE株式会社への出資を決定したと発表した。</description><link>https://ascii.jp/elem/000/004/461/4461674/?rss</link><pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-e9cbf1ef0b79</guid></item><item><title>月面を目指す電動バイク、災害救援にも活きる――発災時の初動対応と交通状況把握を支える技術</title><description>ASCII.jp：一般社団法人日本自動車工業会が主催する「Japan Mobility Show Bizweek 2026」が、2026年10月13日から16日までの4日間、幕張メッセにおいてデジタル技術の総合展「CEATEC 2026」と併開催された。</description><link>https://ascii.jp/elem/000/004/460/4460748/?rss</link><pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-28aa173264f8</guid></item><item><title>なぜ長寿研究は「悪役」なのか？ 映画だけではない奇妙な現実</title><description>ASCII.jp：画像クレジット:Capital Pictures via Alamy</description><link>https://ascii.jp/elem/000/004/462/4462616/?rss</link><pubDate>Mon, 21 Dec 2026 06:39:50 +0900</pubDate><guid isPermaLink="false">wire-5321e7940025</guid></item><item><title>【ギア推し】手汗を気にせずゲームに熱中！あのNoctua製ファン内蔵マウスが超クールだった</title><description>PC Watch：ゲーミングマウスを握る手のひらは思いのほか熱を持つ。長時間のゲームプレイで手のひらが蒸れてきて、不快な気分になった経験を持つゲーマーたちは多いはず。</description><link>https://pc.watch.impress.co.jp/docs/column/gamingdevice/2164246.html</link><pubDate>Mon, 21 Dec 2026 06:21:00 +0900</pubDate><guid isPermaLink="false">wire-cad9342d2a7e</guid></item><item><title>【やじうまミニレビュー】HDMIもDisplayPortも同じポートに挿せる！出先で便利なサンワのドックを試す</title><description>PC Watch</description><link>https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2166346.html</link><pubDate>Mon, 21 Dec 2026 06:14:00 +0900</pubDate><guid isPermaLink="false">wire-549bad64ed76</guid></item><item><title>難局の折りたたみスマホ、iPhone Duo参入でも比率は3%台の予測。関心が高まらない理由</title><description>PC Watch：2026年に発売され、注目を集めたスマホといえば、多くの人はAppleの「iPhone Duo」を思い起こすのではないだろうか。iPhone Duoは同社初となる、ディスプレイを折り曲げて畳むことができる「折りたたみスマホ」ということもあって、さまざまな面で注目を集めたことは確か…</description><link>https://pc.watch.impress.co.jp/docs/topic/feature/2166348.html</link><pubDate>Mon, 21 Dec 2026 06:01:00 +0900</pubDate><guid isPermaLink="false">wire-27841a5033c1</guid></item><item><title>[DATAで見るケータイ業界] 国内キャリア投資は2025年度に約2.5兆円へ拡大</title><description>ケータイ Watch：MCAは、国内主要キャリア各社の設備投資に関する調査を実施し、その結果を調査レポート「主要キャリアのネットワーク投資戦略と通信インフラ市場 2026年版」に取りまとめた。そこで同レポートから、国内キャリアの設備投資額推移および予測を紹介する。</description><link>https://k-tai.watch.impress.co.jp/docs/column/mca/2166001.html</link><pubDate>Mon, 21 Dec 2026 06:00:00 +0900</pubDate><guid isPermaLink="false">wire-350ec36905b5</guid></item><item><title>[スタパ齋藤の「スタパトロニクスMobile」]写真のホコリ取りはAIに丸投げ!!!</title><description>ケータイ Watch：画家の金子ナンペイさんが、あることをしていて、それがきっかけで「長年熱望していたアプリ」を発見した。「Retouch4me Dust」というAI駆動の「写真のホコリ消し専用アプリ」である。</description><link>https://k-tai.watch.impress.co.jp/docs/column/stapa/2165735.html</link><pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate><guid isPermaLink="false">wire-6d8b034e856b</guid></item><item><title>[みんなのケータイ]足を怪我してしまった今秋、筆者の相棒はAIでした</title><description>ケータイ Watch：2026年も残すところあと2週間弱となりました。今年のスマホ生活を振り返ると、最大のトピックは“AI”だったと思います。</description><link>https://k-tai.watch.impress.co.jp/docs/column/minna/2165035.html</link><pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate><guid isPermaLink="false">wire-3f36f53f6cdd</guid></item><item><title>[本日の一品]オタ仲間に薦めまくっている“動く缶バッジ”、「Adget Can-Badge」</title><description>ケータイ Watch：筆者は言うまでもなくオタです。はい。</description><link>https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2163370.html</link><pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate><guid isPermaLink="false">wire-b60436c1ac7d</guid></item></channel>
+    <item>
+      <title>Rimo Recorder発売、カード型AIボイスレコーダー</title>
+      <description>約30gのカード型AIボイスレコーダーRimo Recorderが16,800円で国内発売された。</description>
+      <link>https://k-tai.watch.impress.co.jp/docs/news/2165936.html</link>
+      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-21-13</guid>
+    </item>
+  </channel>
 </rss>
