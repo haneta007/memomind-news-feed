@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:16:55 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:08:22 +0900</lastBuildDate>
     <item>
       <title>iKKO MindOne II 公開、ほぼ正方形・翻転カメラで5G対応</title>
       <description>ほぼ正方形のカード型筐体と翻転式カメラを継承し5Gに対応した小型スマホの後継機が公開され、CESで展示予定。</description>
@@ -82,6 +82,90 @@
       <link>https://news.mynavi.jp/article/20261221-5580143/</link>
       <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
       <guid isPermaLink="false">2026-12-22-13</guid>
+    </item>
+    <item>
+      <title>【簡単なのにすごい! Photoshop 1分講座】一気にきれいに！「ダスト&amp;スクラッチ」で大量のホコリを素早く消去！</title>
+      <description>PC Watch</description>
+      <link>https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2166578.html</link>
+      <pubDate>Tue, 22 Dec 2026 06:34:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-d04412891a8f</guid>
+    </item>
+    <item>
+      <title>1時間超の配信を約5分で字幕化！切り抜きほぼ未経験でもFilmoraなら爆速で作れた [Sponsored]</title>
+      <description>PC Watch：配信者にとって、今や動画配信したら、切り抜きショート動画もセットで作るのがなかば当たり前。</description>
+      <link>https://pc.watch.impress.co.jp/docs/topic/special/2165055.html</link>
+      <pubDate>Tue, 22 Dec 2026 06:30:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-6955d0a15a99</guid>
+    </item>
+    <item>
+      <title>【AIこんな感じで使ってます】コードは100% AI、毎月33ドル課金、ハードは山盛りのAI生活</title>
+      <description>PC Watch：筆者の2026年のAI活用の全体像と尋ねられたが……日常作業ほぼ全部だ(笑)。</description>
+      <link>https://pc.watch.impress.co.jp/docs/column/ai-relay/2166542.html</link>
+      <pubDate>Tue, 22 Dec 2026 06:08:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-cc768340ca31</guid>
+    </item>
+    <item>
+      <title>【買い物山脈】引き戸玄関はスマート化できないと思ってた。SESAME 6 Pro 引き戸で一変</title>
+      <description>PC Watch</description>
+      <link>https://pc.watch.impress.co.jp/docs/column/kaimono/2166058.html</link>
+      <pubDate>Tue, 22 Dec 2026 06:06:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-16be98b92d57</guid>
+    </item>
+    <item>
+      <title>[石川温の「スマホ業界 Watch」]国内4キャリアは「2強2弱」、5G SAで競うKDDI・ソフトバンクとドコモを分けた「2.6GHz帯」</title>
+      <description>ケータイ Watch：いま、国内4キャリアのネットワークは「2強2弱」となっている。</description>
+      <link>https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2166706.html</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-fcda7aeb6f5b</guid>
+    </item>
+    <item>
+      <title>[みんなのケータイ]1つの画面に2つの頭脳！　「XREAL AURA」とGalaxy Z Flip8でミニマムなモバイルワーク環境を実現</title>
+      <description>ケータイ Watch：Galaxy Z Flip7の購入時に「これを数年間使い倒すぞ」と息巻いていたのに、次世代が登場した際にあっけなくGalaxy Z Flip8に乗り換えてしまった。</description>
+      <link>https://k-tai.watch.impress.co.jp/docs/column/minna/2166703.html</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-b1697677d3b1</guid>
+    </item>
+    <item>
+      <title>[本日の一品]ケースをつなげばペアリング不要！　“3台目”のパソコンや機内エンタメでも使いやすい「JBL TOUR PRO 3」</title>
+      <description>ケータイ Watch：家電量販店の店頭に行くと、今やイヤホン・ヘッドホンのコーナーでもっとも売り場が広くとられているのはフルワイヤレスイヤホンです。</description>
+      <link>https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2162094.html</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-5069db91450f</guid>
+    </item>
+    <item>
+      <title>桜島の火山灰を使ったリカバリーウェアが上下セットでクーポン適用1万2320円</title>
+      <description>ASCII.jp：寝具専門店「マイまくら」の「マグマ リカバリーウェア」上下セットがAmazonでクーポン対象。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462567/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 22:30:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-3d06929759d2</guid>
+    </item>
+    <item>
+      <title>張るのに10秒、たたむのも10秒。傘のように広がる山善の3人用テントが8,065円</title>
+      <description>ASCII.jp：山善の3人用テント「パッとサッとテント キューブ」がAmazonのタイムセール対象。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462710/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 21:30:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-98b5c9fe6e10</guid>
+    </item>
+    <item>
+      <title>クリスマスに間に合う！ 32GBメモリー＋RTX 5060搭載のゲーミングPCが26万円台</title>
+      <description>ASCII.jp：Ryzen 7 9700XとGeForce RTX 5060を搭載したゲーミングPCが26万9800円に。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462777/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 21:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-004c5eacb1c5</guid>
+    </item>
+    <item>
+      <title>三井住友信託銀行で最大約377万件の顧客情報漏えいか　振込先の口座番号やキャッシュカードの暗証番号も</title>
+      <description>ITmedia：三井住友信託銀行は、関連システムへの不正アクセスにより、最大約377万件の顧客情報が漏えいした可能性があると発表した。</description>
+      <link>https://www.itmedia.co.jp/news/article/2612/21/2000004263/</link>
+      <pubDate>Mon, 21 Dec 2026 20:40:51 +0900</pubDate>
+      <guid isPermaLink="false">wire-3ff80ecd8164</guid>
+    </item>
+    <item>
+      <title>1万5000円近くするのに枕のベストセラー1位！ 水に浮かぶような寝心地をうたう「ヒツジのいらない枕」がタイムセール中</title>
+      <description>ASCII.jp：「ヒツジのいらない枕 至極（スタンダードモデル）」がAmazonのタイムセール対象。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462673/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 20:30:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-e95ce4ca4de8</guid>
     </item>
   </channel>
 </rss>
