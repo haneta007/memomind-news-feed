@@ -5,7 +5,7 @@
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:08:37 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 10:08:10 +0900</lastBuildDate>
     <item>
       <title>OPPO A7 Ultra、約12,000mAh電池で12月24日に中国発売</title>
       <description>約12,000mAh級の大容量電池と80W充電を備えたOPPO A7 Ultraが12月24日に中国で発売され、予約が始まった。</description>
@@ -83,5 +83,89 @@
       <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
       <guid isPermaLink="false">2026-12-21-13</guid>
     </item>
-    <item><title>LAMZU「Maya X V2」「Maya S V2」国内発売、45〜47gで有線・無線とも最大8000Hz</title><description>ASCII.jp：LAMZUのゲーミングマウス「Maya X V2」「Maya S V2」が12月24日から国内で順次発売。価格は各2万2000円。X V2は47g、S V2は45g（いずれも±2g）で、新センサー「PAW NEXT I」を搭載し、有線・無線ともに最大8000Hzのポーリングレートに対応する。</description><link>https://ascii.jp/elem/000/004/462/4462624/?rss</link><pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate><guid isPermaLink="false">wire-cc4f23e6e60d</guid></item><item><title>Zoom「AI Launchpad」発表、AIスタートアップに最大15万米ドル分の利用クレジット</title><description>ASCII.jp：Zoomは、音声・言語・会話型AIを開発するスタートアップ向けに「AI Launchpad」を発表。株式提供を求めず、1社あたり最大15万米ドル相当の「Zoom AI Services」利用クレジットを最長12カ月提供する。日本からも応募できる。</description><link>https://ascii.jp/elem/000/004/462/4462617/?rss</link><pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate><guid isPermaLink="false">wire-55e732ec1c70</guid></item><item><title>日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味</title><description>ITmedia：2026年6月、米国政府は米Anthropicの最先端AIモデルについて外国籍者のアクセス制限を命じた。同盟国であっても、米国製AIを使い続けられる保証はない。そこで注目されるのが「ソブリンAI」だ。国産モデルを作ればいいのか、データを国内に置けば済むのか。政策、モデル開発、企業支援の第一線に立つ3人に聞くと、日本企業が見落としがちな論点が浮かび上がった。</description><link>https://www.itmedia.co.jp/news/article/2612/21/2000004162/</link><pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate><guid isPermaLink="false">wire-4447de07f652</guid></item><item><title>CFD販売、CrowxisのPlatinum電源2製品とロープロ対応RX 9050を12月25日発売</title><description>ASCII.jp：CFD販売は12月25日、CrowxisのPlatinum認証取得ATX電源とロープロファイル対応のRadeon RX 9050搭載ボードを発売。価格は750W電源が1万6980円前後、850W電源が1万8980円前後、8GB GDDR6搭載のRX 9050ボードが4万7800円前後の見込み。</description><link>https://ascii.jp/elem/000/004/462/4462619/?rss</link><pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate><guid isPermaLink="false">wire-21c8e0b633bc</guid></item><item><title>今年のIT障害続発で「電話・FAX」一時復権？／AIトークンの8割はエージェントが消費／「OS・PHPともサポート切れ」環境をPHP脆弱性が直撃、ほか</title><description>ASCII.jp：2026年の最終回となる今回（2026年12月12日～12月18日）は、AIエージェントが人間をはるかに上回るようになったトークン消費トレンド、「PHP2Shell」脆弱性への対応で浮き彫りとなった“OS・PHPの両方ともEOL”環境の多さ、国内企業の半数が影響を受けた2026年のITサービス／システム障害と「電話・FAX」の一時復権、企業における体系的AIガバナンスの整備状況、堅調な成長が続く国</description><link>https://ascii.jp/elem/000/004/462/4462536/?rss</link><pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate><guid isPermaLink="false">wire-8a8e053db34e</guid></item><item><title>ついに本格3DゲームさえAIで作れるように　「GPT-6.3 Astra」の衝撃</title><description>ASCII.jp：GPT-6.3 Astraを使い、筆者がコードを書かずに3Dシューティングゲーム「雷鳴」を制作。AIの自動レビューと人間が感じる面白さのずれを振り返り、学習データの動向とゲーム制作の今後を考察する。</description><link>https://ascii.jp/elem/000/004/462/4462563/?rss</link><pubDate>Mon, 21 Dec 2026 07:30:00 +0900</pubDate><guid isPermaLink="false">wire-218dec0681f8</guid></item><item><title>Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性</title><description>ITmedia：Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性がある。</description><link>https://www.itmedia.co.jp/news/article/2612/21/2000004214/</link><pubDate>Mon, 21 Dec 2026 07:25:27 +0900</pubDate><guid isPermaLink="false">wire-10cb3cbe3372</guid></item><item><title>ファミマのネットプリントから印刷情報36万件漏えいか　アプリ関連サーバに不正アクセス</title><description>ITmedia：アプリは登録不要・匿名で利用でき、氏名や住所などの個人情報は取得・保持していないが、印刷データにこれらの情報が含まれている可能性がある。</description><link>https://www.itmedia.co.jp/news/article/2612/21/2000004202/</link><pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-25917790726e</guid></item><item><title>30万円以下で32GBメモリー＋RX 9060 XT搭載！ ゲーム2本がもらえるキャンペーンも実施中</title><description>ASCII.jp：32GB DDR5メモリーとVRAM 16GBのRadeon RX 9060 XTを標準搭載し、28万9800円で購入できるSTORMのデスクトップPC。対象ゲーム7タイトルから好きな2本を選べる購入特典も用意されています。</description><link>https://ascii.jp/elem/000/004/462/4462324/?rss</link><pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-b65e2a9ce513</guid></item><item><title>最短当日着金や最大85％の為替手数料削減を目指す、法人向け海外送金サービス</title><description>ASCII.jp：株式会社RemitAidは12月14日、法人向け海外送金サービス「ラクヤス決済 送金」を12月1日に正式提供開始したと発表した。</description><link>https://ascii.jp/elem/000/004/461/4461685/?rss</link><pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-02a71b66644a</guid></item><item><title>脳科学デバイスでJR東夜勤社員の仮眠をサポート</title><description>ASCII.jp：JR東日本スタートアップ株式会社は12月11日、ニューロテクノロジーの社会実装を推進するVIE株式会社への出資を決定したと発表した。</description><link>https://ascii.jp/elem/000/004/461/4461674/?rss</link><pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-e9cbf1ef0b79</guid></item><item><title>月面を目指す電動バイク、災害救援にも活きる――発災時の初動対応と交通状況把握を支える技術</title><description>ASCII.jp：一般社団法人日本自動車工業会が主催する「Japan Mobility Show Bizweek 2026」が、2026年10月13日から16日までの4日間、幕張メッセにおいてデジタル技術の総合展「CEATEC 2026」と併開催された。</description><link>https://ascii.jp/elem/000/004/460/4460748/?rss</link><pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-28aa173264f8</guid></item></channel>
+    <item>
+      <title>ガソリンスタンドは7割減らせる？／「世界を変える10大技術」から漏れた4つの候補</title>
+      <description>ASCII.jp：世界最先端のテクノロジー情報をお届けするグローバルメディア「MITテクノロジーレビュー」から、ビジネスに役立つ注目のテック企業の最新動向、イノベーションにつながる最新の研究内容をピックアップして紹介します。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462610/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-5513876c8733</guid>
+    </item>
+    <item>
+      <title>技術伝承のデジタル化で工程の習得期間が半減 ― 岐阜車体工業の内製開発事例ビデオを公開</title>
+      <description>ASCII.jp：「ハイエース」などトヨタ自動車の商用車の車両生産を担う岐阜車体工業。同社における「Claris FileMaker」を採用した現場主導の内製開発、製造業DX推進のようすを紹介する導入事例ビデオが公開された。デジタル化により、複雑な組み立て工程の習得期間が2か月から 1か月へと半減したという。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462577/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-96fbf334d5a2</guid>
+    </item>
+    <item>
+      <title>DVD内蔵でも最先端の自宅用16型AIノートパソコン＝「FMV A77-L3W」実機レビュー～速度計測、内蔵アプリ編～</title>
+      <description>ASCII.jp：富士通の16型ノートパソコン「FMV A77-L3W」の機能満載ぶりを実機でチェックしました</description>
+      <link>https://ascii.jp/elem/000/004/461/4461711/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-3daebf1c6c37</guid>
+    </item>
+    <item>
+      <title>【本日みつけたお買い得品】RAID対応の4ベイHDDケースがAmazonで6,603円引きに</title>
+      <description>PC Watch：Amazonにおいて、外付けHDDケースのORICO「9848RU3」が 直近価格から6,603円引きで、1万7,996円 にて購入可能だ。</description>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2166374.html</link>
+      <pubDate>Mon, 21 Dec 2026 09:45:46 +0900</pubDate>
+      <guid isPermaLink="false">wire-6f2169e67909</guid>
+    </item>
+    <item>
+      <title>【本日みつけたお買い得品】約5万円オフ！990gのスナドラX2搭載ノートが特大セール</title>
+      <description>PC Watch：Amazonにおいて、14型ノートPCのASUS「Zenbook SORA 14」が 直近価格から5万100円引きで、29万9,700円 にて購入できる。</description>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2166368.html</link>
+      <pubDate>Mon, 21 Dec 2026 09:35:37 +0900</pubDate>
+      <guid isPermaLink="false">wire-587ffae77087</guid>
+    </item>
+    <item>
+      <title>【本日みつけたお買い得品】M.2が3基もあるCore UltraミニPCが2万8千円オフ</title>
+      <description>PC Watch：Amazonにおいて、GMKtecのミニPC「K15」が 直近価格から2万8,000円引きで、8万5,999円 にて購入可能となっている。</description>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2166365.html</link>
+      <pubDate>Mon, 21 Dec 2026 09:27:46 +0900</pubDate>
+      <guid isPermaLink="false">wire-7e1c4216a6c7</guid>
+    </item>
+    <item>
+      <title>LAMZU「Maya X V2」「Maya S V2」国内発売、45〜47gで有線・無線とも最大8000Hz</title>
+      <description>ASCII.jp：LAMZUのゲーミングマウス「Maya X V2」「Maya S V2」が12月24日から国内で順次発売。価格は各2万2000円。X V2は47g、S V2は45g（いずれも±2g）で、新センサー「PAW NEXT I」を搭載し、有線・無線ともに最大8000Hzのポーリングレートに対応する。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462624/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-cc4f23e6e60d</guid>
+    </item>
+    <item>
+      <title>Zoom「AI Launchpad」発表、AIスタートアップに最大15万米ドル分の利用クレジット</title>
+      <description>ASCII.jp：Zoomは、音声・言語・会話型AIを開発するスタートアップ向けに「AI Launchpad」を発表。株式提供を求めず、1社あたり最大15万米ドル相当の「Zoom AI Services」利用クレジットを最長12カ月提供する。日本からも応募できる。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462617/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-55e732ec1c70</guid>
+    </item>
+    <item>
+      <title>日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味</title>
+      <description>ITmedia：2026年6月、米国政府は米Anthropicの最先端AIモデルについて外国籍者のアクセス制限を命じた。同盟国であっても、米国製AIを使い続けられる保証はない。そこで注目されるのが「ソブリンAI」だ。国産モデルを作ればいいのか、データを国内に置けば済むのか。政策、モデル開発、企業支援の第一線に立つ3人に聞くと、日本企業が見落としがちな論点が浮かび上がった。</description>
+      <link>https://www.itmedia.co.jp/news/article/2612/21/2000004162/</link>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-4447de07f652</guid>
+    </item>
+    <item>
+      <title>CFD販売、CrowxisのPlatinum電源2製品とロープロ対応RX 9050を12月25日発売</title>
+      <description>ASCII.jp：CFD販売は12月25日、CrowxisのPlatinum認証取得ATX電源とロープロファイル対応のRadeon RX 9050搭載ボードを発売。価格は750W電源が1万6980円前後、850W電源が1万8980円前後、8GB GDDR6搭載のRX 9050ボードが4万7800円前後の見込み。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462619/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-21c8e0b633bc</guid>
+    </item>
+    <item>
+      <title>今年のIT障害続発で「電話・FAX」一時復権？／AIトークンの8割はエージェントが消費／「OS・PHPともサポート切れ」環境をPHP脆弱性が直撃、ほか</title>
+      <description>ASCII.jp：の最終回となる今回（2026年12月12日～12月18日）は、AIエージェントが人間をはるかに上回るようになったトークン消費トレンド、「PHP2Shell」脆弱性への対応で浮き彫りとなった“OS・PHPの両方ともEOL”環境の多さ、国内企業の半数が影響を受けた2026年のITサービス／システム障害と「電話・FAX」の一時復権、企業における体系的AIガバナンスの整備状況、堅調な成長が続く国内ビジネスチャット市場についてのデータを紹介します。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462536/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-8a8e053db34e</guid>
+    </item>
+    <item>
+      <title>ついに本格3DゲームさえAIで作れるように　「GPT-6.3 Astra」の衝撃</title>
+      <description>ASCII.jp：GPT-6.3 Astraを使い、筆者がコードを書かずに3Dシューティングゲーム「雷鳴」を制作。AIの自動レビューと人間が感じる面白さのずれを振り返り、学習データの動向とゲーム制作の今後を考察する。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462563/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 07:30:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-218dec0681f8</guid>
+    </item>
+  </channel>
 </rss>
