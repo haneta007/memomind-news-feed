@@ -1,171 +1,87 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:08:22 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:16:55 +0900</lastBuildDate>
     <item>
-      <title>OPPO A7 Ultra、約12,000mAh電池で12月24日に中国発売</title>
-      <description>約12,000mAh級の大容量電池と80W充電を備えたOPPO A7 Ultraが12月24日に中国で発売され、予約が始まった。</description>
-      <link>https://www.notebookcheck.net/Oppo-smartphone-with-a-12-000mAh-battery-gets-a-launch-date.1482577.0.html</link>
-      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-21-01</guid>
+      <title>iKKO MindOne II 公開、ほぼ正方形・翻転カメラで5G対応</title>
+      <description>ほぼ正方形のカード型筐体と翻転式カメラを継承し5Gに対応した小型スマホの後継機が公開され、CESで展示予定。</description>
+      <link>https://news.mydrivers.com/1/1174/1174949.htm</link>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-22-01</guid>
     </item>
     <item>
-      <title>Lenovo Mini 800 5G、8.8型165Hzで中国予約開始</title>
-      <description>8.8型3K・165Hz画面とDimensity 8300を搭載し、5G通話にも対応する小型タブレットLenovo Mini 800 5Gが中国で予約開始した。</description>
-      <link>https://smhn.info/202612-lenovo-mini-800-5g-gaming-tablet-china-preorder</link>
-      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-21-02</guid>
+      <title>TCL TAB A1 Plus NXTPAPER 韓国発売、12.2型・2.4K・120Hz</title>
+      <description>12.2型2.4K・120HzのNXTPAPERディスプレイを搭載したタブレットが韓国で発売された。</description>
+      <link>https://newspim.com/news/view/20261221000125</link>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-22-02</guid>
     </item>
     <item>
-      <title>LG gram Pro 2027年型発表、16型で990g</title>
-      <description>16型で990gまで軽量化したLG gram Pro 2027年型が発表され、韓国では2027年1月5日から発売される。</description>
-      <link>https://biz.chosun.com/jp/jp-it/2026/12/20/MKDXE7R6DZERTB5QYF2R4YHVKQ/</link>
-      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-21-03</guid>
+      <title>MSI Cyborg 15 C3M 発表、Core Ultra X7 358H搭載</title>
+      <description>Core Ultra X7 358Hを搭載し内蔵GPUでゲーミングを狙う15.6型ノートPCが発表された。</description>
+      <link>https://news.17173.com/content/12212026/093248323.shtml</link>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-22-03</guid>
     </item>
     <item>
-      <title>Fraimic Mini発表、10.1型Spectra 6搭載で予約開始</title>
-      <description>10.1型E Ink Spectra 6を搭載したデジタルアートフレームFraimic Miniが発表され、199.99ドルから予約が始まった。</description>
-      <link>https://www.e-ink-info.com/</link>
-      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-21-04</guid>
+      <title>Jolla SmartPad 発表・予約開始、背面E Inkカバー選択可</title>
+      <description>表がAMOLEDで背面にE Inkカバーを選択できるタブレットが発表され、€649から予約開始した。</description>
+      <link>https://www.galaxus.de/en/page/smartpad-jollas-tablet-is-released-with-an-optional-e-ink-display-44793</link>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-22-04</guid>
     </item>
     <item>
-      <title>Acer Predator Atlas 8、国内発売</title>
-      <description>Intel Arc G3を搭載した8型ポータブルゲーミングPC、Acer Predator Atlas 8が国内で発売された。</description>
-      <link>https://pc.watch.impress.co.jp/docs/news/2164560.html</link>
-      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-21-05</guid>
+      <title>KONKR POCKET ADVANCE 国内正規版に新色2色追加</title>
+      <description>Helio G90T搭載のAndroid携帯ゲーム機の国内正規版に新色2色が追加され、25,800円で発売された。</description>
+      <link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2166301.html</link>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-22-05</guid>
     </item>
     <item>
-      <title>llama.cpp b13551公開、RPC脆弱性の未修正も指摘</title>
-      <description>llama.cppがb13551まで進みCUDAの再量子化などが入った一方、RPCサーバーの脆弱性CVE-2026-155920が未修正と指摘された。</description>
-      <link>https://oossa.com/en/a-local-ai-program-now-converts-its-smallest-model-files-when-loading-on-nvidia-</link>
-      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-21-07</guid>
+      <title>llama.cpp b13581、MoEキャッシュのウォームアップがデフォルト化</title>
+      <description>llama.cppがb13581まで進み、MoEキャッシュのロード時ウォームアップがデフォルト有効になった。</description>
+      <link>https://innovative-production.jp/en/news/llama-cpp-b13566-adreno-iq-moe-warmup-quark-cuda</link>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-22-07</guid>
     </item>
     <item>
-      <title>NVIDIA Nemotron Cascade-3-30B-A3B、オープンウェイト公開</title>
-      <description>活性約3BのMoE構成を持つエージェント向けモデルNemotron Cascade-3-30B-A3Bのウェイトが公開された。</description>
-      <link>https://gpujournal.ai/story/nvidia-nemotron-cascade-3-open-weights-dec-19</link>
-      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-21-08</guid>
+      <title>Prime Intellect INTELLECT-4 公開、284B MoEオープンウェイト</title>
+      <description>Prime Intellectが総284B・活性13BのMoEでエージェント向けに学習されたオープンウェイトINTELLECT-4をMITライセンスで公開した。</description>
+      <link>https://newshot.cc/article/20261221/prime-intellect-releases-intellect-4-a-284b-open-weight-agent-model</link>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-22-08</guid>
     </item>
     <item>
-      <title>Antec Phantom S 360 ARGB国内発表、12月26日発売</title>
-      <description>着脱式3.95型液晶を備えた360mm簡易水冷Antec Phantom S 360 ARGBが国内発表され、12月26日に発売される。</description>
-      <link>https://japan.zdnet.com/release/31234319/</link>
-      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-21-09</guid>
+      <title>ASRock B760 Pro RS/D4 Gen5 WiFi 発売、DDR4のままPCIe 5.0追加</title>
+      <description>DDR4対応のままPCIe 5.0 x16スロットを追加したASRock製マザーボードが19,980円で発売された。</description>
+      <link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2166300.html</link>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-22-09</guid>
     </item>
     <item>
-      <title>GARMIN MARQ Gen 3、国内予約開始</title>
-      <description>チタンとサファイアを採用しLTEや衛星通信に対応するGARMIN MARQ Gen 3の国内予約が始まった。</description>
-      <link>https://www.athleticmark.com/jp/stories/mibro-watch-aeropace-garmin-marq-gen3-fitbit-edge-dec-2026-jp</link>
-      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-21-10</guid>
+      <title>Oura Ring、GPSなしの距離・ペース推定が全世界展開完了</title>
+      <description>Oura RingでGPSのない環境でも心拍と腕の振りから距離とペースを推定する機能の全世界展開が完了した。</description>
+      <link>https://yomimono.id/oura-ring-adds-distance-and-pace-estimates-without-a-phone</link>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-22-11</guid>
     </item>
     <item>
-      <title>水月雨 PILL 2／PILL 2 Pro発表</title>
-      <description>耳掛け型オープンイヤーの水月雨PILL 2と、平板ドライバー搭載のPILL 2 Proが発表された。</description>
-      <link>https://www.ithome.com/1/044/784.htm</link>
-      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-21-12</guid>
+      <title>TANCHJIM KASIER 国内発売、1DD＋4BA構成</title>
+      <description>1DD＋4BA構成の有線イヤホンTANCHJIM KASIERが25,440円前後で国内発売された。</description>
+      <link>https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=161230/</link>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-22-12</guid>
     </item>
     <item>
-      <title>Rimo Recorder発売、カード型AIボイスレコーダー</title>
-      <description>約30gのカード型AIボイスレコーダーRimo Recorderが16,800円で国内発売された。</description>
-      <link>https://k-tai.watch.impress.co.jp/docs/news/2165936.html</link>
-      <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-21-13</guid>
-    </item>
-    <item>
-      <title>iPhoneユーザー必見！ Apple Payで50％キャッシュバックなど、お得すぎるキャンペーン4選</title>
-      <description>ASCII.jp：年末年始のApple Pay向け還元キャンペーンを、三菱UFJデビット、三井住友カード、ポケットカードの利用条件とともに紹介。</description>
-      <link>https://ascii.jp/elem/000/004/462/4462900/?rss</link>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-1fa89675be5d</guid>
-    </item>
-    <item>
-      <title>GM、アプリ1つで米国の急速充電器の約7割に対応へ つなぐだけで決済も</title>
-      <description>ASCII.jp：米GMの充電統合サービス「Energy Pass」にRed Eが参加。</description>
-      <link>https://ascii.jp/elem/000/004/462/4462894/?rss</link>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-132e2b62745f</guid>
-    </item>
-    <item>
-      <title>AIの開発競争で、子どもの保護が置き去りに？</title>
-      <description>ASCII.jp：AIの開発競争で、子どもの保護が置き去りに？ 米連邦取引委員会がグーグルに10億ドルの制裁案</description>
-      <link>https://ascii.jp/elem/000/004/462/4462890/?rss</link>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-8138cbc6d4ef</guid>
-    </item>
-    <item>
-      <title>Xiaomiの新カメラ機能、旧機種にも開放 中国で1月7日から順次配信</title>
-      <description>ASCII.jp：シャオミは「Xiaomi 18 Pro」シリーズのカメラ機能を中国で旧機種にも順次提供する。</description>
-      <link>https://ascii.jp/elem/000/004/462/4462888/?rss</link>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-fbde2fb8091e</guid>
-    </item>
-    <item>
-      <title>ファミマのフライトジャケットが本日発売　古着みたいな風合いがおしゃれ！</title>
-      <description>ASCII.jp：ファミリーマートは12月22日、オリジナルの衣料品ブランド「コンビニエンスウェア」から、フライトジャケットを発売する。</description>
-      <link>https://ascii.jp/elem/000/004/462/4462865/?rss</link>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-f66d06bbb50d</guid>
-    </item>
-    <item>
-      <title>【本日発売】「台湾ルーローまん」がファミマに再び！ 五香粉香る甘辛豚肉がうまそう</title>
-      <description>ASCII.jp：ファミリーマートは台湾の定番グルメ「魯肉飯」をイメージした「台湾ルーローまん」を本日発売。</description>
-      <link>https://ascii.jp/elem/000/004/462/4462821/?rss</link>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-c7ee6d684fff</guid>
-    </item>
-    <item>
-      <title>軽量ボディーにスタミナバッテリー！14型「DAIV Z4-I7I01SR-B」は外作業の相棒にぴったり</title>
-      <description>ASCII.jp：外出先でもハイスペックなマシンを持ち歩きたい。</description>
-      <link>https://ascii.jp/elem/000/004/462/4462675/?rss</link>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-2de1554106da</guid>
-    </item>
-    <item>
-      <title>RTX 5050搭載の15型！レノボ「LOQ 15AHP11」は仕事も遊びも頼れる1台</title>
-      <description>ASCII.jp：ゲームの快適性も、動画編集の速さも譲りたくない。</description>
-      <link>https://ascii.jp/elem/000/004/462/4462672/?rss</link>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-110ba580eb8e</guid>
-    </item>
-    <item>
-      <title>『今週のASCII.jp注目ニュース』生放送（12/19～12/25ぶん）</title>
-      <description>ASCII.jp：アスキーのNEWSメディア『ASCII.jp』で注目を集めたこの1週間の記事をランキング形式でお届け！ ASCII.jp編集部のオカモト、ムラリン、MCつばさの3人が、自由におしゃべりします。</description>
-      <link>https://ascii.jp/elem/000/004/462/4462507/?rss</link>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-565615bb9167</guid>
-    </item>
-    <item>
-      <title>北海道に防衛・インフラ向け拠点を投資。運用と研究開発を一体で目指す防衛テック</title>
-      <description>ASCII.jp：米RIFFAI Technologies Inc.は12月8日、2026年11月に札幌市へ設立した子会社「RIFFAI Pacific Frontier株式会社」を通じ、今後5年間で北海道に10億円超を投資すると発表した。</description>
-      <link>https://ascii.jp/elem/000/004/462/4462037/?rss</link>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-496ca966d96d</guid>
-    </item>
-    <item>
-      <title>専門家でなくても現場を3次元データ化、計測からAI活用までつなぐ</title>
-      <description>ASCII.jp：株式会社FLIGHTSは12月14日、シリーズAのファイナルクローズを完了し、累計で約12億円の資金調達を実施したと発表した。</description>
-      <link>https://ascii.jp/elem/000/004/462/4462034/?rss</link>
-      <pubDate>Tue, 22 Dec 2026 07:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-96fc2dac847e</guid>
-    </item>
-    <item>
-      <title>【簡単なのにすごい! Photoshop 1分講座】一気にきれいに！「ダスト&amp;スクラッチ」で大量のホコリを素早く消去！</title>
-      <description>PC Watch</description>
-      <link>https://pc.watch.impress.co.jp/docs/column/1minute_photoshop/2166578.html</link>
-      <pubDate>Tue, 22 Dec 2026 06:34:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-d04412891a8f</guid>
+      <title>パソコン工房 LEVEL∞『FFXIV: 白銀のワンダラー』推奨PC 発売</title>
+      <description>パソコン工房が『FFXIV: 白銀のワンダラー』推奨PCを発売し、RX 9070 XT搭載モデルは38万9,800円。</description>
+      <link>https://news.mynavi.jp/article/20261221-5580143/</link>
+      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-22-13</guid>
     </item>
   </channel>
 </rss>
