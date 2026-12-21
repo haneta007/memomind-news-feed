@@ -1,5 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>ガジェットニュース by レオパ</title><link>https://github.com/haneta007/memomind-news-feed</link><description>ガジェットニュース by レオパ</description><language>ja</language><lastBuildDate>Mon, 21 Dec 2026 15:08:53 +0900</lastBuildDate><item>
+<rss version="2.0">
+  <channel>
+    <title>ガジェットニュース by レオパ</title>
+    <link>https://github.com/haneta007/memomind-news-feed</link>
+    <description>ガジェットニュース by レオパ</description>
+    <language>ja</language>
+    <lastBuildDate>Mon, 21 Dec 2026 16:08:19 +0900</lastBuildDate>
+    <item>
       <title>OPPO A7 Ultra、約12,000mAh電池で12月24日に中国発売</title>
       <description>約12,000mAh級の大容量電池と80W充電を備えたOPPO A7 Ultraが12月24日に中国で発売され、予約が始まった。</description>
       <link>https://www.notebookcheck.net/Oppo-smartphone-with-a-12-000mAh-battery-gets-a-launch-date.1482577.0.html</link>
@@ -76,4 +83,89 @@
       <pubDate>Mon, 21 Dec 2026 06:45:00 +0900</pubDate>
       <guid isPermaLink="false">2026-12-21-13</guid>
     </item>
-    <item><title>11.6型ノートPCが、9万円台！ FMV直販で複数のモデルがセール中！</title><description>ASCII.jp：FMVパソコン通販サイト「FMV Store」では、複数のモデルを対象にセールを開催中。</description><link>https://ascii.jp/elem/000/004/462/4462579/?rss</link><pubDate>Mon, 21 Dec 2026 15:00:00 +0900</pubDate><guid isPermaLink="false">wire-a321f97e2b37</guid></item><item><title>大食いYouTuber木下ゆうか、11ヵ月ぶりに活動再開 巨大おむすび食べて「うまっ」</title><description>ASCII.jp：大食い動画で知られるYouTuberの木下ゆうかさんは12月20日、約11ヵ月ぶりに通常の動画を投稿し、活動再開を報告した。</description><link>https://ascii.jp/elem/000/004/462/4462809/?rss</link><pubDate>Mon, 21 Dec 2026 14:55:00 +0900</pubDate><guid isPermaLink="false">wire-2e9b27e684ab</guid></item><item><title>ファミマの大盛ナポリタン、500円台で総重量350g超！ファミマらしさ全開</title><description>ASCII.jp：ファミリーマートは「大盛 濃い濃いベーコンナポリタン」（538円）を12月22日から全国の店舗で発売します（沖縄県を除く）。</description><link>https://ascii.jp/elem/000/004/462/4462796/?rss</link><pubDate>Mon, 21 Dec 2026 14:55:00 +0900</pubDate><guid isPermaLink="false">wire-82ae58213451</guid></item><item><title>リコール中の「HAIARA」モバイルバッテリーで火災事故</title><description>ASCII.jp：消費者庁は12月18日、平南商事がリコール中の「HAIARA モバイルバッテリー」で、10月に当該製品および周辺を焼損する火災事故が起きたことを公表した。</description><link>https://ascii.jp/elem/000/004/462/4462803/?rss</link><pubDate>Mon, 21 Dec 2026 14:40:00 +0900</pubDate><guid isPermaLink="false">wire-738be69c7b01</guid></item><item><title>LINEヤフー、Agent iに「情報収集」エージェント追加 300以上のテーマをAIが整理</title><description>ケータイ Watch：LINEヤフーは、AIエージェント「Agent i」で、ユーザーが興味のある300以上のテーマを対象にAIが情報を収集・整理し、ひとつのコンテンツとしてまとめて届ける「情報収集」エージェントの提供を開始した。</description><link>https://k-tai.watch.impress.co.jp/docs/news/2166495.html</link><pubDate>Mon, 21 Dec 2026 14:33:52 +0900</pubDate><guid isPermaLink="false">wire-8fd993342427</guid></item><item><title>アイデア1つでアニメが作れるAIツール、その名も「Anime Studio」登場</title><description>ASCII.jp：動画AIサービスのHiggsfieldは12月19日、自分で考えたストーリーをもとに、オリジナルアニメを制作できるツール「Anime Studio」を公開した。</description><link>https://ascii.jp/elem/000/004/462/4462802/?rss</link><pubDate>Mon, 21 Dec 2026 14:30:00 +0900</pubDate><guid isPermaLink="false">wire-54fedbcc10d5</guid></item><item><title>低遅延/低コストの「Gemini Helium」登場。性能はHydrogen並み</title><description>PC Watch：Gemini Hydrogen並みの性能を持ちつつ、レイテンシやコストを抑えた「Gemini Helium」が登場した。</description><link>https://pc.watch.impress.co.jp/docs/news/2166510.html</link><pubDate>Mon, 21 Dec 2026 14:23:07 +0900</pubDate><guid isPermaLink="false">wire-0537368fc516</guid></item><item><title>ソニーがリコール中の液晶テレビ「ブラビア」で火災事故</title><description>ASCII.jp：消費者庁は12月18日、ソニーイーエムシーエス（現 ソニーグローバルマニュファクチャリング＆オペレーションズ）がリコール中の液晶テレビ「ブラビア」で、本体を溶融する火災事故が起きたことを公表した。</description><link>https://ascii.jp/elem/000/004/462/4462799/?rss</link><pubDate>Mon, 21 Dec 2026 14:20:00 +0900</pubDate><guid isPermaLink="false">wire-03bf3b1882c7</guid></item><item><title>「雪山登山なんてとても無理…」という尻込みさんは谷川岳へ プロの山岳ガイドが登り方をレクチャーしてくれるよ！</title><description>ASCII.jp：谷川岳ヨッホ by 星野リゾートで2026年12月26日から「雪山登山スクール」が開催。</description><link>https://ascii.jp/elem/000/004/462/4462611/?rss</link><pubDate>Mon, 21 Dec 2026 14:00:00 +0900</pubDate><guid isPermaLink="false">wire-01d51b2daee1</guid></item><item><title>リコール中の「Anker SoundCore ブラック」で火災事故 店舗で使用中に</title><description>ASCII.jp：消費者庁は12月18日、福岡県で10月に、アンカーの充電式スピーカー「Anker SoundCore ブラック」が焼損する火災事故が起きたことを公表した。</description><link>https://ascii.jp/elem/000/004/462/4462743/?rss</link><pubDate>Mon, 21 Dec 2026 13:50:00 +0900</pubDate><guid isPermaLink="false">wire-f99489d1f976</guid></item><item><title>メモリ32GBに120Hzの非光沢タッチ液晶！ レノボの15.3型ノート「IdeaPad Slim 5i」が約7万円引き</title><description>ASCII.jp：レノボの15.3型ノートPC「IdeaPad Slim 5i Gen 11」がAmazonで割引対象。</description><link>https://ascii.jp/elem/000/004/462/4462625/?rss</link><pubDate>Mon, 21 Dec 2026 13:50:00 +0900</pubDate><guid isPermaLink="false">wire-0a863dee4b02</guid></item><item><title>auじぶん銀行の普通預金が最大年0.71％、iDeCoやウェルスナビなど金利優遇対象を拡充</title><description>ケータイ Watch：auじぶん銀行は12月21日、円普通預金の金利を上乗せする「まとめて金利優遇」の対象サービスを拡充した。</description><link>https://k-tai.watch.impress.co.jp/docs/news/2166494.html</link><pubDate>Mon, 21 Dec 2026 13:37:57 +0900</pubDate><guid isPermaLink="false">wire-76de74eb49f3</guid></item></channel></rss>
+    <item>
+      <title>【全巻100円】浅倉秋成×小畑健が描く、次の頂点を目指すお笑いを巡る青春ストーリー『ショーハショーテン！』が1冊100円セール！【Kindle漫画セール情報】</title>
+      <description>ASCII.jp：浅倉秋成×小畑健コンビによるお笑い青春ストーリー『ショーハショーテン！』（全11巻）がKindleで1冊100円セール中。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462826/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-adc58388650f</guid>
+    </item>
+    <item>
+      <title>【全巻100円】大場つぐみ×小畑健が描く、次の神を決める争いを巡るバトルファンタジー『プラチナエンド』が1冊100円セール！【Kindle漫画セール情報】</title>
+      <description>ASCII.jp：『DEATH NOTE』『バクマン。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462805/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-b38a46aeeb05</guid>
+    </item>
+    <item>
+      <title>Core Ultra 5搭載で24万6400円！ FMVの14.0型モバイルノート「FMV WU2-L3」</title>
+      <description>ASCII.jp：FMVパソコン通販サイト「FMV Store」では、複数のモデルを対象にセールを開催中。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462583/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-5eba7c1f8be3</guid>
+    </item>
+    <item>
+      <title>マウス、MousePro 15周年フェアに2in1や液晶セット3モデル</title>
+      <description>PC Watch：マウスコンピューターは12月21日、法人向けPCブランド「MousePro」の15周年記念フェア第5弾に、2in1ノートPCや液晶ディスプレイセットを追加した。</description>
+      <link>https://pc.watch.impress.co.jp/docs/news/2166552.html</link>
+      <pubDate>Mon, 21 Dec 2026 15:06:22 +0900</pubDate>
+      <guid isPermaLink="false">wire-7fb29c7d1172</guid>
+    </item>
+    <item>
+      <title>11.6型ノートPCが、9万円台！ FMV直販で複数のモデルがセール中！</title>
+      <description>ASCII.jp：FMVパソコン通販サイト「FMV Store」では、複数のモデルを対象にセールを開催中。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462579/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-a321f97e2b37</guid>
+    </item>
+    <item>
+      <title>大食いYouTuber木下ゆうか、11ヵ月ぶりに活動再開　巨大おむすび食べて「うまっ」</title>
+      <description>ASCII.jp：大食い動画で知られるYouTuberの木下ゆうかさんは12月20日、約11ヵ月ぶりに通常の動画を投稿し、活動再開を報告した。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462809/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 14:55:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-2e9b27e684ab</guid>
+    </item>
+    <item>
+      <title>ファミマの大盛ナポリタン、500円台で総重量350g超！ファミマらしさ全開</title>
+      <description>ASCII.jp：ファミリーマートは「大盛 濃い濃いベーコンナポリタン」（538円）を12月22日から全国の店舗で発売します（沖縄県を除く）。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462796/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 14:55:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-82ae58213451</guid>
+    </item>
+    <item>
+      <title>リコール中の「HAIARA」モバイルバッテリーで火災事故</title>
+      <description>ASCII.jp：消費者庁は12月18日、平南商事がリコール中の「HAIARA モバイルバッテリー」で、10月に当該製品および周辺を焼損する火災事故が起きたことを公表した。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462803/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 14:40:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-738be69c7b01</guid>
+    </item>
+    <item>
+      <title>LINEヤフー、Agent iに「情報収集」エージェント追加　300以上のテーマをAIが整理</title>
+      <description>ケータイ Watch：LINEヤフーは、AIエージェント「Agent i」で、ユーザーが興味のある300以上のテーマを対象にAIが情報を収集・整理し、ひとつのコンテンツとしてまとめて届ける「情報収集」エージェントの提供を開始した。</description>
+      <link>https://k-tai.watch.impress.co.jp/docs/news/2166495.html</link>
+      <pubDate>Mon, 21 Dec 2026 14:33:52 +0900</pubDate>
+      <guid isPermaLink="false">wire-8fd993342427</guid>
+    </item>
+    <item>
+      <title>アイデア1つでアニメが作れるAIツール、その名も「Anime Studio」登場</title>
+      <description>ASCII.jp：動画AIサービスのHiggsfieldは12月19日、自分で考えたストーリーをもとに、オリジナルアニメを制作できるツール「Anime Studio」を公開した。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462802/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 14:30:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-54fedbcc10d5</guid>
+    </item>
+    <item>
+      <title>低遅延/低コストの「Gemini Helium」登場。性能はHydrogen並み</title>
+      <description>PC Watch：Gemini Hydrogen並みの性能を持ちつつ、レイテンシやコストを抑えた「Gemini Helium」が登場した。</description>
+      <link>https://pc.watch.impress.co.jp/docs/news/2166510.html</link>
+      <pubDate>Mon, 21 Dec 2026 14:23:07 +0900</pubDate>
+      <guid isPermaLink="false">wire-0537368fc516</guid>
+    </item>
+    <item>
+      <title>ソニーがリコール中の液晶テレビ「ブラビア」で火災事故</title>
+      <description>ASCII.jp：消費者庁は12月18日、ソニーイーエムシーエス（現 ソニーグローバルマニュファクチャリング＆オペレーションズ）がリコール中の液晶テレビ「ブラビア」で、本体を溶融する火災事故が起きたことを公表した。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462799/?rss</link>
+      <pubDate>Mon, 21 Dec 2026 14:20:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-03bf3b1882c7</guid>
+    </item>
+  </channel>
+</rss>
