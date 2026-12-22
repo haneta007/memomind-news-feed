@@ -1,110 +1,86 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
-    <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:08:27 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:16:53 +0900</lastBuildDate>
     <item>
-      <title>iKKO MindOne II 公開、ほぼ正方形・翻転カメラで5G対応</title>
-      <description>ほぼ正方形のカード型筐体と翻転式カメラを継承し5Gに対応した小型スマホの後継機が公開され、CESで展示予定。</description>
-      <link>https://news.mydrivers.com/1/1174/1174949.htm</link>
-      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-22-01</guid>
+      <title>REDMI Note 18シリーズ 中国発表・即日発売</title>
+      <description>REDMI Note 18シリーズ3機種が中国で正式発表され即日発売、価格は1,499元からでPro Maxは10,080mAhバッテリーを搭載する。</description>
+      <link>https://mobile.zol.com.cn/1287/12876918.html</link>
+      <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-23-01</guid>
     </item>
-    
     <item>
-      <title>TCL TAB A1 Plus NXTPAPER 韓国発売、12.2型・2.4K・120Hz</title>
-      <description>12.2型2.4K・120HzのNXTPAPERディスプレイを搭載したタブレットが韓国で発売された。</description>
-      <link>https://newspim.com/news/view/20261221000125</link>
-      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-22-02</guid>
+      <title>Teclast T70Max 国内発売</title>
+      <description>14.45型2.5Kディスプレイと10,000mAhバッテリーを備えたTeclast T70Maxが国内発売され、発売記念価格は36,900円。</description>
+      <link>https://mantan-web.jp/prtimes/article/20261222prt00m200000034a.html</link>
+      <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-23-02</guid>
     </item>
-    
     <item>
-      <title>MSI Cyborg 15 C3M 発表、Core Ultra X7 358H搭載</title>
-      <description>Core Ultra X7 358Hを搭載し内蔵GPUでゲーミングを狙う15.6型ノートPCが発表された。</description>
-      <link>https://news.17173.com/content/12212026/093248323.shtml</link>
-      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-22-03</guid>
+      <title>GIGABYTE AERO AION 16 実機リーク</title>
+      <description>NVIDIA RTX Spark搭載とされる未発表の16型ノートPC、GIGABYTE AERO AION 16の実機情報がリークとして報じられた。</description>
+      <link>https://innovative-production.jp/news/nvidia-rtx-spark-n1x-ces-2027-gaming-laptops-aero-aion-legion-7n-deep-dive</link>
+      <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-23-03</guid>
     </item>
-    
     <item>
-      <title>Jolla SmartPad 発表・予約開始、背面E Inkカバー選択可</title>
-      <description>表がAMOLEDで背面にE Inkカバーを選択できるタブレットが発表され、€649から予約開始した。</description>
-      <link>https://www.galaxus.de/en/page/smartpad-jollas-tablet-is-released-with-an-optional-e-ink-display-44793</link>
-      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-22-04</guid>
+      <title>Bigme B6 Pro モノクロ版（4G対応）発売</title>
+      <description>6型300PPIモノクロE Inkと4G通信を備えたBigme B6 Proモノクロ版が1,999元で発売されたと報じられた。</description>
+      <link>https://epaperia.org/News/9872.html</link>
+      <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-23-04</guid>
     </item>
-    
     <item>
-      <title>KONKR POCKET ADVANCE 国内正規版に新色2色追加</title>
-      <description>Helio G90T搭載のAndroid携帯ゲーム機の国内正規版に新色2色が追加され、25,800円で発売された。</description>
-      <link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2166301.html</link>
-      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-22-05</guid>
+      <title>ZEISS XRRX MemoMind One向け度付きソリューション展開</title>
+      <description>ZEISSがディスプレイ内蔵ARグラス向け度付きソリューションXRRXを展開し、最初の対応機としてMemoMind Oneが中国と米国で提供開始された。</description>
+      <link>https://mafo-optics.com/zeiss-launches-first-prescription-solution-for-ar-glasses/</link>
+      <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-23-06</guid>
     </item>
-    
     <item>
-      <title>llama.cpp b13581、MoEキャッシュのウォームアップがデフォルト化</title>
-      <description>llama.cppがb13581まで進み、MoEキャッシュのロード時ウォームアップがデフォルト有効になった。</description>
-      <link>https://innovative-production.jp/en/news/llama-cpp-b13566-adreno-iq-moe-warmup-quark-cuda</link>
-      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-22-07</guid>
+      <title>llama.cpp b13636 Vulkan FP8 KV Flash Attention追加</title>
+      <description>llama.cpp b13636でVulkanバックエンドにFP8 KV Flash Attentionが追加され、Radeon系で長文脈処理の高速化がPR計測で示された。</description>
+      <link>https://innovative-production.jp/en/news/llama-cpp-b13636-vulkan-fp8-kv-flash-attention-r9700-rtx3090-benchmarks</link>
+      <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-23-07</guid>
     </item>
-    
     <item>
-      <title>Prime Intellect INTELLECT-4 公開、284B MoEオープンウェイト</title>
-      <description>Prime Intellectが総284B・活性13BのMoEでエージェント向けに学習されたオープンウェイトINTELLECT-4をMITライセンスで公開した。</description>
-      <link>https://newshot.cc/article/20261221/prime-intellect-releases-intellect-4-a-284b-open-weight-agent-model</link>
-      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-22-08</guid>
+      <title>Moonshot Kimi K3.2 Flash 公開</title>
+      <description>Moonshotが1Mコンテキスト対応のKimi K3.2 Flashを公開し、APIとオープンウェイトは数週間内に提供予定とされた。</description>
+      <link>https://modelbrief.app/kimi-k3-2-flash/articles/launch-overview/</link>
+      <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-23-08</guid>
     </item>
-    
     <item>
-      <title>ASRock B760 Pro RS/D4 Gen5 WiFi 発売、DDR4のままPCIe 5.0追加</title>
-      <description>DDR4対応のままPCIe 5.0 x16スロットを追加したASRock製マザーボードが19,980円で発売された。</description>
-      <link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2166300.html</link>
-      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-22-09</guid>
+      <title>Okinos Air Cross Starship 国内登場</title>
+      <description>デュアルエアフロー構造のミドルタワーケースOkinos Air Cross Starshipが10,980円で国内発売された。</description>
+      <link>https://akiba-pc.watch.impress.co.jp/docs/news/news/2166302.html</link>
+      <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-23-09</guid>
     </item>
-    
     <item>
-      <title>Oura Ring、GPSなしの距離・ペース推定が全世界展開完了</title>
-      <description>Oura RingでGPSのない環境でも心拍と腕の振りから距離とペースを推定する機能の全世界展開が完了した。</description>
-      <link>https://yomimono.id/oura-ring-adds-distance-and-pace-estimates-without-a-phone</link>
-      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-22-11</guid>
+      <title>Galaxy Watchシリーズへ One UI 9 Watch 正式版配信拡大</title>
+      <description>Wear OS 7ベースのOne UI 9 Watch正式版がGalaxy Watch7 LTE、Watch Ultra、Watch6シリーズへ韓国で配信拡大された。</description>
+      <link>https://gadget-cafe.jp/samsung/galaxy-watch7-lte-ultra-one-ui-9-watch-wear-os-7/</link>
+      <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-23-10</guid>
     </item>
-    
     <item>
-      <title>TANCHJIM KASIER 国内発売、1DD＋4BA構成</title>
-      <description>1DD＋4BA構成の有線イヤホンTANCHJIM KASIERが25,440円前後で国内発売された。</description>
-      <link>https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=161230/</link>
-      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-22-12</guid>
+      <title>iFLYTEK AI翻訳イヤホン 一般販売開始</title>
+      <description>60言語の双方向リアルタイム翻訳に対応するiFLYTEK AI翻訳イヤホンが64,800円で国内一般販売を開始した。</description>
+      <link>https://news.kakaku.com/prdnews/cd=kaden/ctcd=2046/id=161260/</link>
+      <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-23-12</guid>
     </item>
-    
     <item>
-      <title>パソコン工房 LEVEL∞『FFXIV: 白銀のワンダラー』推奨PC 発売</title>
-      <description>パソコン工房が『FFXIV: 白銀のワンダラー』推奨PCを発売し、RX 9070 XT搭載モデルは38万9,800円。</description>
-      <link>https://news.mynavi.jp/article/20261221-5580143/</link>
-      <pubDate>Tue, 22 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-22-13</guid>
+      <title>Acer ProDesigner PE270Xsmipruzx 発売</title>
+      <description>27型5K IPSとAdobe RGB 99%／DCI-P3 99%を備えたクリエイター向けモニターAcer ProDesigner PE270Xsmipruzxが99,980円で発売された。</description>
+      <link>https://monoqlo.tokyo/date/2026/12/22/</link>
+      <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-23-13</guid>
     </item>
-    
-<item><title>自宅で使うなら大画面がうれしい！ DVDドライブ付き17.3型ノートPCが2万円オフ</title><description>ASCII.jp：mouseの17.3型ノートPC「F7-I5U01BK-B」が冬の大感謝セールで2万円オフ。</description><link>https://ascii.jp/elem/000/004/463/4463249/?rss</link><pubDate>Tue, 22 Dec 2026 22:00:00 +0000</pubDate><guid isPermaLink="false">wire-9f17963fb623</guid></item>
-<item><title>36万円超えのThinkPadが44％オフ！ 14型Copilot+ PCが19万円台に</title><description>ASCII.jp：Lenovoの14型ノートPC「ThinkPad T14s Gen 6 ILL」がボーナスセールで44％オフ。</description><link>https://ascii.jp/elem/000/004/463/4463245/?rss</link><pubDate>Tue, 22 Dec 2026 22:00:00 +0000</pubDate><guid isPermaLink="false">wire-21a69a20688b</guid></item>
-<item><title>段差や階段を越える電動車いす「AVEST ARK」開発へ</title><description>ASCII.jp：LIFEHUB株式会社は12月16日、直接公募による普通株式の募集を12月15日に開始したと発表した。</description><link>https://ascii.jp/elem/000/004/462/4462798/?rss</link><pubDate>Tue, 22 Dec 2026 22:00:00 +0000</pubDate><guid isPermaLink="false">wire-0d2ba6f4dc4d</guid></item>
-<item><title>あなたが買ったPC、本当にメーカーから届いてますか？デルなら安心の理由 ～頭を悩ませるIT担当者にDell Proシリーズの高セキュリティと対策を解説[Sponsored]</title><description>PC Watch：企業を狙ったサイバー攻撃は連日のように報じられている。</description><link>https://pc.watch.impress.co.jp/docs/topic/special/2164485.html</link><pubDate>Tue, 22 Dec 2026 21:30:00 +0000</pubDate><guid isPermaLink="false">wire-90d36b402065</guid></item>
-<item><title>4万円台の31.5型4Kモニター、INNOCN「D32U1」。65W給電に対応</title><description>PC Watch：INNOCNは12月21日、31.5型のIPSパネルを採用した4K UHD(3,840×2,160ドット)のビジネスモニター「D32U1」を発売した。</description><link>https://pc.watch.impress.co.jp/docs/news/2167109.html</link><pubDate>Tue, 22 Dec 2026 21:21:00 +0000</pubDate><guid isPermaLink="false">wire-d10cace3e879</guid></item>
-<item><title>【PC短評】5.5型タッチ液晶&amp;バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」</title><description>PC Watch：天空が12月4日に発表した「TENKU PICO 5」は、5.5型フルHDタッチ液晶と4,000mAhバッテリを内蔵したタブレットタイプの超小型Windows PCだ。</description><link>https://pc.watch.impress.co.jp/docs/column/short-review/2167013.html</link><pubDate>Tue, 22 Dec 2026 21:14:00 +0000</pubDate><guid isPermaLink="false">wire-d89ad8719f59</guid></item>
-<item><title>【AIこんな感じで使ってます】拡張性に乏しい衰えゆく筆者の脳。じゃあどうする？月額課金で第二の脳を育てろ</title><description>PC Watch：12月半ば、在宅勤務をいいことに、昼休みにソファでスヤスヤ寝ていた筆者の携帯にPC Watchのリューさんから連絡が入った。</description><link>https://pc.watch.impress.co.jp/docs/column/ai-relay/2166990.html</link><pubDate>Tue, 22 Dec 2026 21:11:00 +0000</pubDate><guid isPermaLink="false">wire-447abbe30727</guid></item>
-<item><title>【大原雄介の半導体業界こぼれ話】抱き付かないと傍受が難しい通信「Wi-R」が量産へ。DDR6の96bitは中途半端？</title><description>PC Watch：筆者執筆のDRAM/フラッシュ価格動向周りの話は別記事でご紹介したし、その中でNVIDIAのちょっとした動向にも触れたので、その辺の話は今回のコラムで全部割愛したい。</description><link>https://pc.watch.impress.co.jp/docs/column/tidbit/2166859.html</link><pubDate>Tue, 22 Dec 2026 21:03:00 +0000</pubDate><guid isPermaLink="false">wire-bfc72b57cc41</guid></item>
-<item><title>[電子書籍人気ランキング] 電子書籍人気ランキング（12月11日～12月17日）</title><description>ケータイ Watch：今週の書籍ランキングは、トップから8位までを人気ファンタジー「十二国記」シリーズが独占！コミックは2位に『戦国小町苦労譚２１ 北近江の愁嘆』、破竹の勢いの信長軍！3位の『本好きの下剋上 第四部 13』は、本好きの領主候補生と運命の出会い！4位には、引き抜きが進むヒーロー協会…『ワンパンマン 38』がランクインしました。</description><link>https://k-tai.watch.impress.co.jp/docs/ranking/galapagos_ranking/2166854.html</link><pubDate>Tue, 22 Dec 2026 21:00:00 +0000</pubDate><guid isPermaLink="false">wire-0b2d050feeb0</guid></item>
-<item><title>【本日みつけたお買い得品】約3万円引き！ファンが付いて背中の動きにも追従するLiberNovoの電動チェア</title><description>PC Watch：Amazonにおいて、LiberNovoのオフィスチェアがタイムセール中。</description><link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2167122.html</link><pubDate>Tue, 22 Dec 2026 16:30:13 +0000</pubDate><guid isPermaLink="false">wire-e594b90485f5</guid></item>
-<item><title>【本日みつけたお買い得品】AmazonベーシックのUSB Type-C電源タップが674円オフ</title><description>PC Watch：Amazonにて電源タップがタイムセール中。</description><link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2167116.html</link><pubDate>Tue, 22 Dec 2026 16:17:06 +0000</pubDate><guid isPermaLink="false">wire-57411e9e9102</guid></item>
-<item><title>[本日の一品]スマホ充電もできる電動空気入れ、車載しておくと何かと便利</title><description>ケータイ Watch：電動空気入れと言えば、かつてはクルマのシガーソケットを電源にして、クルマのタイヤに空気を入れるという自家発電タイプが主流だったように思います。</description><link>https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2167078.html</link><pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate><guid isPermaLink="false">wire-81e817f5b651</guid></item>
-</channel>
+  </channel>
 </rss>
