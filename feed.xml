@@ -1,8 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0"><channel><title>ガジェットニュース by レオパ</title>
+<rss version="2.0">
+  <channel>
+    <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:08:27 +0900</lastBuildDate><item>
+    <lastBuildDate>Wed, 23 Dec 2026 14:08:08 +0900</lastBuildDate>
+    <item>
       <title>REDMI Note 18シリーズ 中国発表・即日発売</title>
       <description>REDMI Note 18シリーズ3機種が中国で正式発表され即日発売、価格は1,499元からでPro Maxは10,080mAhバッテリーを搭載する。</description>
       <link>https://mobile.zol.com.cn/1287/12876918.html</link>
@@ -79,4 +82,89 @@
       <pubDate>Wed, 23 Dec 2026 06:45:00 +0900</pubDate>
       <guid isPermaLink="false">2026-12-23-13</guid>
     </item>
-    <item><title>エレコム、ミスト搭載・高水圧シャワーヘッド2機種を2980円から発売</title><description>ASCII.jp：エレコムは、ミストを含む6種類のシャワーモードを備えた「HAWMSL01」と、3種類の水流を搭載した高水圧モデル「HAWMSL02」を発売した。</description><link>https://ascii.jp/elem/000/004/463/4463507/?rss</link><pubDate>Wed, 23 Dec 2026 13:00:00 +0900</pubDate><guid isPermaLink="false">wire-a55afb85f1f9</guid></item><item><title>キャンプや防災に！ エレコムが最大60Wの折りたたみ式ソーラーパネルを発売</title><description>ASCII.jp：エレコムは、アウトドアブランド「NESTOUT」から折りたたみ式ソーラーチャージャー「SOLAR-60」を発売した。</description><link>https://ascii.jp/elem/000/004/463/4463506/?rss</link><pubDate>Wed, 23 Dec 2026 12:45:00 +0900</pubDate><guid isPermaLink="false">wire-e560ce5b8a2f</guid></item><item><title>全国銀行協会、スマホの不正利用に注意喚起　iPhoneは広告、Androidは偽アプリに警戒</title><description>ケータイ Watch：全国銀行協会（全銀協）は21日、スマートフォンの不正プログラムへの感染や、アカウント情報などを狙うフィッシング詐欺について注意喚起を発表した。</description><link>https://k-tai.watch.impress.co.jp/docs/news/2167246.html</link><pubDate>Wed, 23 Dec 2026 12:42:03 +0900</pubDate><guid isPermaLink="false">wire-f6038571bed2</guid></item><item><title>「NURO光」でゲーミングルーターオプションが提供開始、占有IPの割り当ても</title><description>ケータイ Watch：ソニーネットワークコミュニケーションズは22日、光回線サービス「NURO光」でルーターオプション「ゲーミングルーター」の提供を開始した。</description><link>https://k-tai.watch.impress.co.jp/docs/news/2167247.html</link><pubDate>Wed, 23 Dec 2026 12:28:04 +0900</pubDate><guid isPermaLink="false">wire-3e6aeb7b6bdc</guid></item><item><title>【本日みつけたお買い得品】伊藤園のむぎ茶24本がAmazonクリスマスSaleでオトク</title><description>PC Watch：Amazonでは12月17日から23日までクリスマスSaleを開催中だ。</description><link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2167234.html</link><pubDate>Wed, 23 Dec 2026 12:15:08 +0900</pubDate><guid isPermaLink="false">wire-fe8034715bc2</guid></item><item><title>エレコム、最大77100mAhの防水・耐衝撃モバイルバッテリー「NESTOUT」発売</title><description>ASCII.jp：エレコムは、防水・防塵・耐衝撃性能を備えた大容量モバイルバッテリー「NESTOUT BATTERY シリーズB」を12月下旬より順次発売する。</description><link>https://ascii.jp/elem/000/004/463/4463441/?rss</link><pubDate>Wed, 23 Dec 2026 12:15:00 +0900</pubDate><guid isPermaLink="false">wire-4572633ec6a2</guid></item><item><title>年末年始はコレで行く！「ジージェネ」今後のロードマップ公開「SpecIIマジか」「まさかの2年連続シンｗ」</title><description>ASCII.jp：バンダイナムコエンターテインメントは「SDガンダム ジージェネレーション エターナル」のロードマップを公開。</description><link>https://ascii.jp/elem/000/004/463/4463445/?rss</link><pubDate>Wed, 23 Dec 2026 12:10:00 +0900</pubDate><guid isPermaLink="false">wire-bb18b90d5830</guid></item><item><title>「みずほ銀行アプリ」iOS 18未満の対応終了、OS更新やWeb版案内</title><description>ケータイ Watch：みずほ銀行は、「みずほ銀行アプリ」のiOS 18未満への対応を終了する。</description><link>https://k-tai.watch.impress.co.jp/docs/news/2167224.html</link><pubDate>Wed, 23 Dec 2026 12:07:43 +0900</pubDate><guid isPermaLink="false">wire-5a0291e79eec</guid></item><item><title>【本日から】990円でとんかつも唐揚げも海老フライも！ 松のやのオードブルが使えるのでは</title><description>ASCII.jp：とんかつチェーン「松のや」は、揚げ物6種類を盛り合わせた「松のやオードブル」を販売します。</description><link>https://ascii.jp/elem/000/004/463/4463505/?rss</link><pubDate>Wed, 23 Dec 2026 12:05:00 +0900</pubDate><guid isPermaLink="false">wire-7da3c8cc21e6</guid></item><item><title>EVが安くなる？ 中国で始まった「普通のコンテナ」で電池を運ぶという革命</title><description>ASCII.jp：CATLのリチウムイオン電池を汎用の海上コンテナ20本に積んだ専用列車が、福建省の寧徳陸港を出発した。</description><link>https://ascii.jp/elem/000/004/463/4463447/?rss</link><pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate><guid isPermaLink="false">wire-346faadea284</guid></item><item><title>サムスン、GPU性能が最大33％向上した「Exynos 2700」発表 日本版Galaxy S27にも搭載か</title><description>ASCII.jp：サムスンは次世代スマホ向けプロセッサー「Exynos 2700」を発表した。</description><link>https://ascii.jp/elem/000/004/463/4463446/?rss</link><pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate><guid isPermaLink="false">wire-2c029ce31e32</guid></item><item><title>ビックカメラ、12月25日までteppayで最大35％還元！ 年末年始はd払いもお得</title><description>ASCII.jp：ビックカメラでは12月25日まで、teppayのコード決済で最大35％相当のポイントが還元される。</description><link>https://ascii.jp/elem/000/004/463/4463444/?rss</link><pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate><guid isPermaLink="false">wire-78c0505abba6</guid></item></channel></rss>
+    <item>
+      <title>エレコム、LEDランプ・自動停止機能付き充電式電動ドライバー2機種を3599円で発売</title>
+      <description>ASCII.jp：エレコムは、充電式電動ドライバー「TL-EDL4」と「TL-EDI4」を12月下旬に発売する。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463533/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-4091cc106d00</guid>
+    </item>
+    <item>
+      <title>大晦日、深夜0時の鶴ヶ城へ。新年を天守閣で迎える2027年は、特別な年になりそうな予感！「鶴ヶ城元旦登閣」</title>
+      <description>ASCII.jp：2027年1月1日、会津若松市の鶴ヶ城で特別開館「鶴ヶ城元旦登閣」が開催。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463405/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 14:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-60ec0ae0e897</guid>
+    </item>
+    <item>
+      <title>【本日から3日間】つけ麺に「全部のせ」が無料！ 三田製麺所のクリスマス企画</title>
+      <description>ASCII.jp：「三田製麺所」は本日12月23日から対象の麺類を注文すると「全部のせトッピング」が無料になるクリスマス企画「三田クロース」を開催します。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463529/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 13:10:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-1856369a724d</guid>
+    </item>
+    <item>
+      <title>エレコム、ミスト搭載・高水圧シャワーヘッド2機種を2980円から発売</title>
+      <description>ASCII.jp：エレコムは、ミストを含む6種類のシャワーモードを備えた「HAWMSL01」と、3種類の水流を搭載した高水圧モデル「HAWMSL02」を発売した。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463507/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-a55afb85f1f9</guid>
+    </item>
+    <item>
+      <title>キャンプや防災に！ エレコムが最大60Wの折りたたみ式ソーラーパネルを発売</title>
+      <description>ASCII.jp：エレコムは、アウトドアブランド「NESTOUT」から折りたたみ式ソーラーチャージャー「SOLAR-60」を発売した。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463506/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 12:45:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-e560ce5b8a2f</guid>
+    </item>
+    <item>
+      <title>エレコム、最大77100mAhの防水・耐衝撃モバイルバッテリー「NESTOUT」発売</title>
+      <description>ASCII.jp：エレコムは、防水・防塵・耐衝撃性能を備えた大容量モバイルバッテリー「NESTOUT BATTERY シリーズB」を12月下旬より順次発売する。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463441/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 12:15:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-4572633ec6a2</guid>
+    </item>
+    <item>
+      <title>年末年始はコレで行く！「ジージェネ」今後のロードマップ公開「SpecIIマジか」「まさかの2年連続シンｗ」</title>
+      <description>ASCII.jp：バンダイナムコエンターテインメントは「SDガンダム ジージェネレーション エターナル」のロードマップを公開。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463445/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 12:10:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-bb18b90d5830</guid>
+    </item>
+    <item>
+      <title>【本日から】990円でとんかつも唐揚げも海老フライも！ 松のやのオードブルが使えるのでは</title>
+      <description>ASCII.jp：とんかつチェーン「松のや」は、揚げ物6種類を盛り合わせた「松のやオードブル」を販売します。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463505/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 12:05:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-7da3c8cc21e6</guid>
+    </item>
+    <item>
+      <title>EVが安くなる？ 中国で始まった「普通のコンテナ」で電池を運ぶという革命</title>
+      <description>ASCII.jp：CATLのリチウムイオン電池を汎用の海上コンテナ20本に積んだ専用列車が、福建省の寧徳陸港を出発した。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463447/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-346faadea284</guid>
+    </item>
+    <item>
+      <title>サムスン、GPU性能が最大33％向上した「Exynos 2700」発表 日本版Galaxy S27にも搭載か</title>
+      <description>ASCII.jp：サムスンは次世代スマホ向けプロセッサー「Exynos 2700」を発表した。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463446/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-2c029ce31e32</guid>
+    </item>
+    <item>
+      <title>ビックカメラ、12月25日までteppayで最大35％還元！ 年末年始はd払いもお得</title>
+      <description>ASCII.jp：ビックカメラでは12月25日まで、teppayのコード決済で最大35％相当のポイントが還元される。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463444/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-78c0505abba6</guid>
+    </item>
+    <item>
+      <title>iPhone、他社のスマートウォッチでも通知に返信可能に 日本で2027年に機能開放へ</title>
+      <description>ASCII.jp：公正取引委員会によると、アップルは2027年、日本で他社のスマートウォッチなどにiPhoneとの連携機能を開放する予定だ。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463442/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-ce8cf6353b37</guid>
+    </item>
+  </channel>
+</rss>
