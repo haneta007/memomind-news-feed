@@ -4,7 +4,7 @@
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:08:13 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:08:16 +0900</lastBuildDate>
     <item>
       <title>REDMI Note 18シリーズ 中国発表・即日発売</title>
       <description>REDMI Note 18シリーズ3機種が中国で正式発表され即日発売、価格は1,499元からでPro Maxは10,080mAhバッテリーを搭載する。</description>
@@ -83,6 +83,13 @@
       <guid isPermaLink="false">2026-12-23-13</guid>
     </item>
     <item>
+      <title>1回の充電で約3週間も使える！ 心電図まで測れる「HUAWEI WATCH GT 7 Pro」が5万円切り</title>
+      <description>ASCII.jp：ファーウェイのスマートウォッチ「HUAWEI WATCH GT 7 Pro」がAmazonで割引対象。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463504/?rss</link>
+      <pubDate>Wed, 23 Dec 2026 21:30:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-13a972bd675f</guid>
+    </item>
+    <item>
       <title>ファーウェイ、人気のイヤーカフ型イヤホンに新色「カレープレイ」 三原色のカラーが印象的！</title>
       <description>ASCII.jp：ファーウェイ・ジャパンは、オープンイヤー／イヤーカフ型イヤホン「HUAWEI FreeClip 2」の新色として、「カラープレイ」を追加。</description>
       <link>https://ascii.jp/elem/000/004/463/4463800/?rss</link>
@@ -158,13 +165,6 @@
       <link>https://ascii.jp/elem/000/004/462/4462820/?rss</link>
       <pubDate>Wed, 23 Dec 2026 20:00:00 +0900</pubDate>
       <guid isPermaLink="false">wire-3b56bcc8f660</guid>
-    </item>
-    <item>
-      <title>インプレス、「Watch+」「インプレスID」の会員情報も漏洩の可能性　不正アクセスで</title>
-      <description>ケータイ Watch：インプレスは、親会社のインプレスホールディングスが管理する会員管理サーバーへの不正アクセスで、「Watch+」と「インプレスID」の会員情報も外部に漏洩した可能性があると発表した。</description>
-      <link>https://k-tai.watch.impress.co.jp/docs/news/2167443.html</link>
-      <pubDate>Wed, 23 Dec 2026 19:51:55 +0900</pubDate>
-      <guid isPermaLink="false">wire-c762e39e91f0</guid>
     </item>
   </channel>
 </rss>
