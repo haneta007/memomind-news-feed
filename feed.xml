@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:16:51 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:08:15 +0900</lastBuildDate>
     <item>
       <title>OPPO Reno 17 5G／Reno 17 F 5G インドネシア発売</title>
       <description>OPPO Reno 17 5GとReno 17 F 5Gがインドネシアで発売され、8,000mAh／7,000mAhの大容量バッテリーと50MP望遠カメラを搭載する。</description>
@@ -89,6 +89,90 @@
       <link>https://fabscene.com/new/news/algomatic-dynamics-ad-yubi-gripper-two-finger-robot-gripper/</link>
       <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
       <guid isPermaLink="false">2026-12-24-13</guid>
+    </item>
+    <item>
+      <title>RX 9070 XT搭載の限定グラボ、UVで浮かぶ古代エジプト文字</title>
+      <description>ASCII.jp：CFD販売は、PowerColorのRadeon RX 9070 XT搭載限定グラフィックボード「RX9070XT 16G-E/OC/UV」を12月25日に発売する。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463439/?rss</link>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-4c1e90726b2f</guid>
+    </item>
+    <item>
+      <title>ケンタッキー、最大1745万人分の会員情報流出か　外部データ分析サービスに不正アクセス</title>
+      <description>ITmedia：KFCアプリでの注文、ネット予約、クリスマス予約の店頭受け取りには影響はない。</description>
+      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004360/</link>
+      <pubDate>Thu, 24 Dec 2026 07:43:19 +0900</pubDate>
+      <guid isPermaLink="false">wire-53f131908daa</guid>
+    </item>
+    <item>
+      <title>【本日から】餃子の王将「創業祭」！ 500円ごとに250円割引券をゲット</title>
+      <description>ASCII.jp：餃子の王将の「2026年創業祭」が本日スタート！12月24日・25日の2日間、餃子の王将では、会計500円ごとに250円割引券を1枚プレゼントするキャンペーンを実施します。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463802/?rss</link>
+      <pubDate>Thu, 24 Dec 2026 07:30:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-0a8cd9b7f211</guid>
+    </item>
+    <item>
+      <title>「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい　課金履歴など</title>
+      <description>ITmedia：漏えいを確認した情報は、バンダイナムコIDのアカウントを管理するための識別番号、ゲームアカウントを管理するための識別番号、課金に関する情報（購入履歴）、IPアドレスなど。</description>
+      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004359/</link>
+      <pubDate>Thu, 24 Dec 2026 07:26:15 +0900</pubDate>
+      <guid isPermaLink="false">wire-bb25a2877874</guid>
+    </item>
+    <item>
+      <title>SpaceX、ウクライナでのStarlink利用制限を認める　契約外の軍事利用が理由</title>
+      <description>ITmedia：SpaceXは、10月にウクライナで実施した衛星通信「Starlink」の利用制限について、契約外のドローン軍事利用を防ぐ措置だったと認めた。時速80マイル超の通信を制限したが、後にウクライナ支配地域では解除。</description>
+      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004358/</link>
+      <pubDate>Thu, 24 Dec 2026 07:18:36 +0900</pubDate>
+      <guid isPermaLink="false">wire-7b1c55113da6</guid>
+    </item>
+    <item>
+      <title>ドコモ、5G SAで出遅れ　巻き返しは長期戦か</title>
+      <description>ASCII.jp：5G SAの普及をめぐり、携帯大手3社の明暗が分かれてきた。人口カバー率9割水準に達したauとソフトバンクに対し、ドコモは通信障害が相次ぎ、契約数も300万回線にとどまる。なぜここまで差がついたのか。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463674/?rss</link>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-373b260e4a38</guid>
+    </item>
+    <item>
+      <title>約899gの漆黒モバイル！VAIO「SX12 ALL BLACK EDITION」は持ち歩く仕事の相棒</title>
+      <description>ASCII.jp：毎日持ち歩くノートは、軽さと見た目の質感の両方で選びたい。そんな人に目を向けてほしいのが、VAIOの「SX12 ALL BLACK EDITION」だ。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463623/?rss</link>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-91aa1fe1894f</guid>
+    </item>
+    <item>
+      <title>17.3型の大画面で作業効率アップ！「mouse K7-I7G50BK-A」は本気仕事の相棒</title>
+      <description>ASCII.jp：腰を据えて重い作業を進めるから、画面の大きさと処理性能の両方を確保したい。そんな人にピッタリなのが、マウスコンピューターの「mouse K7-I7G50BK-A」だ。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463621/?rss</link>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-7b81ad2e3fb6</guid>
+    </item>
+    <item>
+      <title>スナドラ搭載の14型！レノボ「IdeaPad Vibe Gen 12」は事務仕事の相棒にピッタリ</title>
+      <description>ASCII.jp：他のマシンとは違う、新しいSoCを試してみたい。そんな人に目を向けてほしいのが、レノボの「IdeaPad Vibe Gen 12」だ。</description>
+      <link>https://ascii.jp/elem/000/004/463/4463617/?rss</link>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-dd699f9131fc</guid>
+    </item>
+    <item>
+      <title>検品カメラで査定とEC出品を自動化、店頭在庫をEC併売</title>
+      <description>ASCII.jp：nook株式会社は12月15日、リユース事業者向けAIエージェントシステム「フクダスAI」の提供開始と、シードラウンドで総額約1億円の資金調達を発表した。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462806/?rss</link>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-9bd534a76090</guid>
+    </item>
+    <item>
+      <title>自社開発システムで遠隔制御する系統用蓄電所が稼働、複数の電力市場へ段階参入</title>
+      <description>ASCII.jp：株式会社操電は12月16日、株式会社マルエイコーポレーションが所有する和歌山県海南市の系統用蓄電所（和歌山海南発電所）において、12月15日から運転を開始したと発表した。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462804/?rss</link>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-6d8d34ab84ce</guid>
+    </item>
+    <item>
+      <title>ソニー発スタートアップ、一粒の塩ほどの超小型チップで高出力レーザーを実現</title>
+      <description>ASCII.jp：SCALE photonics株式会社は12月16日、J-KISS型新株予約権の発行により、プレシードラウンドで総額2.2億円の資金調達を実施したと発表した。</description>
+      <link>https://ascii.jp/elem/000/004/462/4462426/?rss</link>
+      <pubDate>Thu, 24 Dec 2026 07:00:00 +0900</pubDate>
+      <guid isPermaLink="false">wire-45d6025dee47</guid>
     </item>
   </channel>
 </rss>
