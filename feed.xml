@@ -1,94 +1,87 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:08:55 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:17:08 +0900</lastBuildDate>
     <item>
-      <title>OPPO Reno 17 5G／Reno 17 F 5G インドネシア発売</title>
-      <description>OPPO Reno 17 5GとReno 17 F 5Gがインドネシアで発売され、8,000mAh／7,000mAhの大容量バッテリーと50MP望遠カメラを搭載する。</description>
-      <link>https://www.gadgets360.com/mobiles/news/oppo-reno-17-5g-series-price-launch-specifications-features-12503227</link>
-      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-24-01</guid>
+      <title>OPPO A7 Ultra 中国発表、12,000mAhバッテリー搭載</title>
+      <link>https://arabhardware.net/en/news/oppo-a7-ultra-china-launch</link>
+      <description>OPPOは12,000mAhバッテリーと80W充電、IP69Kを備えたAシリーズ最上位「A7 Ultra」を中国で発表し予約を開始した。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-25-01</guid>
     </item>
     <item>
-      <title>HUAWEI MatePad Air Z トルコ先行販売開始</title>
-      <description>HUAWEI MatePad Air Zがトルコで先行販売を開始し、12型ディスプレイとキーボード同梱で24,700TLから販売される。</description>
-      <link>https://consumer.huawei.com/en/tablets/matepad-air-z/specs/</link>
-      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-24-02</guid>
+      <title>Lenovo ERAZER Mini 800 5G 中国発売開始、8.8型165Hz搭載</title>
+      <link>https://aifeed.cc/article/20261223/lenovo-e-sports-mini-800-5g-small-tablet-goes-on-sale-8-8-inch-165hz-display</link>
+      <description>Lenovoは8.8型3K・165HzディスプレイとDimensity 8300、5G通話対応を備えた小型タブレット「ERAZER Mini 800 5G」を中国で発売した。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-25-02</guid>
     </item>
     <item>
-      <title>Acer TravelMate P4 14 AI／P2 14 AI 全8モデル国内発表</title>
-      <description>Acer Japanが法人・文教向けAIノートPC TravelMate P4 14 AIとP2 14 AIの全8モデルを国内発表した。</description>
-      <link>https://www.acer.com/jp-ja/about/news</link>
-      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-24-03</guid>
+      <title>LG gram Pro 新3モデル国内発表、2027年1月発売</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2167821.html</link>
+      <description>LGはCore Ultra 7 355やRyzen AI 7 450を搭載し1,199〜1,379gに抑えた「gram Pro」17型・16型の新3モデルを国内発表した。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-25-03</guid>
     </item>
     <item>
-      <title>ModRetro Chromatic ベータファームウェア v5.13 公開</title>
-      <description>ModRetro Chromatic向けベータファームウェアv5.13が公開され、セーブステートや巻き戻し機能が追加された。</description>
-      <link>https://modretro.com/blogs/blog/new-chromatic-beta-program</link>
-      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-24-05</guid>
+      <title>Hanvon 手写办公本 M10 Max 発表、13.3型300PPI E Ink搭載</title>
+      <link>https://www.ithome.com/1/047/190.htm</link>
+      <description>Hanvonは13.3型300PPI E InkとDragonwing QCS8550、8,192段階筆圧ペンを備えた手書き端末「手写办公本 M10 Max」を中国で発表した。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-25-04</guid>
     </item>
     <item>
-      <title>Rokid Color／Rokid Glasses 2／Rokid Ring を発表</title>
-      <description>RokidがCES 2027に向けてフルカラーARグラスRokid Color、単色モデルのGlasses 2、リング型コントローラRingの3製品を発表した。</description>
-      <link>https://smartglassesdaily.com/en/article/rokid-unveils-full-color-ar-frames-rokid-glasses-2-and-gesture-ring-045cw</link>
-      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-24-06</guid>
+      <title>Retroid Pocket Flip 3 デザイン公開</title>
+      <link>https://hypebeast.com/2026/12/retroid-retroid-pocket-flip-3-reveal-info</link>
+      <description>Retroidはシングルスクリーンのクラムシェル型Android携帯ゲーム機「Pocket Flip 3」の外観とボタン配置を公開した。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-25-05</guid>
     </item>
     <item>
-      <title>llama.cpp b13656 公開とggml-rpc脆弱性情報</title>
-      <description>llama.cppの新ビルドb13656が公開されるとともに、ggml-rpcの脆弱性CVE-2026-158483が公開された。</description>
-      <link>https://theneuralcourier.com/stories/llama-cpp-b13656</link>
-      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-24-07</guid>
+      <title>Ollama v0.40.26-rc1公開、実験的ネイティブ・エージェントランタイム内蔵</title>
+      <link>https://aitamer.news/posts/ollama-v0-40-26-rc1-experimental-native-agent-runtime/</link>
+      <description>Ollamaはファイル編集やシェル実行を行う実験的なネイティブコーディングエージェントを内蔵したv0.40.26-rc1を公開した。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-25-07</guid>
     </item>
     <item>
-      <title>SGLang v1.0.1 リリース</title>
-      <description>推論ランタイムSGLang v1.0.1がリリースされ、21の新モデル対応やCUDA 13.4／PyTorch 2.15必須化が行われた。</description>
-      <link>https://innovative-production.jp/en/news/sglang-v1-0-1-21-models-cuda-13-4-nvfp4-online-release</link>
-      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-24-08</guid>
+      <title>Tencent Hy4.1 flash オープンウェイト公開、220B MoEで1Mコンテキスト対応</title>
+      <link>https://www.sumtok.com/en/news/tencent-hy4-1-flash-open-weights-220b-12b-active-1m-context</link>
+      <description>Tencentは総220B・活性約12BのMoEで1Mコンテキストに対応する「Hy4.1 flash」のオープンウェイトを公開した。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-25-08</guid>
     </item>
     <item>
-      <title>PowerColor Red Devil Radeon RX 9070 XT Relics Edition 国内発表</title>
-      <description>PowerColorの限定モデルRed Devil Radeon RX 9070 XT Relics Editionが国内発表され、12月25日に223,800円前後で発売される。</description>
-      <link>https://leveluplogy.jp/archives/46222</link>
-      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-24-09</guid>
+      <title>Crowxis CXI-A380-6G/SF/LP/BK 発表、1スロット・ロープロファイルのArc A380</title>
+      <link>https://www.cfd.co.jp/consumer/product/release/cxi-a380-6g-sf-lp-bk.html</link>
+      <description>CFD販売は厚さ18mmの1スロット・ロープロファイル仕様でIntel Arc A380と6GBメモリを搭載したグラフィックスカードを発表した。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-25-09</guid>
     </item>
     <item>
-      <title>KOSPET TANK T4／M4 Special Edition 国内発売</title>
-      <description>タフネス系スマートウォッチKOSPET TANK T4／M4 Special Editionが国内発売され、10ATM防水やデュアルバンドGPSを備える。</description>
-      <link>https://ascii.jp/elem/000/004/463/4463637/</link>
-      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-24-10</guid>
+      <title>HUAWEI Qingyun H9D30 発表、エアバッグ式24時間血圧測定対応</title>
+      <link>https://www.notebookcheck.net/Huawei-launches-new-blood-pressure-smartwatch-with-24-hour-monitoring.1487916.0.html</link>
+      <description>HUAWEIはストラップ内蔵エアバッグで24時間自動血圧測定を行う法人・医療向けスマートウォッチ「Qingyun H9D30」を発表した。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-25-10</guid>
     </item>
     <item>
-      <title>HeyPCB Aura Ring（Rev B.4）オープンソース設計公開</title>
-      <description>スマートリングHeyPCB Aura Ring Rev B.4の全設計がMITライセンスでオープンソース公開された。</description>
-      <link>https://innovative-production.jp/news/aura-ring-open-source-mit-titanium-smart-ring-vs-oura-4-5-guide</link>
-      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-24-11</guid>
+      <title>HUAWEI FreeClip 2 新色「カラープレイ」発表、2027年1月8日発売</title>
+      <link>https://ggc-japan.com/daily-gadget-news-20261224/</link>
+      <description>HUAWEIはイヤーカフ型オープンイヤーイヤホン「FreeClip 2」に三原色を組み合わせた新色「カラープレイ」を追加し予約を開始した。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-25-12</guid>
     </item>
     <item>
-      <title>AVIOT TE-V1R-GMH 予約開始</title>
-      <description>『グリッドマン ユニバース』コラボ完全ワイヤレスイヤホンAVIOT TE-V1R-GMHの予約が22,880円で開始された。</description>
-      <link>https://www.phileweb.com/news/d-av/202612/23/66687.html</link>
-      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-24-12</guid>
+      <title>Nextorage 新ブランド「N/U」立ち上げ、アクセサリ5製品発売</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2167780.html</link>
+      <description>Nextorageは新ブランド「N/U」からモバイルモニターやUSBメモリ、モバイルバッテリー、GaN充電器などアクセサリ5製品を発売した。</description>
+      <pubDate>Fri, 25 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-25-13</guid>
     </item>
-    <item>
-      <title>Algomatic Dynamics AD YUBI Gripper 発売</title>
-      <description>ロボットアーム用二指グリッパーAlgomatic Dynamics AD YUBI Gripperが115,000円（税抜）で発売された。</description>
-      <link>https://fabscene.com/new/news/algomatic-dynamics-ad-yubi-gripper-two-finger-robot-gripper/</link>
-      <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-24-13</guid>
-    </item>
-    <item><title>ついにイヤホンにまで4Kカメラが付いた。ところで、何に使うの？</title><description>ASCII.jp：4Kカメラを搭載したオープンイヤー型イヤホン「CamHear」の国内先行販売が始まった。</description><link>https://ascii.jp/elem/000/004/464/4464128/?rss</link><pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-8a860873e75c</guid></item><item><title>16型大画面にCore 7・32GBメモリーを搭載！ VAIO F16がアウトレット特価で販売中</title><description>ASCII.jp：16型ディスプレーを搭載したノートPC「VAIO F16」がアウトレットセールに登場。</description><link>https://ascii.jp/elem/000/004/464/4464065/?rss</link><pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-22b7a7babc6d</guid></item><item><title>イラスト制作や動画編集に！ RTX 5060 Ti搭載の「DAIV KM」が5万5000円オフ</title><description>ASCII.jp：GeForce RTX 5060 Tiを搭載したマウスコンピューターのクリエイター向けPCが、期間限定で5万5000円オフ。</description><link>https://ascii.jp/elem/000/004/464/4464051/?rss</link><pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-0886aba8f25b</guid></item><item><title>約975gの超軽量ボディーに有機ELを搭載！ レノボの高性能ノートPCが20万円以下</title><description>ASCII.jp：約975gの軽量ボディーに2.8K有機ELディスプレーと75Whバッテリーを搭載したレノボの14型ノートPC。</description><link>https://ascii.jp/elem/000/004/463/4463989/?rss</link><pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-ff3f2136411f</guid></item><item><title>インフラ点検の設備操作に4脚ロボットを活用</title><description>ASCII.jp：株式会社イクシスと富士ソフト株式会社は12月21日、フィジカルAIの社会実装に向けた4脚ロボットソリューションの開発で協業すると発表した。</description><link>https://ascii.jp/elem/000/004/463/4463777/?rss</link><pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-a150c3b9e005</guid></item><item><title>変化の多い産廃現場での手選別を模倣学習、重労働を自動化するロボット</title><description>ASCII.jp：株式会社Orbohは12月17日、プレシードラウンドで6000万円を調達したと発表した。</description><link>https://ascii.jp/elem/000/004/463/4463264/?rss</link><pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-5f3cba0f4e10</guid></item><item><title>「ダークパターン」って何か知ってる？ 実はあなたも引っかかっているかも</title><description>ASCII.jp：「お気に入りのドリンク1ケース分をECサイトで買ったら、なぜか1ヵ月後にも1ケース届いてびっくり。</description><link>https://ascii.jp/elem/000/004/462/4462824/?rss</link><pubDate>Fri, 25 Dec 2026 07:00:00 +0900</pubDate><guid isPermaLink="false">wire-9ab970ccc1ad</guid></item><item><title>画像を描かせながらAIに原稿相談、VRAM 32GBのRadeon AI PRO R9700ならできます [Sponsored]</title><description>PC Watch：大きなAIモデルを手元で動かしたいとき、GPUコアの性能以上に重要になるのがビデオメモリ(VRAM)の容量だ。</description><link>https://pc.watch.impress.co.jp/docs/topic/special/2165357.html</link><pubDate>Fri, 25 Dec 2026 06:30:00 +0900</pubDate><guid isPermaLink="false">wire-c8d521b71c3f</guid></item><item><title>話の途中で割り込める。日本語AI「LLM-jp-Moshi-v1.1」は相づちも打つ</title><description>PC Watch：国立情報学研究所の大規模言語モデル研究開発センターに属するLLM-jp対話ワーキンググループは12月22日、同時双方向日本語音声対話モデル「LLM-jp-Moshi-v1.1」を公開した。</description><link>https://pc.watch.impress.co.jp/docs/news/2167881.html</link><pubDate>Fri, 25 Dec 2026 06:21:00 +0900</pubDate><guid isPermaLink="false">wire-f1f723805f4f</guid></item><item><title>動画編集や複数PC操作に対応、「Hermes Agent」v1.1.0が公開</title><description>PC Watch：Nous Researchは12月23日、AIエージェント「Hermes Agent」v1.1.0を公開した。</description><link>https://pc.watch.impress.co.jp/docs/news/2167880.html</link><pubDate>Fri, 25 Dec 2026 06:16:00 +0900</pubDate><guid isPermaLink="false">wire-97b48e579a79</guid></item><item><title>7色のIdeaPad Vibeを直感で選ぶ。新宿の「直感MARKET」に行ってきた</title><description>PC Watch：レノボ・ジャパンは12月24日から28日までの5日間、JR新宿駅東南口すぐの「サナギ 新宿」で、ポップアップイベント「Lenovo IdeaPad Vibe『直感』MARKET」を開催している。</description><link>https://pc.watch.impress.co.jp/docs/news/2167873.html</link><pubDate>Fri, 25 Dec 2026 06:11:00 +0900</pubDate><guid isPermaLink="false">wire-aaee310ed422</guid></item><item><title>ASUS、最大680Hz駆動の31.5型4K有機ELモニター「PG32UCDN」</title><description>PC Watch：ASUSは12月22日(台湾時間)、ゲーミングブランド「ROG」の有機ELモニター5製品をCES 2027に向けて発表した。</description><link>https://pc.watch.impress.co.jp/docs/news/2167879.html</link><pubDate>Fri, 25 Dec 2026 06:08:00 +0900</pubDate><guid isPermaLink="false">wire-615ee9b0117b</guid></item></channel>
+  </channel>
 </rss>
