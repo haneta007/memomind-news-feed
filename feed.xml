@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:08:35 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:08:27 +0900</lastBuildDate>
     <item>
       <title>OPPO Reno 17 5G／Reno 17 F 5G インドネシア発売</title>
       <description>OPPO Reno 17 5GとReno 17 F 5Gがインドネシアで発売され、8,000mAh／7,000mAhの大容量バッテリーと50MP望遠カメラを搭載する。</description>
@@ -90,89 +90,5 @@
       <pubDate>Thu, 24 Dec 2026 06:45:00 +0900</pubDate>
       <guid isPermaLink="false">2026-12-24-13</guid>
     </item>
-    <item>
-      <title>犬の認知機能やネコの腎臓病治療に「知財」が貢献！　特許庁広報誌「とっきょ」Vol.71「『家族』や『パートナー』へと進化する関係　知財が見守る人とペットの新しい絆」</title>
-      <description>ASCII.jp：特許庁は最新の知財トピックをわかりやすく紹介する広報誌「とっきょ」の最新号Vol.71の配布を開始</description>
-      <link>https://ascii.jp/elem/000/004/463/4463402/?rss</link>
-      <pubDate>Thu, 24 Dec 2026 10:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-3ce90f716634</guid>
-    </item>
-    <item>
-      <title>【本日みつけたお買い得品】M.2 SSDを搭載できる8in1 Type-Cドックが5,689円で販売中</title>
-      <description>PC Watch：Amazonにおいて、ORICO「8-in-1 USB-C Docking Station with M.2 SSD Enclosure」が 12月7日の価格から1,422円引きで、5,689円 にて購入できる。</description>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2167516.html</link>
-      <pubDate>Thu, 24 Dec 2026 09:55:03 +0900</pubDate>
-      <guid isPermaLink="false">wire-9ae111a4a7be</guid>
-    </item>
-    <item>
-      <title>お名前.com、全面復旧の翌日にまた不正アクセス</title>
-      <description>ASCII.jp：大規模なサービス停止からようやく復旧したばかりの「お名前.com」で、また不正アクセスが発覚した。</description>
-      <link>https://ascii.jp/elem/000/004/463/4463810/?rss</link>
-      <pubDate>Thu, 24 Dec 2026 09:55:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-aeb4fe40b9fa</guid>
-    </item>
-    <item>
-      <title>【本日みつけたお買い得品】RTX 5070/Ryzen AI搭載のクリエイターノートが3万円オフ</title>
-      <description>PC Watch：Amazonにおいて、16型ノートPCのGIGABYTE「AERO X16」が 12月10日の価格から3万円引きで、25万9,800円 にて購入できる。</description>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2167510.html</link>
-      <pubDate>Thu, 24 Dec 2026 09:54:38 +0900</pubDate>
-      <guid isPermaLink="false">wire-810a8156c067</guid>
-    </item>
-    <item>
-      <title>「アイドルマスター ミリオンライブ！」に不正アクセス　最大約50万アカウントの情報漏えい、購入履歴など</title>
-      <description>ASCII.jp：バンダイナムコエンターテインメントは12月23日、スマートフォン向けゲーム「アイドルマスター ミリオンライブ！ シアターデイズ」の開発環境が第三者の不正アクセスを受け、最大約50万アカウントの情報が漏えいしたと発表した。</description>
-      <link>https://ascii.jp/elem/000/004/463/4463809/?rss</link>
-      <pubDate>Thu, 24 Dec 2026 09:50:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-b6428fbf1185</guid>
-    </item>
-    <item>
-      <title>ドスパラ、727万5328人分の情報漏えいのおそれ</title>
-      <description>ASCII.jp：パソコン専門店「ドスパラ」を運営するサードウェーブは12月23日、自社システムへの不正アクセスにより、727万5328人の情報が漏えいした可能性があると発表した。</description>
-      <link>https://ascii.jp/elem/000/004/463/4463808/?rss</link>
-      <pubDate>Thu, 24 Dec 2026 09:45:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-5221e75815b4</guid>
-    </item>
-    <item>
-      <title>Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増</title>
-      <description>ITmedia：Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。</description>
-      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004362/</link>
-      <pubDate>Thu, 24 Dec 2026 09:23:21 +0900</pubDate>
-      <guid isPermaLink="false">wire-2d9e256b924f</guid>
-    </item>
-    <item>
-      <title>【本日みつけたお買い得品】32GBメモリ/1TB SSDのCore i9搭載ミニPCが約1万5千円オフ</title>
-      <description>PC Watch：Amazonにおいて、MINISFORUMのミニPC「M1-1390」が 10%引きクーポンで、1万5,111円引きの13万5,999円 にて購入可能となっている。</description>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2167507.html</link>
-      <pubDate>Thu, 24 Dec 2026 09:14:27 +0900</pubDate>
-      <guid isPermaLink="false">wire-8f30a6e4967e</guid>
-    </item>
-    <item>
-      <title>2026年GOTYに挙げたい！ 『ほの暮しの庭』時間を忘れて没頭できたスローライフゲーム</title>
-      <description>ASCII.jp：Amazon.co.jpにて、日本一ソフトウェアのNintendo Switch 2ソフト『ほの暮しの庭』がセール中。</description>
-      <link>https://ascii.jp/elem/000/004/463/4463778/?rss</link>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-97e2296d58ca</guid>
-    </item>
-    <item>
-      <title>サイバー犯罪者の追跡における実際の捜査、ボランティアの専門知識、そしてAIの役割</title>
-      <description>ASCII.jp：ベオグラードで開催されたDigital Forensics Conferenceでは、約60名の参加者が実際の捜査案件を扱うワークショップに参加しました。</description>
-      <link>https://ascii.jp/elem/000/004/462/4462623/?rss</link>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-915e136c57ca</guid>
-    </item>
-    <item>
-      <title>「お名前.com」サーバにまた不正アクセス、顧客の認証情報取得されたおそれ　一部サービス停止中</title>
-      <description>ITmedia：お名前.com レンタルサーバーでは12日にも不正アクセスが発生し、20日に全面再開したばかりだった。</description>
-      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004361/</link>
-      <pubDate>Thu, 24 Dec 2026 08:49:52 +0900</pubDate>
-      <guid isPermaLink="false">wire-6d91e6dfbb98</guid>
-    </item>
-    <item>
-      <title>手作り感満載の「除草ロボ」に、なぜ熱視線？　きっかけは田んぼのストレス　発案者に聞いた苦悩の道のり</title>
-      <description>ITmedia：炎天下の草取りを減らしたい。</description>
-      <link>https://www.itmedia.co.jp/news/article/2612/24/2000004337/</link>
-      <pubDate>Thu, 24 Dec 2026 08:00:00 +0900</pubDate>
-      <guid isPermaLink="false">wire-159f7a220cf4</guid>
-    </item>
-  </channel>
+    <item><title>マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター</title><description>PC Watch：マウスコンピューターは12月24日、iiyamaブランドから、最大240Hz表示に対応した27型フルHD(1,920×1,080ドット)湾曲ゲーミングモニター「G-MASTER GCB2784HSU-B1A」を発売した。</description><link>https://pc.watch.impress.co.jp/docs/news/2167537.html</link><pubDate>Thu, 24 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-113552de0a8d</guid></item><item><title>パソコン工房からStrata向けPC。デュアルRTX 5070 Tiで、ローカルAIはどう変わる？ [Sponsored]</title><description>PC Watch：開発のきっかけは、Strataで大規模なLLMを動かせるPCが欲しいというユーザーの声だった。</description><link>https://pc.watch.impress.co.jp/docs/topic/special/2166215.html</link><pubDate>Thu, 24 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-1a4e301948c5</guid></item><item><title>iiyama、240Hz対応の27型湾曲ゲーミングモニター発売</title><description>ASCII.jp：マウスコンピューターは、iiyamaの27型フルHDゲーミングモニター「G-MASTER GCB2784HSU-B1A」を12月24日から順次発売する。</description><link>https://ascii.jp/elem/000/004/463/4463805/?rss</link><pubDate>Thu, 24 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-1d034d2ac62f</guid></item><item><title>JAPANNEXT、320Hz・Mini LED採用の27型WQHDゲーミングモニター発売</title><description>ASCII.jp：JAPANNEXTは、Mini LED採用の27型WQHDゲーミングモニター「JN-IPSM27G320Q」を12月24日に発売する。</description><link>https://ascii.jp/elem/000/004/463/4463398/?rss</link><pubDate>Thu, 24 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-bd11a5658f2e</guid></item><item><title>JAPANNEXT、USB-C給電対応の23.8型モニター発売</title><description>ASCII.jp：JAPANNEXTは12月24日、23.8インチのフルHD IPS液晶モニター「JN-IPS238F-HSPC6L」を発売する。</description><link>https://ascii.jp/elem/000/004/463/4463396/?rss</link><pubDate>Thu, 24 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-dc340e96f813</guid></item><item><title>43型4K IPS液晶「JN-i43U」がAmazon限定発売</title><description>ASCII.jp：JAPANNEXTは、43インチの4K IPS液晶モニター「JN-i43U」を12月24日にAmazon限定で発売する。</description><link>https://ascii.jp/elem/000/004/463/4463263/?rss</link><pubDate>Thu, 24 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-079006ab94e9</guid></item><item><title>定番RTXルーターで境界型防御を強化！　ヤマハのDNSセキュリティー新登場</title><description>ASCII.jp：ヤマハの「YSL-CLDDNS」は、ヤマハルーターにセットするだけで、危険なサイトや業務上不適切なサイトへのアクセスをブロックしてくれるDNSセキュリティーの拡張ライセンスだ。</description><link>https://ascii.jp/elem/000/004/462/4462711/?rss</link><pubDate>Thu, 24 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-11d0f37d438c</guid></item><item><title>JAPANNEXT、49型・120Hzの湾曲DWQHDモニターを10万9800円で発売</title><description>ASCII.jp：JAPANNEXTは、49型湾曲モニター「JN-49V120DQ-HSC9」を12月24日に直販価格10万9800円で発売。</description><link>https://ascii.jp/elem/000/004/462/4462639/?rss</link><pubDate>Thu, 24 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-a8ae6f46ba1f</guid></item><item><title>物流倉庫とラボ、工場の一体化 日鉄興和不動産が川崎市高津区で進める、研究から製造、配送まで対応する複合型産業拠点</title><description>ASCII.jp：日鉄興和不動産株式会社のブースでは、2028年竣工予定の「（仮称）LOGIFRONT 01-LabFactory川崎高津」を紹介していた。</description><link>https://ascii.jp/elem/000/004/460/4460910/?rss</link><pubDate>Thu, 24 Dec 2026 11:00:00 +0900</pubDate><guid isPermaLink="false">wire-daa803630299</guid></item><item><title>サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案</title><description>ITmedia：OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。</description><link>https://www.itmedia.co.jp/news/article/2612/24/2000004364/</link><pubDate>Thu, 24 Dec 2026 10:51:08 +0900</pubDate><guid isPermaLink="false">wire-4403f901e1bc</guid></item><item><title>【本日みつけたお買い得品】ビッグサイズのカルビー「ピザポテト」×12袋が473円引き。ポリンキーもお買い得！</title><description>PC Watch：Amazonにおいて、スナック菓子がお買い得だ。</description><link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2167535.html</link><pubDate>Thu, 24 Dec 2026 10:41:14 +0900</pubDate><guid isPermaLink="false">wire-4fc7c8fc7e20</guid></item><item><title>競輪が不正アクセスで開催中止に　全国8ヵ所で順延、公式サイトもサービス停止</title><description>ASCII.jp：競輪を統括する公益財団法人JKAは12月24日、競輪の基幹システム「車両情報システム（2022VIS）」の一部サーバーに不正アクセスがあったと発表した。</description><link>https://ascii.jp/elem/000/004/463/4463817/?rss</link><pubDate>Thu, 24 Dec 2026 10:25:00 +0900</pubDate><guid isPermaLink="false">wire-05c68c96754a</guid></item></channel>
 </rss>
