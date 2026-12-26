@@ -1,86 +1,94 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0">
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 13:16:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 22:17:11 +0000</lastBuildDate>
     <item>
-      <title>INFOBAR ZERO 国内発売、通話・SMS特化で32,780円</title>
-      <description>インターネット接続機能を省き通話・SMSに特化したINFOBARシリーズ8年ぶりの新製品が、32,780円で国内発売された。</description>
-      <link>https://newsroom.kddi.com/news/detail/kddi_nr-1293_4881.html</link>
-      <pubDate>Sat, 26 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-26-01</guid>
+      <title>REDMAGIC 12 Pro 国内正式販売開始</title>
+      <description>ゲーミングスマホREDMAGIC 12 Proが国内で正式販売を開始し、冷却ファン内蔵ながら防水とFeliCa対応を両立した。</description>
+      <link>https://gadget-cafe.jp/android/redmagic-12-pro-japan-launch-179800-osaifu/</link>
+      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-27-01</guid>
     </item>
     <item>
-      <title>Honor Tablet X10 Note 中国発表・予約開始、7.5型で9,000mAh</title>
-      <description>7.5型ディスプレイと9,000mAhバッテリーを備えたスマホとタブレットの中間モデルが中国で予約開始され、12月30日に発売される。</description>
-      <link>https://www.gizmochina.com/2026/12/25/honor-tablet-x10-note-launches-as-a-smartphone-tablet-hybrid-with-9000mah-battery-and-7-5-inch-display/</link>
-      <pubDate>Sat, 26 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-26-02</guid>
+      <title>OPPO Pad 6 F 欧州販売開始</title>
+      <description>OPPOの12.6型AndroidタブレットOPPO Pad 6 Fが欧州で販売開始となり、11,000mAh電池とLTEモデルを備える。</description>
+      <link>https://phillymetroherald.com/article/oppo-pad-6-f-tablet-listed-for-sale-in-europe-with-lte-and-11-000-mah-battery/</link>
+      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-27-02</guid>
     </item>
     <item>
-      <title>LEVELθ ミルキーホワイト新構成 発表、163,700円から</title>
-      <description>パソコン工房のエントリーゲーミングノートLEVELθミルキーホワイトに、32GBメモリや最大2TB SSDの新構成とスターターキット付きモデルが追加された。</description>
-      <link>https://news.mynavi.jp/article/20261225-5602297/</link>
-      <pubDate>Sat, 26 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-26-03</guid>
+      <title>LG gram Pro 17 米国向け上位構成が掲載</title>
+      <description>LG gram Pro 17の米国向けCore Ultra X9搭載上位構成が価格付きで掲載され、17型で1.54kgの軽量設計を維持している。</description>
+      <link>https://www.ithome.com/1/047/661.htm</link>
+      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-27-03</guid>
     </item>
     <item>
-      <title>ONEXPLAYER 3 EVA-01 Limited Edition 公開</title>
-      <description>エヴァンゲリオン初号機カラーを採用したONEXPLAYER 3の限定版が公開され、価格と発売日は未発表となっている。</description>
-      <link>https://innovative-production.jp/news/onexplayer-3-eva-01-intel-arc-g3-extreme-vs-rog-xbox-ally-x-steam-deck-oled-guide</link>
-      <pubDate>Sat, 26 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-26-05</guid>
+      <title>Metalio E-Ink 4 Pro 公式予告</title>
+      <description>Metalioが4.1型300PPIのポケット電子ペーパー端末E-Ink 4 Proを公式予告し、近日発売とされた。</description>
+      <link>https://www.readwithpro.com/blog/metalio-e-ink-4-pro-4-1-inch-300ppi-pocket-epaper-teaser</link>
+      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-27-04</guid>
     </item>
     <item>
-      <title>RayNeo 特許訴訟を巡る創業者発言が報道</title>
-      <description>RayNeo創業者が競合による特許訴訟提起前の報道工作を主張したと報じられたが、正式な提訴文書は未受領とされている。</description>
-      <link>http://eu.36kr.com/en/p/4127483354929669</link>
-      <pubDate>Sat, 26 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-26-06</guid>
+      <title>ONEXPLAYER 3 EVA-01 Limited Edition 中国公式発表</title>
+      <description>ONEXPLAYER 3のエヴァンゲリオン初号機カラー限定版が中国で公式発表され、冷却や拡張仕様の詳細が追加された。</description>
+      <link>https://news.mydrivers.com/1/1176/1176244.htm</link>
+      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-27-05</guid>
     </item>
     <item>
-      <title>LLM-jp-4.2 8B Thinking 公開、GGUF付きでApache 2.0</title>
-      <description>国立情報学研究所が日本語に強い8.59B推論モデルLLM-jp-4.2 8B ThinkingをApache 2.0で公開し、GGUF版や後学習データも同時提供した。</description>
-      <link>https://aitamer.news/posts/llm-jp-4-2-8b-thinking-open-weights-japanese-reasoning-gguf-eagle3/</link>
-      <pubDate>Sat, 26 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-26-07</guid>
+      <title>Ling-3.3-flash オープンウェイト公開</title>
+      <description>Ant Groupの560BマルチモーダルMoEモデルLing-3.3-flashがMITライセンスでオープンウェイト公開された。</description>
+      <link>https://www.geeky-gadgets.com/ling-3-3-flash-is-free-to-download-and-turns-your-posters-into-interactive-websites/</link>
+      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-27-07</guid>
     </item>
     <item>
-      <title>vLLM v0.36.0 リリース、Qwen4 MoEをROCm含む3プラットフォーム対応</title>
-      <description>推論ランタイムvLLM v0.36.0がリリースされ、Qwen4 MoEをCUDA、ROCm、XPUで正式に対応した。</description>
-      <link>https://feedsmonitor.com/article/vllm-0-36-0-is-live-qwen4-moe-hopper-fp8-kv-and-anthropic-messages-in-5b51ac9afe</link>
-      <pubDate>Sat, 26 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-26-08</guid>
+      <title>Muse Glimmer 1.5 30B 低VRAM版GGUF群 公開</title>
+      <description>Metaの30BモデルMuse Glimmer 1.5向けに16GB VRAMで動作を目指す2〜3bit版GGUFが複数公開された。</description>
+      <link>https://local-ai.net/news/30b-model-16gb-card-gsq-rco/</link>
+      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-27-08</guid>
     </item>
     <item>
-      <title>ASRock B760M Pro RS/D4 Gen5 WiFi 国内発売、18,980円</title>
-      <description>DDR4メモリを使い回しながらPCIe 5.0 x16スロットを備えたMicroATXマザーボードが18,980円で国内発売された。</description>
-      <link>https://techwatch.nz/articles/asrock-b760m-pro-rs-d4-gen5-wifi-japan-december-2026</link>
-      <pubDate>Sat, 26 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-26-09</guid>
+      <title>BIOSTAR BIWCL-IHT 産業用マザーボード発表</title>
+      <description>BIOSTARがWildcat Lake搭載のThin Mini-ITX産業用マザーボードBIWCL-IHTを発表した。</description>
+      <link>https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnrfx5712941.shtml</link>
+      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-27-09</guid>
     </item>
     <item>
-      <title>Honor Watch Fit 6 中国発売、599元で最大22日駆動</title>
-      <description>1.97型AMOLEDと最長22日駆動を備えた角型スマートウォッチHonor Watch Fit 6が599元で中国発売された。</description>
-      <link>https://smartwear.zol.com.cn/1288/12883980.html</link>
-      <pubDate>Sat, 26 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-26-10</guid>
+      <title>HUAWEI WATCH D3 先行販売5日で1億円突破</title>
+      <description>血圧測定対応スマートウォッチHUAWEI WATCH D3の国内先行販売が開始5日で応援購入総額1億円を突破した。</description>
+      <link>https://news.mynavi.jp/article/20261226-5601275/</link>
+      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-27-10</guid>
     </item>
     <item>
-      <title>AVIOT TE-C1 国内発売、初のイヤーカフ型で9,900円</title>
-      <description>AVIOT初のイヤーカフ型完全ワイヤレスイヤホンTE-C1が、同軸2ウェイ構成とLDAC対応で9,900円で国内発売された。</description>
-      <link>https://kocitech.org/aviot-te-c1-black-japan-release-price-open-ear/</link>
-      <pubDate>Sat, 26 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-26-12</guid>
+      <title>ROGBID FUSION クラウドファンディング掲載</title>
+      <description>スマートウォッチとスマートリングの2WAY形状をうたうROGBID FUSIONが国内クラウドファンディングCAMPFIREに掲載された。</description>
+      <link>https://fundraising.jp/en/p/39653/</link>
+      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-27-11</guid>
     </item>
     <item>
-      <title>4D MAKURA LATTICE 3000 Amazon販売開始、29,700円</title>
-      <description>3Dプリントの立体格子構造で頭と首を支える枕4D MAKURA LATTICE 3000が29,700円でAmazon販売を開始した。</description>
-      <link>https://straightpress.jp/company_news/detail?pr=000000299.000030909</link>
-      <pubDate>Sat, 26 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-26-13</guid>
+      <title>3COINS ANCワイヤレスイヤホン カナルタイプ 販売中と報道</title>
+      <description>3COINSのANCとゲームモード搭載カナル型完全ワイヤレスイヤホンが2,750円で販売中と報じられた。</description>
+      <link>https://www.itmedia.co.jp/mobile/articles/2612/26/news006.html</link>
+      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-27-12</guid>
     </item>
-  <item><title>ワイヤレス全盛のいま、あえて有線！ Boseの「充電いらず」USB-C接続ノイキャンイヤホンが売れている</title><description>ボーズの有線イヤホン「Bose Noise Cancelling Wired Earbuds」がAmazonで割引対象。参考価格16,500円から9％オフの15,000円で販売中。USB-C接続で充電不要ながら、ノイズキャンセリング機能を搭… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464142/?rss</link><pubDate>Sat, 26 Dec 2026 21:30:00 +0900</pubDate><guid isPermaLink="false">wire-0100b3c0182f</guid></item><item><title>Core i7搭載の14型ノートPCが3万円オフ！ 16：10液晶で仕事も画像編集も快適に</title><description>マウスコンピューターの14型ノートPC「mouse B4-I7U01SR-A」が冬の大感謝セールで3万円オフ。Core i7や16GBメモリーを搭載し、20万6800円から販売中です。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464438/?rss</link><pubDate>Sat, 26 Dec 2026 20:00:00 +0900</pubDate><guid isPermaLink="false">wire-d58ca3d28931</guid></item><item><title>ゲーミングPCを買うなら、所有欲を満たしてくれるデザインにもこだわろう！</title><description>せっかくゲーミングPCを購入するなら、性能はもちろん、所有欲を満たしてくれるようなデザインにもこだわりたいところ。デスク周りの雰囲気をガラリと変えてくれそうな1台を紹介しよう。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/462/4462994/?rss</link><pubDate>Sat, 26 Dec 2026 20:00:00 +0900</pubDate><guid isPermaLink="false">wire-d52eb211ea29</guid></item><item><title>アイドルの本音が知りたいなら必見！ 「石田萌依の萌えドル放送局！ vol.3」開催</title><description>ソフマップAKIBA アミューズメント館のトークショー「石田萌依の萌えドル放送局！ vol.3」が12月17日に開催され、石田萌依さん、神楽らん。さん、胡桃めるさん、小枝夢萌さん、さぁやちゃん、桜羽のえるさん、篠原ののかさんの7人が登場した… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/462/4462975/?rss</link><pubDate>Sat, 26 Dec 2026 19:00:00 +0900</pubDate><guid isPermaLink="false">wire-a19d72371769</guid></item><item><title>「ソーサリアン」生誕40周年記念！「ソーサリアン・ザ・ボードゲーム」が2027年1月に発売決定！</title><description>2026年12月26日、日本ファルコムは、アクションRPG『ソーサリアン』が2027年で生誕40周年を迎えることを記念し、対戦型ボードゲーム「ソーサリアン・ザ・ボードゲーム」を2027年1月に発売すると発表。価格は7040円となる。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464674/?rss</link><pubDate>Sat, 26 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-43a071d16a9e</guid></item><item><title>筋トレや体力作りに励むあなた。来年は自分のパフォーマンスを“本格的に記録”してみませんか</title><description>2027年からは本格的なトレーニングや競技をはじめたい。そう考えている人におすすめしたいのが、姿勢センサーと心拍センサーがセットのZepp Health Corporation「Amazfit Helio Strap Pro」です。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464346/?rss</link><pubDate>Sat, 26 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-11194caeec41</guid></item><item><title>アルピーヌ「A110」は良い意味で“普通の乗用車”だった!? フェラーリや4Cで満たせなかった理想の通勤車に出会った日</title><description>フェラーリやアルファロメオ4Cでも満たせなかった理想の通勤車として、アルピーヌ「A110」を選んだ実体験を紹介します。軽量ミッドシップながら燃費や乗り心地が良く、乗用車のように気楽に乗れる魅力を解説。限定車の誘惑で選んだ黒ボディーの手入れの… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/463/4463393/?rss</link><pubDate>Sat, 26 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-06975a3a2984</guid></item><item><title>ステップワゴン「e:HEV SPADA・BLACK EDITION」が418万5500円でも買いの理由！ ただし4WD＆8人乗り派は要注意</title><description>ベース車＋18万7000円の特別仕様車「ステップワゴン e:HEV SPADA・BLACK EDITION」を紹介します。黒い加飾や2列目シートヒーター、カメラなど実用装備が充実し、上位車より約22万円割安です。≒JOYの2人も驚いたなめら… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/462/4462609/?rss</link><pubDate>Sat, 26 Dec 2026 17:15:00 +0900</pubDate><guid isPermaLink="false">wire-9a70ac4d872d</guid></item><item><title>令和に「ファブレット」復活？ 7.5型の大画面で電話もできるHONORの新端末</title><description>HONORは中国で7.5型タブレット「X10 Note」の予約販売を開始した。SIMカードを挿せば通話もできる。9000mAhのバッテリーを搭載し、最大400％の大音量モードに対応。12月30日発売。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464640/?rss</link><pubDate>Sat, 26 Dec 2026 17:00:00 +0900</pubDate><guid isPermaLink="false">wire-f31fe1b0159d</guid></item><item><title>ローソンで「INFOBAR」が買える時代に 人気カラーはやっぱり「NISHIKIGOI」</title><description>KDDIと沖縄セルラーは12月25日、通話やSMSを中心に機能を絞った携帯電話「INFOBAR ZERO」を発売した。価格は3万2780円。ローソンの2店舗でも販売し、店頭でデモ機を試すことができる。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464639/?rss</link><pubDate>Sat, 26 Dec 2026 17:00:00 +0900</pubDate><guid isPermaLink="false">wire-bc20a22ef4e3</guid></item><item><title>手作り感満載の「除草ロボ」に、なぜ熱視線？　きっかけは田んぼのストレス　発案者に聞いた苦悩の道のり</title><description>炎天下の草取りを減らしたい。そんな思いから仲間と自作した水田除草ロボット「ミズニゴール」が農林水産大臣賞を受賞した。市販ラジコンでの試作から、モーターの故障を経て自動走行型に至るまでを発案者に聞いた。 [ITmedia]</description><link>https://www.itmedia.co.jp/news/article/2612/24/2000004337/</link><pubDate>Sat, 26 Dec 2026 16:22:44 +0900</pubDate><guid isPermaLink="false">wire-159f7a220cf4</guid></item><item><title>競技シーンからも高い評価を得ている人気のVAXEEゲーミングマウス。公式直販サイト以外で唯一、PCワンズ店頭で購入できます！：PCワンズ</title><description>大阪・日本橋のPCパーツショップ「PCワンズ」を取材しました。店舗スタッフの高石智基さんがオススメする製品は、VAXEEのワイヤレスゲーミングマウス「VAXEE NP-01 Ergo Wireless」です。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464641/?rss</link><pubDate>Sat, 26 Dec 2026 16:00:00 +0900</pubDate><guid isPermaLink="false">wire-2cb96979a136</guid></item></channel>
+    <item>
+      <title>Peak Design CEライン 全4製品 国内発売</title>
+      <description>Peak Designの充電・給電・紛失防止に絞ったCEライン全4製品が国内発売された。</description>
+      <link>https://dc.watch.impress.co.jp/docs/news/2168047.html</link>
+      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-27-13</guid>
+    </item>
+  </channel>
 </rss>
