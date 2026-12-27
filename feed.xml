@@ -1,93 +1,80 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0">
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 13:16:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:16:55 +0900</lastBuildDate>
     <item>
-      <title>REDMAGIC 12 Pro 国内正式販売開始</title>
-      <description>ゲーミングスマホREDMAGIC 12 Proが国内で正式販売を開始し、冷却ファン内蔵ながら防水とFeliCa対応を両立した。</description>
-      <link>https://gadget-cafe.jp/android/redmagic-12-pro-japan-launch-179800-osaifu/</link>
-      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-27-01</guid>
+      <title>Honor X90 Pro Max 発表日を1月4日に公式設定</title>
+      <description>大容量電池をうたうミドルレンジ機の発表日が公式日程に固まり、スペックの本体は1月4日の発表待ちである。</description>
+      <link>https://thehorizonwire.co.ke/article/honor-sets-january-4-launch-for-x90-pro-max-tipped-with-massive-13500mah-battery</link>
+      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-28-01</guid>
     </item>
     <item>
-      <title>OPPO Pad 6 F 欧州販売開始</title>
-      <description>OPPOの12.6型AndroidタブレットOPPO Pad 6 Fが欧州で販売開始となり、11,000mAh電池とLTEモデルを備える。</description>
-      <link>https://phillymetroherald.com/article/oppo-pad-6-f-tablet-listed-for-sale-in-europe-with-lte-and-11-000-mah-battery/</link>
-      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-27-02</guid>
+      <title>Blackview Wave 3 欧州価格が€89に判明</title>
+      <description>超低価格の7型小型タブレットに初めて値札が付き、microSD前提の割り切った構成が明らかになった。</description>
+      <link>https://www.notebookcheck.net/Affordable-ultra-compact-tablet-arrives-with-8-core-CPU-5000-mAh-battery-and-up-to-1-TB-microSD-support.1487716.0.html</link>
+      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-28-02</guid>
     </item>
     <item>
-      <title>LG gram Pro 17 米国向け上位構成が掲載</title>
-      <description>LG gram Pro 17の米国向けCore Ultra X9搭載上位構成が価格付きで掲載され、17型で1.54kgの軽量設計を維持している。</description>
-      <link>https://www.ithome.com/1/047/661.htm</link>
-      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-27-03</guid>
+      <title>Retroid Pocket Flip 3 正式発表、$289から</title>
+      <description>クラムシェル型Android携帯ゲーム機の新モデルが正式発表され、6型120Hz AMOLEDと$289からの価格が確定した。</description>
+      <link>https://www.gizmochina.com/2026/12/27/retroid-pocket-flip-3-gaming-handheld-launched-specs-price/</link>
+      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-28-05</guid>
     </item>
     <item>
-      <title>Metalio E-Ink 4 Pro 公式予告</title>
-      <description>Metalioが4.1型300PPIのポケット電子ペーパー端末E-Ink 4 Proを公式予告し、近日発売とされた。</description>
-      <link>https://www.readwithpro.com/blog/metalio-e-ink-4-pro-4-1-inch-300ppi-pocket-epaper-teaser</link>
-      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-27-04</guid>
+      <title>INTELLECT-4 GGUF版 公開</title>
+      <description>エージェント用途に寄せて学習された284B MoEモデルのGGUF版が公開され、llama.cppで扱える形になった。</description>
+      <link>https://www.corewire.ai/blog/intellect-4-local</link>
+      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-28-07</guid>
     </item>
     <item>
-      <title>ONEXPLAYER 3 EVA-01 Limited Edition 中国公式発表</title>
-      <description>ONEXPLAYER 3のエヴァンゲリオン初号機カラー限定版が中国で公式発表され、冷却や拡張仕様の詳細が追加された。</description>
-      <link>https://news.mydrivers.com/1/1176/1176244.htm</link>
-      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-27-05</guid>
+      <title>Hyperflare v1.1 公開、220Bモデルを単一GPUで実行するレシピ</title>
+      <description>220Bモデルを単一GPUで動かすExLlamaV3レシピHyperflare v1.1が公開され、参照テーブルをNVMe SSDに置く手法が示された。</description>
+      <link>https://tiwen.com/news/en/tech/220b-26b-8gb.html</link>
+      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-28-08</guid>
     </item>
     <item>
-      <title>Ling-3.3-flash オープンウェイト公開</title>
-      <description>Ant Groupの560BマルチモーダルMoEモデルLing-3.3-flashがMITライセンスでオープンウェイト公開された。</description>
-      <link>https://www.geeky-gadgets.com/ling-3-3-flash-is-free-to-download-and-turns-your-posters-into-interactive-websites/</link>
-      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-27-07</guid>
+      <title>BIOSTAR BIPTL-IHT 発表、Panther Lake対応Thin Mini-ITX</title>
+      <description>BIOSTARがPanther Lake搭載のThin Mini-ITXマザーボードBIPTL-IHTを発表した。</description>
+      <link>https://gamerxg.com/biostar-biptl-iht-panther-lake-mini-motherboard/</link>
+      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-28-09</guid>
     </item>
     <item>
-      <title>Muse Glimmer 1.5 30B 低VRAM版GGUF群 公開</title>
-      <description>Metaの30BモデルMuse Glimmer 1.5向けに16GB VRAMで動作を目指す2〜3bit版GGUFが複数公開された。</description>
-      <link>https://local-ai.net/news/30b-model-16gb-card-gsq-rco/</link>
-      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-27-08</guid>
+      <title>Ulefone Armor Watch 2 Pro 販売掲載、$99.99</title>
+      <description>オフライン地図と多バンドGNSSを載せた頑丈系スマートウォッチが$99.99で販売掲載された。</description>
+      <link>https://gadgetlistings.com/blog/ulefone-armor-watch-2-pro-99-dollar-rugged-gps-smartwatch-offline-maps-december-2026</link>
+      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-28-10</guid>
     </item>
     <item>
-      <title>BIOSTAR BIWCL-IHT 産業用マザーボード発表</title>
-      <description>BIOSTARがWildcat Lake搭載のThin Mini-ITX産業用マザーボードBIWCL-IHTを発表した。</description>
-      <link>https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnrfx5712941.shtml</link>
-      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-27-09</guid>
+      <title>Spark Ring 国内クラウドファンディング掲載</title>
+      <description>録音からAI文字起こしを行う約2.8gのスマートリングSpark Ringが国内クラウドファンディングに掲載された。</description>
+      <link>https://fundraising.jp/en/p/40115/</link>
+      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-28-11</guid>
     </item>
     <item>
-      <title>HUAWEI WATCH D3 先行販売5日で1億円突破</title>
-      <description>血圧測定対応スマートウォッチHUAWEI WATCH D3の国内先行販売が開始5日で応援購入総額1億円を突破した。</description>
-      <link>https://news.mynavi.jp/article/20261226-5601275/</link>
-      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-27-10</guid>
+      <title>HONOR Life FlyClip 3 中国発売、349元</title>
+      <description>イヤーカフ型ワイヤレスイヤホンHONOR Life FlyClip 3が中国で349元で発売された。</description>
+      <link>https://www.ithome.com/1/047/997.htm</link>
+      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-28-12</guid>
     </item>
     <item>
-      <title>ROGBID FUSION クラウドファンディング掲載</title>
-      <description>スマートウォッチとスマートリングの2WAY形状をうたうROGBID FUSIONが国内クラウドファンディングCAMPFIREに掲載された。</description>
-      <link>https://fundraising.jp/en/p/39653/</link>
-      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-27-11</guid>
+      <title>KEIYO+ AN-S117+ 国内発売、通信を最大5年備蓄できる防災用Wi-Fiルーター</title>
+      <description>通信を最大5年備蓄できる防災用Wi-FiルーターKEIYO+ AN-S117+が国内発売された。</description>
+      <link>https://www.nikkei.com/article/DGXZRSP717249_V21C26A2000000/</link>
+      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-28-13</guid>
     </item>
-    <item>
-      <title>3COINS ANCワイヤレスイヤホン カナルタイプ 販売中と報道</title>
-      <description>3COINSのANCとゲームモード搭載カナル型完全ワイヤレスイヤホンが2,750円で販売中と報じられた。</description>
-      <link>https://www.itmedia.co.jp/mobile/articles/2612/26/news006.html</link>
-      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-27-12</guid>
-    </item>
-    <item>
-      <title>Peak Design CEライン 全4製品 国内発売</title>
-      <description>Peak Designの充電・給電・紛失防止に絞ったCEライン全4製品が国内発売された。</description>
-      <link>https://dc.watch.impress.co.jp/docs/news/2168047.html</link>
-      <pubDate>Sun, 27 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-27-13</guid>
-    </item>
-  <item><title>焼き鳥数本のために炭火を起こす贅沢。カバンに入るロゴスのアタッシュケース型グリル</title><description>ロゴスのアタッシュケース型グリル「グリルアタッシュmini」がAmazonで割引対象。参考価格4,950円から9％オフの4,500円で販売中。幅約19cmの小さなアタッシュケースを開き、中に収められた焼網や火床をセットすればBBQコンロに早… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464181/?rss</link><pubDate>Sun, 27 Dec 2026 21:30:00 +0900</pubDate><guid isPermaLink="false">wire-a3abec21d03f</guid></item><item><title>約981gの12.2型！「mouse X2-A7A01PW-A」は移動先でも軽やかに使える1台</title><description>移動先でメモや文書をさっと開きたいが、大きなノートは持ちたくない。そんな人にピッタリなのが、マウスコンピューターの「mouse X2-A7A01PW-A」だ。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464470/?rss</link><pubDate>Sun, 27 Dec 2026 20:00:00 +0900</pubDate><guid isPermaLink="false">wire-f7e83218ffe6</guid></item><item><title>レノボのPC福袋が販売スタート！ 14型ThinkPad＋周辺機器入りで40%オフ</title><description>レノボ直販サイトでThinkPad E14 Gen 7 ILLとおすすめ周辺機器をセットにしたPC福袋が販売中。Core Ultra 5と32GBメモリーを搭載し、40％オフの23万6720円で購入できます。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464436/?rss</link><pubDate>Sun, 27 Dec 2026 20:00:00 +0900</pubDate><guid isPermaLink="false">wire-34f8f5ba4d59</guid></item><item><title>ゲーミングPCの購入はGPUの性能に注目？ いや、CPUやメモリーも大事です</title><description>ゲーミングPCを購入する際、どうしてもGPUの性能に目が行きがちだが、CPUやメモリー、電源なども含めたトータルでのスペックにも注目しておきたい。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/462/4462995/?rss</link><pubDate>Sun, 27 Dec 2026 20:00:00 +0900</pubDate><guid isPermaLink="false">wire-353533cbd4e8</guid></item><item><title>「うみりんの本当の姿が楽しめます」 羽美凛南の4th DVDはファンからのリクエストに応える衣装も</title><description>撮影会を中心に活躍する「うみりん」こと羽美凛南さんが、4th DVD「天真爛漫」の発売記念イベントを11月29日、ソフマップAKIBA アミューズメント館で開催した。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464200/?rss</link><pubDate>Sun, 27 Dec 2026 19:00:00 +0900</pubDate><guid isPermaLink="false">wire-dd03fb26a9c8</guid></item><item><title>年末年始もメモリ32GBへの変更が半額に！ ドスパラでPCを新調するなら要チェック</title><description>ドスパラでは現在、「2026 → 2027 年末年始キャンペーン」を開催中。前回の「冬のボーナスキャンペーン」に引き続き、対象の新品パソコンでは、16GBから指定の32GBメモリへの変更料金が半額になる。ゲーミングPCやクリエイター向けPC… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464381/?rss</link><pubDate>Sun, 27 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-6070ab19f971</guid></item><item><title>やっぱり、ノートPCの「端子」って“多い方が便利”だよね</title><description>「LG gram 14（14U40V-GP65J）」は、軽さと丈夫さを両立してきたLG gramシリーズの中でも、実用性と携帯性のバランスを重視した14型モバイルノートPCです。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/462/4462224/?rss</link><pubDate>Sun, 27 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-440f0b2adc3d</guid></item><item><title>'ラップスタア'で話題の＄ILVA &amp; 16の2人がWネームでNEW ALBUM 'CHANGE' をリリース!! ALBUMから'STAR'のMusic Videoが公開!!</title><description>'ラップスタア'で話題の＄ILVA &amp; 16の2人がWネームでNEW ALBUM 'CHANGE' をリリース!! ALBUMから'STAR'のMusic Videoが公開!! [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464703/?rss</link><pubDate>Sun, 27 Dec 2026 16:13:18 +0900</pubDate><guid isPermaLink="false">wire-1e9cdfb1e628</guid></item><item><title>ステータス表示は大きく目立ってナンボ！ 12.3インチ大型パネルを採用、多目的に使えるUSBサブディスプレーがMSIより登場！：ソフマップ なんば店</title><description>大阪・日本橋のPCパーツショップ「ソフマップ なんば店」を取材しました。今回、店舗スタッフの佐藤改さんがオススメする製品は、MSIのUSBサブディスプレー「MAG VIEW XPANDER 12 WHITE」です。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464643/?rss</link><pubDate>Sun, 27 Dec 2026 16:00:00 +0900</pubDate><guid isPermaLink="false">wire-2319f60b64ca</guid></item><item><title>ピザ食べ放題が値下げ！ 平日180分、ドリンクも飲み放題で1869円に</title><description>グラッチェガーデンズは12月28日から「ピッツァセット」を値下げ。平日の大人料金は1869円となり、小学生未満の幼児は大人1名の注文につき何名でも無料です。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464539/?rss</link><pubDate>Sun, 27 Dec 2026 16:00:00 +0900</pubDate><guid isPermaLink="false">wire-d33d63cd0363</guid></item><item><title>京都を楽しむ、京都を守る。iiTECが観光と防災の垣根を越えた地域DXへ</title><description>京都を楽しむ、京都を守る。iiTECが観光と防災の垣根を越えた地域DXへ [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464704/?rss</link><pubDate>Sun, 27 Dec 2026 15:32:39 +0900</pubDate><guid isPermaLink="false">wire-de78b4456635</guid></item><item><title>元FREETELの増田 薫氏率いるTAKUMI Japanが、新ブランドでの格安SIM／格安スマホ発表を予告</title><description>元FREETELの増田薫氏が率いるTAKUMI Japanが2027年1月の新ブランドでの格安SIM／格安スマホの始動を予告、また昨年3月開始のメルカリモバイルが早くもサービス終了を発表した。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464682/?rss</link><pubDate>Sun, 27 Dec 2026 15:00:00 +0900</pubDate><guid isPermaLink="false">wire-3215423c1664</guid></item></channel>
+  </channel>
 </rss>
