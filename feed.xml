@@ -1,79 +1,87 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>ガジェットニュース by レオパ</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 13:16:56 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:16:57 +0900</lastBuildDate>
     <item>
-      <title>Honor X90 Pro Max 発表日を1月4日に公式設定</title>
-      <description>大容量電池をうたうミドルレンジ機の発表日が公式日程に固まり、スペックの本体は1月4日の発表待ちである。</description>
-      <link>https://thehorizonwire.co.ke/article/honor-sets-january-4-launch-for-x90-pro-max-tipped-with-massive-13500mah-battery</link>
-      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-28-01</guid>
+      <title>Nothing Phone (4c) インドで発表、価格は23,999ルピー</title>
+      <description>Nothingの新シリーズ「C」の初号機がインドで発表され、Dimensity 6300と120Hz LCDを搭載し2027年1月8日に販売開始される。</description>
+      <link>http://primehunteritalia.com/notizie-dal-tech/nothing-phone-4c-l-ultimo-telefono-economico-dell-azienda-esce-la-prossima-settimana-7a48550191dd9a9b1bda8ac7</link>
+      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-29-01</guid>
     </item>
     <item>
-      <title>Blackview Wave 3 欧州価格が€89に判明</title>
-      <description>超低価格の7型小型タブレットに初めて値札が付き、microSD前提の割り切った構成が明らかになった。</description>
-      <link>https://www.notebookcheck.net/Affordable-ultra-compact-tablet-arrives-with-8-core-CPU-5000-mAh-battery-and-up-to-1-TB-microSD-support.1487716.0.html</link>
-      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-28-02</guid>
+      <title>nubia Pad SE 10.1 マレーシアで予約開始、キーボードケース同梱でRM699</title>
+      <description>10.1型IPSディスプレイとキーボードケースを同梱したエントリータブレットがマレーシアで予約開始され、2027年1月7日に出荷予定。</description>
+      <link>https://www.yugatech.com/news/nubia-launches-the-pad-se-10-1-with-free-keyboard-case/</link>
+      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-29-02</guid>
     </item>
     <item>
-      <title>Retroid Pocket Flip 3 正式発表、$289から</title>
-      <description>クラムシェル型Android携帯ゲーム機の新モデルが正式発表され、6型120Hz AMOLEDと$289からの価格が確定した。</description>
-      <link>https://www.gizmochina.com/2026/12/27/retroid-pocket-flip-3-gaming-handheld-launched-specs-price/</link>
-      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-28-05</guid>
+      <title>HONOR Win H7 2026 中国で発売、Core Ultra 7 251HXとRTX 5060搭載</title>
+      <description>HONORのゲーミングノートWin H7の2026年リフレッシュ版が中国で発売され、Core Ultra 7 251HXとRTX 5060、16型180Hzディスプレイを搭載する。</description>
+      <link>https://propakistani.pk/2026/12/28/honors-upgraded-rtx-5060-gaming-laptop-just-launched-with-a-surprising-catch/</link>
+      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-29-03</guid>
     </item>
     <item>
-      <title>INTELLECT-4 GGUF版 公開</title>
-      <description>エージェント用途に寄せて学習された284B MoEモデルのGGUF版が公開され、llama.cppで扱える形になった。</description>
-      <link>https://www.corewire.ai/blog/intellect-4-local</link>
-      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-28-07</guid>
+      <title>PocketBook Q 米国Amazonで注文可能に、5.84型Carta 1300で219ドル</title>
+      <description>5.84型E Ink Carta 1300を搭載した130gの軽量リーダーPocketBook Qが米国Amazonの公式ストアで219ドルで注文可能になった。</description>
+      <link>https://blog.the-ebook-reader.com/2026/12/27/new-pocketbook-q-and-verta-color-now-available-on-amazon/</link>
+      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-29-04</guid>
     </item>
     <item>
-      <title>Hyperflare v1.1 公開、220Bモデルを単一GPUで実行するレシピ</title>
-      <description>220Bモデルを単一GPUで動かすExLlamaV3レシピHyperflare v1.1が公開され、参照テーブルをNVMe SSDに置く手法が示された。</description>
-      <link>https://tiwen.com/news/en/tech/220b-26b-8gb.html</link>
-      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-28-08</guid>
+      <title>Rokid Color／Glasses 2／RingのCES 2027出展を予告</title>
+      <description>Rokidが両眼フルカラーMicro LEDのColor、Glasses 2、ジェスチャ操作のRingをCES 2027で国際披露すると報じられた。</description>
+      <link>https://technode.com/2026/12/28/rokid-to-showcase-full-color-ai-glasses-and-gesture-control-ring-at-ces-2027/</link>
+      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-29-06</guid>
     </item>
     <item>
-      <title>BIOSTAR BIPTL-IHT 発表、Panther Lake対応Thin Mini-ITX</title>
-      <description>BIOSTARがPanther Lake搭載のThin Mini-ITXマザーボードBIPTL-IHTを発表した。</description>
-      <link>https://gamerxg.com/biostar-biptl-iht-panther-lake-mini-motherboard/</link>
-      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-28-09</guid>
+      <title>sci-llm-jp-4-8b-thinking公開、科学特化の8Bモデル</title>
+      <description>LLM-jp系の科学特化Thinkingモデルsci-llm-jp-4-8b-thinkingが公開され、学術論文中心の1,500億トークンで継続事前学習されている。</description>
+      <link>https://localmodelwatch.tsuchitsuchi.com/2026/12/28/sci-llm-jp-4-8b-thinking/</link>
+      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-29-07</guid>
     </item>
     <item>
-      <title>Ulefone Armor Watch 2 Pro 販売掲載、$99.99</title>
-      <description>オフライン地図と多バンドGNSSを載せた頑丈系スマートウォッチが$99.99で販売掲載された。</description>
-      <link>https://gadgetlistings.com/blog/ulefone-armor-watch-2-pro-99-dollar-rugged-gps-smartwatch-offline-maps-december-2026</link>
-      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-28-10</guid>
+      <title>Uni-Merge-Qwen4-35B-A3B-General-10in1公開、公式GGUF付き</title>
+      <description>Qwen4-35B-A3Bの専門家10体を統合したモデルが公開され、公式GGUFのQ4_K_Mは41.10GiBで用意されている。</description>
+      <link>https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1-GGUF</link>
+      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-29-08</guid>
     </item>
     <item>
-      <title>Spark Ring 国内クラウドファンディング掲載</title>
-      <description>録音からAI文字起こしを行う約2.8gのスマートリングSpark Ringが国内クラウドファンディングに掲載された。</description>
-      <link>https://fundraising.jp/en/p/40115/</link>
-      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-28-11</guid>
+      <title>ASRock Z990マザーボード12モデルをCES 2027向けに予告発表</title>
+      <description>ASRockがLGA1954／Nova Lake向けZ990マザーボード12モデルをCES 2027展示向けに公式発表した。</description>
+      <link>https://www.tradingview.com/news/prnewswire:4763461eba6cc:0-asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027/</link>
+      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-29-09</guid>
     </item>
     <item>
-      <title>HONOR Life FlyClip 3 中国発売、349元</title>
-      <description>イヤーカフ型ワイヤレスイヤホンHONOR Life FlyClip 3が中国で349元で発売された。</description>
-      <link>https://www.ithome.com/1/047/997.htm</link>
-      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-28-12</guid>
+      <title>HiSilicon Hi3322v発表、スマートウォッチ向けRISC-Vチップが2ドル未満</title>
+      <description>スマートウォッチ向けのデュアルRISC-VチップHi3322vが発表され、チップ単体価格は2ドル未満と報じられている。</description>
+      <link>https://xenospectrum.com/hisilicon-hi3322v-smartwatch-wireless/</link>
+      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-29-10</guid>
     </item>
     <item>
-      <title>KEIYO+ AN-S117+ 国内発売、通信を最大5年備蓄できる防災用Wi-Fiルーター</title>
-      <description>通信を最大5年備蓄できる防災用Wi-FiルーターKEIYO+ AN-S117+が国内発売された。</description>
-      <link>https://www.nikkei.com/article/DGXZRSP717249_V21C26A2000000/</link>
-      <pubDate>Mon, 28 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-28-13</guid>
+      <title>Timekettle W4 Plus 日本で一般販売開始、67,999円</title>
+      <description>翻訳特化イヤホンTimekettle W4 Plusが日本で67,999円で一般販売開始され、新色2色が追加された。</description>
+      <link>https://www.appbank.net/2026/12/28/goods-books/3217793.php</link>
+      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-29-12</guid>
     </item>
-  <item><title>ラピトリ採用＆背面4ボタンも！ RazerのXBOX・PC用有線ゲームコントローラーが48％オフの8980円</title><description>Amazon.co.jpにて、Razerの有線ゲームコントローラー「Razer Wolverine V3 Tournament Edition [White Edition]」が販売中だ。参考価格は1万7380円だが、タイムセールにより48… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464966/?rss</link><pubDate>Mon, 28 Dec 2026 22:00:00 +0900</pubDate><guid isPermaLink="false">wire-f055875b616a</guid></item><item><title>Switch 2のスリープ解除機能もあるよ！ PCスマホにも対応する8BitDoのゲームコントローラーが10％オフ</title><description>Amazon.co.jpにて、8BitDoのゲームコントローラー「8BitDo Pro 3」が販売中だ。参考価格は9860円だが、執筆時点では10％オフの8870円で購入できる（12月28日時点）。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464961/?rss</link><pubDate>Mon, 28 Dec 2026 21:45:00 +0900</pubDate><guid isPermaLink="false">wire-95e9c1110548</guid></item><item><title>ついにRTX 5050搭載の15.6型液晶ゲーミングノートPCが18万円台にまで降りてきた！</title><description>Amazon.co.jpにて、MSIの15.6型ゲーミングノートPC「Cyborg 15 C13W」が販売中だ。過去価格は19万9800円だが、タイムセールにより5％オフの18万9800円で購入できる（12月28日時点）。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464944/?rss</link><pubDate>Mon, 28 Dec 2026 21:30:00 +0900</pubDate><guid isPermaLink="false">wire-6ef4baf43771</guid></item><item><title>タブレットにもなるレノボのChromebook Duetが2万2000円引き！ ペン付きで5万2800円</title><description>レノボの「Chromebook Duet（83HH000TJP）」がAmazonのタイムセール対象。参考価格74,800円から29％オフの52,800円で販売中。10.95型のタッチ対応液晶を搭載し、キーボードを外せば約510gのタブレット… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464723/?rss</link><pubDate>Mon, 28 Dec 2026 21:30:00 +0900</pubDate><guid isPermaLink="false">wire-35e8f474e166</guid></item><item><title>RTX 5060 Tiと32GBメモリー＆1TB SSD搭載の欲張りゲーミングデスクトップPCが21％オフの26万円台</title><description>Amazon.co.jpにて、LenovoのゲーミングデスクトップPC「Lenovo LOQ Tower 91DF00DLJM【Amazon.co.jp限定】」が販売中だ。過去価格は33万9800円だが、タイムセールにより21％オフの26万… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464941/?rss</link><pubDate>Mon, 28 Dec 2026 21:15:00 +0900</pubDate><guid isPermaLink="false">wire-52c82dded9f9</guid></item><item><title>ファン歓喜のゴジラノートPCが、FMV直販で5500円オフ！ ゴジラのファンは要注目！</title><description>FMVパソコン通販サイト「FMV Store」では、複数のモデルを対象にセールを開催中。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465025/?rss</link><pubDate>Mon, 28 Dec 2026 21:00:00 +0900</pubDate><guid isPermaLink="false">wire-9fa70aca0312</guid></item><item><title>RTX 5060搭載ゲーミングノートPCが21万円台に！ 144Hz駆動16型大画面のAmazon限定モデル</title><description>Amazon.co.jpにて、ASUSの16型ゲーミングノートPC「TUF Gaming F16 FX608JMI」が販売中だ。過去価格は26万9800円だが、タイムセールにより19％オフの21万9800円で購入できる（12月28日時点）。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464940/?rss</link><pubDate>Mon, 28 Dec 2026 21:00:00 +0900</pubDate><guid isPermaLink="false">wire-5bd7b795fd4c</guid></item><item><title>HHKBやScanSnapも入ったモバイルセットが最大39％OFF！ 2027PFUダイレクト新春初売り</title><description>PFUは2027年1月4日(月)10時から11日(月)24時まで、直販サイトのPFUダイレクトにて2027新春初売りを開催。毎年恒例の「たかしまてつを直筆イラスト入り木製パームレスト「タイピングベッド」など数量限定の初売り価格で販売している… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464899/?rss</link><pubDate>Mon, 28 Dec 2026 21:00:00 +0900</pubDate><guid isPermaLink="false">wire-85158d055e40</guid></item><item><title>FPSガチ勢垂涎の310Hz/1ms対応フルHDゲーミングディスプレーが16％オフ</title><description>Amazon.co.jpにて、ASUSの24.5型ゲーミングディスプレー「ROG Strix XG259CMS」が販売中だ。過去価格は4万1515円だが、執筆時点では16％オフの3万4900円で購入できる（12月28日時点）。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464938/?rss</link><pubDate>Mon, 28 Dec 2026 20:45:00 +0900</pubDate><guid isPermaLink="false">wire-c5149662b493</guid></item><item><title>フルHDで十分なゲーマーへ！ 240Hz駆動のLenovo製27型ゲーミングディスプレーが1万6800円</title><description>Amazon.co.jpにて、Lenovoの27型ゲーミングディスプレー「Legion 27-15」が販売中だ。過去価格は2万2800円だが、タイムセールにより26％オフの1万6800円で購入できる（12月28日時点）。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464926/?rss</link><pubDate>Mon, 28 Dec 2026 20:30:00 +0900</pubDate><guid isPermaLink="false">wire-ad70a3e17a63</guid></item><item><title>1ヵ月で2000点超売れたLogicool Gの大人気ゲーミングキーボードが今なら1万円切り！</title><description>Amazon.co.jpにて、Logicool Gのゲーミングキーボード「G-PKB-002LNd【Amazon.co.jp限定】」が販売中だ。過去価格は1万4040円だが、執筆時点では30％オフの9800円で購入できる（12月28日時点）… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464920/?rss</link><pubDate>Mon, 28 Dec 2026 20:15:00 +0900</pubDate><guid isPermaLink="false">wire-90c06aea4b61</guid></item><item><title>FMVの14.0型モバイルノート「FMV WU2-L3」が、Core Ultra 5搭載で24万円台！</title><description>FMVパソコン通販サイト「FMV Store」では、複数のモデルを対象にセールを開催中。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465021/?rss</link><pubDate>Mon, 28 Dec 2026 20:10:00 +0900</pubDate><guid isPermaLink="false">wire-badcbfb4d59c</guid></item></channel>
+    <item>
+      <title>Samsung Display 1,100Hz QD-OLEDパネルをCES 2027で予告</title>
+      <description>Samsung Displayが27型QD-OLEDのデュアルモードで最大1,100Hzに対応するパネルなどをCES 2027向けに予告した。</description>
+      <link>https://global.samsungdisplay.com/31509</link>
+      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-29-13</guid>
+    </item>
+  </channel>
 </rss>
