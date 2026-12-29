@@ -1,86 +1,101 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0">
-  <channel>
-    <title>ガジェットニュース by レオパ</title>
-    <link>https://github.com/haneta007/memomind-news-feed</link>
-    <description>ガジェットニュース by レオパ</description>
-    <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:16:29 +0000</lastBuildDate>
-    <item>
-      <title>Nothing Phone (4c) インドで発表、価格は23,999ルピー</title>
-      <description>Nothingの新シリーズ「C」の初号機がインドで発表され、Dimensity 6300と120Hz LCDを搭載し2027年1月8日に販売開始される。</description>
-      <link>http://primehunteritalia.com/notizie-dal-tech/nothing-phone-4c-l-ultimo-telefono-economico-dell-azienda-esce-la-prossima-settimana-7a48550191dd9a9b1bda8ac7</link>
-      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-29-01</guid>
-    </item>
-    <item>
-      <title>nubia Pad SE 10.1 マレーシアで予約開始、キーボードケース同梱でRM699</title>
-      <description>10.1型IPSディスプレイとキーボードケースを同梱したエントリータブレットがマレーシアで予約開始され、2027年1月7日に出荷予定。</description>
-      <link>https://www.yugatech.com/news/nubia-launches-the-pad-se-10-1-with-free-keyboard-case/</link>
-      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-29-02</guid>
-    </item>
-    <item>
-      <title>HONOR Win H7 2026 中国で発売、Core Ultra 7 251HXとRTX 5060搭載</title>
-      <description>HONORのゲーミングノートWin H7の2026年リフレッシュ版が中国で発売され、Core Ultra 7 251HXとRTX 5060、16型180Hzディスプレイを搭載する。</description>
-      <link>https://propakistani.pk/2026/12/28/honors-upgraded-rtx-5060-gaming-laptop-just-launched-with-a-surprising-catch/</link>
-      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-29-03</guid>
-    </item>
-    <item>
-      <title>PocketBook Q 米国Amazonで注文可能に、5.84型Carta 1300で219ドル</title>
-      <description>5.84型E Ink Carta 1300を搭載した130gの軽量リーダーPocketBook Qが米国Amazonの公式ストアで219ドルで注文可能になった。</description>
-      <link>https://blog.the-ebook-reader.com/2026/12/27/new-pocketbook-q-and-verta-color-now-available-on-amazon/</link>
-      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-29-04</guid>
-    </item>
-    <item>
-      <title>Rokid Color／Glasses 2／RingのCES 2027出展を予告</title>
-      <description>Rokidが両眼フルカラーMicro LEDのColor、Glasses 2、ジェスチャ操作のRingをCES 2027で国際披露すると報じられた。</description>
-      <link>https://technode.com/2026/12/28/rokid-to-showcase-full-color-ai-glasses-and-gesture-control-ring-at-ces-2027/</link>
-      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-29-06</guid>
-    </item>
-    <item>
-      <title>sci-llm-jp-4-8b-thinking公開、科学特化の8Bモデル</title>
-      <description>LLM-jp系の科学特化Thinkingモデルsci-llm-jp-4-8b-thinkingが公開され、学術論文中心の1,500億トークンで継続事前学習されている。</description>
-      <link>https://localmodelwatch.tsuchitsuchi.com/2026/12/28/sci-llm-jp-4-8b-thinking/</link>
-      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-29-07</guid>
-    </item>
-    <item>
-      <title>Uni-Merge-Qwen4-35B-A3B-General-10in1公開、公式GGUF付き</title>
-      <description>Qwen4-35B-A3Bの専門家10体を統合したモデルが公開され、公式GGUFのQ4_K_Mは41.10GiBで用意されている。</description>
-      <link>https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1-GGUF</link>
-      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-29-08</guid>
-    </item>
-    <item>
-      <title>ASRock Z990マザーボード12モデルをCES 2027向けに予告発表</title>
-      <description>ASRockがLGA1954／Nova Lake向けZ990マザーボード12モデルをCES 2027展示向けに公式発表した。</description>
-      <link>https://www.tradingview.com/news/prnewswire:4763461eba6cc:0-asrock-defines-tomorrow-with-next-generation-motherboards-and-innovative-pc-solutions-at-ces-2027/</link>
-      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-29-09</guid>
-    </item>
-    <item>
-      <title>HiSilicon Hi3322v発表、スマートウォッチ向けRISC-Vチップが2ドル未満</title>
-      <description>スマートウォッチ向けのデュアルRISC-VチップHi3322vが発表され、チップ単体価格は2ドル未満と報じられている。</description>
-      <link>https://xenospectrum.com/hisilicon-hi3322v-smartwatch-wireless/</link>
-      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-29-10</guid>
-    </item>
-    <item>
-      <title>Timekettle W4 Plus 日本で一般販売開始、67,999円</title>
-      <description>翻訳特化イヤホンTimekettle W4 Plusが日本で67,999円で一般販売開始され、新色2色が追加された。</description>
-      <link>https://www.appbank.net/2026/12/28/goods-books/3217793.php</link>
-      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-29-12</guid>
-    </item>
-    <item>
-      <title>Samsung Display 1,100Hz QD-OLEDパネルをCES 2027で予告</title>
-      <description>Samsung Displayが27型QD-OLEDのデュアルモードで最大1,100Hzに対応するパネルなどをCES 2027向けに予告した。</description>
-      <link>https://global.samsungdisplay.com/31509</link>
-      <pubDate>Tue, 29 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-29-13</guid>
-    </item>
-  <item><title>寝たままSwitch 2を遊びたい人必見！ ベッドやデスクに固定できるアームスタンドが3299円</title><description>Amazon.co.jpにて、JEMDOの「Nintendo Switch 2対応アームスタンド」が販売中だ。価格は3299円。ベッドに寝たままSwitch 2やスマホ、タブレットなどの画面を鑑賞できる製品だ。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465094/?rss</link><pubDate>Tue, 29 Dec 2026 20:00:00 +0900</pubDate><guid isPermaLink="false">wire-ef2919827683</guid></item><item><title>FMVの14.0型モバイルノート「FMV WU2-L3」が、Core Ultra 5搭載で24万6400円！</title><description>FMVパソコン通販サイト「FMV Store」では、複数のモデルを対象にセールを開催中。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465022/?rss</link><pubDate>Tue, 29 Dec 2026 20:00:00 +0900</pubDate><guid isPermaLink="false">wire-5ac5f6f976f7</guid></item><item><title>【任天堂ライセンス商品】Switch 2と周辺機器をまるっと収納できるバッグが便利過ぎ</title><description>Amazon.co.jpにて、ホリの「【任天堂ライセンス商品】まるごと収納バッグ for Nintendo Switch 2」が販売中だ。参考価格は4480円だが、執筆時点では9％オフの4071円で購入できる（12月29日時点）。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465089/?rss</link><pubDate>Tue, 29 Dec 2026 19:00:00 +0900</pubDate><guid isPermaLink="false">wire-a12b33fd3418</guid></item><item><title>えなこも驚いた!! 元「ベイビーレイズJAPAN」の高見奈央、まさかの1st写真集で限界を突破</title><description>アイドル戦国時代を駆け抜けた「ベイビーレイズJAPAN」の元メンバーで、現在は多彩なジャンルで活躍する高見奈央（たかみ・なお）さんが、1st写真集「Reevaluate」の発売記念イベントを12月20日、神保町の書泉グランデで開催した。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465037/?rss</link><pubDate>Tue, 29 Dec 2026 19:00:00 +0900</pubDate><guid isPermaLink="false">wire-413567a9db3f</guid></item><item><title>話題の「使うと目が休まる」タブレットを使ってみました。目が休まる〜！</title><description>手元で長時間タブレットを眺めていると「画面が近い」と思ったことはありませんか？ 協同の「MYOFREE」は画面が奥に見えるという新たなアプローチを提供するガジェット。平行視を体験すると驚きますよ！ [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464698/?rss</link><pubDate>Tue, 29 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-1aff352b943e</guid></item><item><title>「マイナポータル」不正アクセス、死角はどこにあったのか</title><description>マイナポータルから利用する申請システムが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性がある。侵入経路や手法は明かされていないが、マイナンバー制度やマイナンバーカードの仕組みとは分けて考える必要がありそうだ。どこに死角があった… [ITmedia]</description><link>https://www.itmedia.co.jp/news/article/2612/29/2000004470/</link><pubDate>Tue, 29 Dec 2026 17:12:13 +0900</pubDate><guid isPermaLink="false">wire-8e848c53e6be</guid></item><item><title>AIにどこまで権限を与えていいのか Mistral AIで情報流出の可能性</title><description>Mistral AIのAIエージェント「Vibe」の一部の作業環境が不正アクセスを受けた。ソースコードや会話履歴が流出した可能性がある。AIに権限を与えるリスクと、開発企業の情報公開のあり方を考える。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465014/?rss</link><pubDate>Tue, 29 Dec 2026 17:00:00 +0900</pubDate><guid isPermaLink="false">wire-c2de55b720e1</guid></item><item><title>AIの安全は誰が守るのか？ 中国のAI法案から見えてくる日本の課題</title><description>中国で初の包括的なAI法の草案が審議入りした。安全確保の義務を怠った場合の法的責任を明確にする内容だ。AIが社会インフラとなったいま、日本でも、国が主導して安全性を高める仕組みが必要ではないだろうか。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465007/?rss</link><pubDate>Tue, 29 Dec 2026 17:00:00 +0900</pubDate><guid isPermaLink="false">wire-084e4f90f989</guid></item><item><title>帰省したら親のパソコンをチェック！ Windows 10をまだ使っていたら要注意</title><description>年末年始に自分や家族のパソコンの安全性を確認しよう。Windows 10の延長サポートへの登録方法やWindows 11の更新手順、偽の警告画面を使ったサポート詐欺への対策、買い替えの目安を紹介する。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465003/?rss</link><pubDate>Tue, 29 Dec 2026 17:00:00 +0900</pubDate><guid isPermaLink="false">wire-6bb991600c89</guid></item><item><title>「Voicy」チャンネル「ふるコミ　地域活性化宣言」今後の配信スケジュール（12/30～2027/1/20）</title><description>「Voicy」チャンネル「ふるコミ 地域活性化宣言」今後の配信スケジュール（12/30～2027/1/20） [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465115/?rss</link><pubDate>Tue, 29 Dec 2026 16:50:00 +0900</pubDate><guid isPermaLink="false">wire-e2cbf37919f3</guid></item><item><title>【本日発売】ファミマの「たべる牧場パフェ」が今年も！ しかもクッキー増量</title><description>ファミリーマート限定「たべる牧場パフェ クッキー＆クリーム」が12月29日発売。昨年よりクッキーを増量し、2種類のアイスとココアクッキーを重ねたパフェアイスです。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465000/?rss</link><pubDate>Tue, 29 Dec 2026 16:30:00 +0900</pubDate><guid isPermaLink="false">wire-f3a35ed976ac</guid></item><item><title>ドローンスクール東京のハミングバード、駅探と業務提携　ドローンの人材育成と法人向け活用支援を共同展開</title><description>ドローンスクール東京のハミングバード、駅探と業務提携 ドローンの人材育成と法人向け活用支援を共同展開 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465118/?rss</link><pubDate>Tue, 29 Dec 2026 16:25:12 +0900</pubDate><guid isPermaLink="false">wire-32a54b547393</guid></item></channel>
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>ガジェットニュース by レオパ</title>
+<link>https://github.com/haneta007/memomind-news-feed</link>
+<description>毎朝のガジェットニュース</description>
+<language>ja</language>
+<lastBuildDate>Wed, 30 Dec 2026 07:16:57 +0900</lastBuildDate>
+<item>
+<title>vivo Y32 5G インド発売 – 8,000mAh／Snapdragon 4 Gen 2搭載</title>
+<description>インドで発売されたvivo Y32 5Gは8,000mAh電池とSnapdragon 4 Gen 2を搭載し、電池と耐久を優先した構成となっている。</description>
+<link>https://www.gadgets360.com/mobiles/news/vivo-y32-5g-price-in-india-launch-specifications-features-12520833</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-01</guid>
+</item>
+<item>
+<title>DOOGEE Tab G3／G4 CES 2027出展予告</title>
+<description>DOOGEEがCES 2027向けに7型のTab G3と8.68型のTab G4を予告したが、価格や仕様は未発表である。</description>
+<link>https://www.myinqi.com/scitech/3593064.html</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-02</guid>
+</item>
+<item>
+<title>LG gram Pro 2027 ラインアップ公式発表</title>
+<description>LGがRTX 5060搭載17型で1,570gのモデルを軸とするgram Pro 2027ラインアップを公式発表した。</description>
+<link>https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-worlds-lightest-17-inch-aerominum-laptop-at-ces-2027/</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-03</guid>
+</item>
+<item>
+<title>EEGOREAD A4 販売開始 – スマホ背面磁着の小型E Inkリーダー</title>
+<description>3.98型モノクロE Inkを搭載しスマホ背面に磁着する手のひらサイズリーダーEEGOREAD A4が85.99ドルで販売開始された。</description>
+<link>https://goodereader.com/blog/electronic-readers/eegoread-a4-mini-e-reader-is-now-available/</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-04</guid>
+</item>
+<item>
+<title>Retroid Pocket Flip 3 メーカー予約開始</title>
+<description>Retroid Pocket Flip 3のメーカー予約が開始され、289ドルからで2027年1月下旬出荷予定と案内された。</description>
+<link>https://nextnote-plus.com/brief-retroid-pocket-flip-3-preorder/</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-05</guid>
+</item>
+<item>
+<title>MemoMind MemoSpace アプリ公募開始とMemoMind One新アップデート</title>
+<description>MemoMindがMemoSpaceのアプリ公募を開始し、翻訳56言語対応などを含むMemoMind Oneの新アップデートを発表した。</description>
+<link>https://www.morningstar.com/news/pr-newswire/20261229cn27243/memomind-opens-call-for-apps-ahead-of-memospace-launch-rolls-out-new-memomind-one-update</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-06</guid>
+</item>
+<item>
+<title>MiniCPM-o 5.5 ウェイト公開 – GGUF付き</title>
+<description>音声・映像をリアルタイムに扱うオムニモーダルモデルMiniCPM-o 5.5のウェイトがGGUF付きで公開された。</description>
+<link>https://runtimewire.com/article/openbmb-minicpm-o-5-5-open-weights-self-hosting</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-07</guid>
+</item>
+<item>
+<title>Unsloth Dynamic v3.5 Qwen4-35B-A3B GGUF公開</title>
+<description>UnslothがDynamic v3.5量子化でQwen4-35B-A3BのGGUFを公開し、15.7GB版などを用意した。</description>
+<link>https://wccftech.com/unsloth-squeezes-alibabas-qwen4-35b-ai-into-just-16-gb-of-ram-delivering-near-fp8-performance-with-its-new-ggufs/</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-08</guid>
+</item>
+<item>
+<title>Moore Threads MTT S180など発表 – 96GB VRAM GPU</title>
+<description>Moore Threadsが96GB VRAMのGPU MTT S180とゲーミングPC、AIワークステーションを発表した。</description>
+<link>https://news.eigeninfo.com/gadgets/p/6f92f389-4c0f-4b27-8461-8225e10edee9</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-09</guid>
+</item>
+<item>
+<title>Oxtak Watch発表 – Grok Bot搭載・単体通信対応</title>
+<description>Grok Botを搭載しスマホなしで単体通信できるOxtak Watchが発表され、初回1,000台は199ドルと案内された。</description>
+<link>https://medium.com/@dailygearfinds/ces-2027-preview-a-ring-that-scrolls-your-smart-glasses-a-4-inch-ai-cube-and-a-watch-without-a-24a1b6a19b17</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-10</guid>
+</item>
+<item>
+<title>Zilo ONE／Air CES 2027予告 – 最大21日駆動のスマートリング</title>
+<description>最大21日駆動のZilo ONEと薄型のZilo AirがCES 2027向けに予告されたが、価格は未発表である。</description>
+<link>https://gadgetlistings.com/blog/zilo-one-air-smart-rings-21-day-battery-2mm-ces-2027-preview</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-11</guid>
+</item>
+<item>
+<title>Samsung Galaxy Buds3 Pro／4 Pro 補聴機能 米国提供開始</title>
+<description>SamsungがFDAクリアの補聴機能などをGalaxy Buds3 Pro／4 Pro向けに米国で提供開始した。</description>
+<link>https://www.samsungmobilepress.com/articles/galaxy-buds-hearing-health-features-us</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-12</guid>
+</item>
+<item>
+<title>Lexar Muse 超薄ポータブルSSD 中国発売</title>
+<description>カード型で最厚部約3.8mmの超薄ポータブルSSD Lexar Museが中国で発売された。</description>
+<link>https://sz.ifeng.com/c/8zFIl4ecEJh</link>
+<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
+<guid isPermaLink="false">2026-12-30-13</guid>
+</item>
+</channel>
 </rss>
