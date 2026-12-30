@@ -1,100 +1,101 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0">
-<channel>
-<title>ガジェットニュース by レオパ</title>
-<link>https://github.com/haneta007/memomind-news-feed</link>
-<description>毎朝のガジェットニュース</description>
-<language>ja</language>
-<lastBuildDate>Wed, 30 Dec 2026 10:25:26 +0000</lastBuildDate>
-<item>
-<title>vivo Y32 5G インド発売 – 8,000mAh／Snapdragon 4 Gen 2搭載</title>
-<description>インドで発売されたvivo Y32 5Gは8,000mAh電池とSnapdragon 4 Gen 2を搭載し、電池と耐久を優先した構成となっている。</description>
-<link>https://www.gadgets360.com/mobiles/news/vivo-y32-5g-price-in-india-launch-specifications-features-12520833</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-01</guid>
-</item>
-<item>
-<title>DOOGEE Tab G3／G4 CES 2027出展予告</title>
-<description>DOOGEEがCES 2027向けに7型のTab G3と8.68型のTab G4を予告したが、価格や仕様は未発表である。</description>
-<link>https://www.myinqi.com/scitech/3593064.html</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-02</guid>
-</item>
-<item>
-<title>LG gram Pro 2027 ラインアップ公式発表</title>
-<description>LGがRTX 5060搭載17型で1,570gのモデルを軸とするgram Pro 2027ラインアップを公式発表した。</description>
-<link>https://www.lg.com/global/newsroom/news/media-entertainment-solution/lg-electronics-to-unveil-lg-gram-pro-lineup-led-by-worlds-lightest-17-inch-aerominum-laptop-at-ces-2027/</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-03</guid>
-</item>
-<item>
-<title>EEGOREAD A4 販売開始 – スマホ背面磁着の小型E Inkリーダー</title>
-<description>3.98型モノクロE Inkを搭載しスマホ背面に磁着する手のひらサイズリーダーEEGOREAD A4が85.99ドルで販売開始された。</description>
-<link>https://goodereader.com/blog/electronic-readers/eegoread-a4-mini-e-reader-is-now-available/</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-04</guid>
-</item>
-<item>
-<title>Retroid Pocket Flip 3 メーカー予約開始</title>
-<description>Retroid Pocket Flip 3のメーカー予約が開始され、289ドルからで2027年1月下旬出荷予定と案内された。</description>
-<link>https://nextnote-plus.com/brief-retroid-pocket-flip-3-preorder/</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-05</guid>
-</item>
-<item>
-<title>MemoMind MemoSpace アプリ公募開始とMemoMind One新アップデート</title>
-<description>MemoMindがMemoSpaceのアプリ公募を開始し、翻訳56言語対応などを含むMemoMind Oneの新アップデートを発表した。</description>
-<link>https://www.morningstar.com/news/pr-newswire/20261229cn27243/memomind-opens-call-for-apps-ahead-of-memospace-launch-rolls-out-new-memomind-one-update</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-06</guid>
-</item>
-<item>
-<title>MiniCPM-o 5.5 ウェイト公開 – GGUF付き</title>
-<description>音声・映像をリアルタイムに扱うオムニモーダルモデルMiniCPM-o 5.5のウェイトがGGUF付きで公開された。</description>
-<link>https://runtimewire.com/article/openbmb-minicpm-o-5-5-open-weights-self-hosting</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-07</guid>
-</item>
-<item>
-<title>Unsloth Dynamic v3.5 Qwen4-35B-A3B GGUF公開</title>
-<description>UnslothがDynamic v3.5量子化でQwen4-35B-A3BのGGUFを公開し、15.7GB版などを用意した。</description>
-<link>https://wccftech.com/unsloth-squeezes-alibabas-qwen4-35b-ai-into-just-16-gb-of-ram-delivering-near-fp8-performance-with-its-new-ggufs/</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-08</guid>
-</item>
-<item>
-<title>Moore Threads MTT S180など発表 – 96GB VRAM GPU</title>
-<description>Moore Threadsが96GB VRAMのGPU MTT S180とゲーミングPC、AIワークステーションを発表した。</description>
-<link>https://news.eigeninfo.com/gadgets/p/6f92f389-4c0f-4b27-8461-8225e10edee9</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-09</guid>
-</item>
-<item>
-<title>Oxtak Watch発表 – Grok Bot搭載・単体通信対応</title>
-<description>Grok Botを搭載しスマホなしで単体通信できるOxtak Watchが発表され、初回1,000台は199ドルと案内された。</description>
-<link>https://medium.com/@dailygearfinds/ces-2027-preview-a-ring-that-scrolls-your-smart-glasses-a-4-inch-ai-cube-and-a-watch-without-a-24a1b6a19b17</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-10</guid>
-</item>
-<item>
-<title>Zilo ONE／Air CES 2027予告 – 最大21日駆動のスマートリング</title>
-<description>最大21日駆動のZilo ONEと薄型のZilo AirがCES 2027向けに予告されたが、価格は未発表である。</description>
-<link>https://gadgetlistings.com/blog/zilo-one-air-smart-rings-21-day-battery-2mm-ces-2027-preview</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-11</guid>
-</item>
-<item>
-<title>Samsung Galaxy Buds3 Pro／4 Pro 補聴機能 米国提供開始</title>
-<description>SamsungがFDAクリアの補聴機能などをGalaxy Buds3 Pro／4 Pro向けに米国で提供開始した。</description>
-<link>https://www.samsungmobilepress.com/articles/galaxy-buds-hearing-health-features-us</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-12</guid>
-</item>
-<item>
-<title>Lexar Muse 超薄ポータブルSSD 中国発売</title>
-<description>カード型で最厚部約3.8mmの超薄ポータブルSSD Lexar Museが中国で発売された。</description>
-<link>https://sz.ifeng.com/c/8zFIl4ecEJh</link>
-<pubDate>Wed, 30 Dec 2026 06:45:00 +0900</pubDate>
-<guid isPermaLink="false">2026-12-30-13</guid>
-</item>
-<item><title>破天荒な衣装と態度で冷え込んだ関係を打破！ 百合川サシャが5th DVDリリース</title><description>ロシア人クォーターで美しいスタイルが魅力の百合川サシャ（ゆりかわ・さしゃ）さんが、5th DVD「だって好きなんだもん」の発売記念イベントを12月5日、ソフマップAKIBA アミューズメント館で開催した。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465038/?rss</link><pubDate>Wed, 30 Dec 2026 19:00:00 +0900</pubDate><guid isPermaLink="false">wire-5213f683f049</guid></item><item><title>日本文学の名作を無料で読むなら「Apple Books」にお任せ！</title><description>「Apple Books」では日本文学の名作たちも揃ってます。夏目漱石、宮沢賢治、芥川龍之介、谷崎潤一郎など日本を代表する文豪たちの名著をiPhone片手に無料で楽しめます。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/463/4463776/?rss</link><pubDate>Wed, 30 Dec 2026 19:00:00 +0900</pubDate><guid isPermaLink="false">wire-936d55eb8a85</guid></item><item><title>ゲーム音声聞きながらスマホ通話できるゲーミングヘッドセットがタイムセールで20％オフ！【友人との同時プレイ時に超便利】</title><description>Amazon.co.jpにて、SteelSeriesのワイヤレスゲーミングヘッドセット「Arctis Nova 7 Gen 2 White」が販売中だ。参考価格は2万9981円だが、タイムセールにより20％オフの2万3955円で購入できる（… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465153/?rss</link><pubDate>Wed, 30 Dec 2026 18:30:00 +0900</pubDate><guid isPermaLink="false">wire-b945befb203f</guid></item><item><title>Google、テスト環境へのサイバー攻撃でGemini 4の一部コードが持ち出される</title><description>グーグル（Google）は29日（現地時間）、同社生成AIの「Gemini」をホストする独立したクラウド上のテスト環境がサイバー攻撃を受け、2つのAIモデルのコードのコピーが不正に持ち出されたと発表した。すでに攻撃者のアクセスは遮断しており… [ケータイ Watch]</description><link>https://k-tai.watch.impress.co.jp/docs/news/2168772.html</link><pubDate>Wed, 30 Dec 2026 18:23:24 +0900</pubDate><guid isPermaLink="false">wire-c1527198ae62</guid></item><item><title>EVで長距離帰省、普段は意識しない「帰省先の充電」　横浜⇔岡山の往復で実感した自宅充電の価値</title><description>テスラ「Model 3」で横浜から岡山の実家まで往復約1300kmを走った筆者。道中や帰省先での充電、ハイブリッド車とのエネルギーコスト比較を通じて、EVで長距離移動する際の充電を考える。 [ITmedia]</description><link>https://www.itmedia.co.jp/news/article/2612/30/2000004476/</link><pubDate>Wed, 30 Dec 2026 18:06:58 +0900</pubDate><guid isPermaLink="false">wire-8ea7f8050901</guid></item><item><title>正月休みにPCゲームするならRTX 5060搭載で23万円台のASUS Gaming V16はいかが？</title><description>Amazon.co.jpにて、ASUSの16型ゲーミングノートPC「ASUS Gaming V16 V3607VM」が販売中だ。参考価格は26万9800円だが、タイムセールにより11％オフの23万9800円で購入できる（12月30日時点）。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465152/?rss</link><pubDate>Wed, 30 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-980a910942b3</guid></item><item><title>情報流出も詐欺も多すぎるから、「詐欺バスター Lite」を使ってみたよ</title><description>「詐欺バスター Lite」は、トレンドマイクロが提供するスマホ専用の特殊詐欺対策アプリです。Android 11以降とiOS 16以降に対応し、今回紹介する機能を無料で利用できます。じつはこのアプリ、警察庁推奨アプリとして案内されており、特… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/462/4462738/?rss</link><pubDate>Wed, 30 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-0aec84baa364</guid></item><item><title>ゲーミングノートでガチるならRyzen 7＋RTX 5070と大画面は欲しい！ 16型液晶モデルがタイムセールで5万円オフ</title><description>Amazon.co.jpにて、ASUSの16型ゲーミングノートPC「TUF Gaming A16 FA608UP」が販売中だ。過去価格は32万9800円だが、タイムセールにより15％オフの27万9800円で購入できる（12月30日時点）。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465145/?rss</link><pubDate>Wed, 30 Dec 2026 17:45:00 +0900</pubDate><guid isPermaLink="false">wire-903d4a885ca9</guid></item><item><title>【カテゴリ1位】Switch 2をドック不要で出力できる15.6型フルHDモバイルディスプレー、29％オフの9980円！</title><description>Amazon.co.jpにて、EVICIVの15.6型モバイルディスプレー「EVC-U09」が販売中だ。参考価格は1万3980円だが、執筆時点では29％オフの9980円で購入できる（12月30日時点）。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465144/?rss</link><pubDate>Wed, 30 Dec 2026 17:30:00 +0900</pubDate><guid isPermaLink="false">wire-2a8d68300ff5</guid></item><item><title>Switch 2を装着しながらプレイできる多機能収納ケースが超便利！ AirTagにも対応で2899円</title><description>Amazon.co.jpにて、ASTARの「Nintendo Switch 2 多機能収納ケース」が販売中だ。価格は2899円。携帯モード・テーブルモードを利用できる設計やケーブルや関連アクセサリーなどを収納できる大容量ポケットなどが特徴。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465139/?rss</link><pubDate>Wed, 30 Dec 2026 17:15:00 +0900</pubDate><guid isPermaLink="false">wire-d70d435cd6b4</guid></item><item><title>失敗しない防犯ガジェット特集　これで日常の心配も置き配のトラブルも解消！</title><description>防犯カメラやカメラ付きインターホンなどの防犯ガジェットを大紹介！ 被害に遭ってから設置するのでは遅い。防犯対策をしていないのであれば、なるべく早急に防犯ガジェットを設置しよう。犯罪への不安で落ち着いて生活できない、親の自宅に設置するのもあり… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465128/?rss</link><pubDate>Wed, 30 Dec 2026 17:00:00 +0900</pubDate><guid isPermaLink="false">wire-a13346184c29</guid></item><item><title>Switch 2純正よりも安くて多機能！ ワイヤレスホリパッドが9％オフの7255円</title><description>Amazon.co.jpにて、ホリの「【任天堂ライセンス商品】ワイヤレスホリパッド TURBO for Nintendo Switch 2」が販売中だ。参考価格は7980円だが、執筆時点では9％オフの7255円で購入できる（12月30日時点… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465137/?rss</link><pubDate>Wed, 30 Dec 2026 16:30:00 +0900</pubDate><guid isPermaLink="false">wire-bd5b582ca8ae</guid></item></channel>
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>ガジェットニュース by レオパ</title>
+    <link>https://github.com/haneta007/memomind-news-feed</link>
+    <description>ガジェットニュース by レオパ</description>
+    <language>ja</language>
+    <lastBuildDate>Thu, 31 Dec 2026 07:16:54 +0900</lastBuildDate>
+    <item>
+      <title>vivo Y700 Pro Max、12,300mAh半固体電池で1月5日発表へ公式予告</title>
+      <description>vivoが12,300mAhの第2世代半固体電池などを備えたY700 Pro Maxを2027年1月5日に発表すると公式予告した。</description>
+      <link>https://www.ithome.com/1/049/466.htm</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-01</guid>
+    </item>
+    <item>
+      <title>Honor Pad X10 Note、中国で販売開始 1,899元から</title>
+      <description>7.5型120Hz・9,000mAh・デュアルSIM 5Gで通話対応のHonor Pad X10 Noteが中国で1,899元から販売開始した。</description>
+      <link>https://www.smartphone.ua/en/news/tags/new-products-in-stores/</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-02</guid>
+    </item>
+    <item>
+      <title>Samsung Galaxy Book 7／7 Proの基板名が貿易データに出現、Nova Lake示唆か</title>
+      <description>Samsungの次世代ノートGalaxy Book 7／7 Proとみられる基板識別子が貿易データに現れ、Intel Nova Lake搭載が推測されている。</description>
+      <link>https://siliconblackout.com/news/samsung-galaxy-book-7-leak-points-to-intel-nova-lake-processors/</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-03</guid>
+    </item>
+    <item>
+      <title>Metalio E4 Plus、4.7型297ppiのポケットE Inkリーダーが119.99ドルで販売中</title>
+      <description>4.7型E Ink・約100gのポケットリーダーMetalio E4 Plusが119.99ドルで販売され、専門メディアで報じられた。</description>
+      <link>https://goodereader.com/blog/electronic-readers/metalio-e4-plus-is-a-pocket-sized-e-reader/</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-04</guid>
+    </item>
+    <item>
+      <title>KT Pocket KT-R3、Snapdragon 8 Gen 2搭載でクラウドファンディング開始</title>
+      <description>Snapdragon 8 Gen 2と4.5型画面を備えた携帯ゲーム機KT-R3のクラウドファンディングが始まり、完成品は1,599元からとなっている。</description>
+      <link>https://www.notebookcheck.net/Gaming-handheld-gets-Snapdragon-8-Gen-2-upgrade-New-mainboard-costs-about-180.1492352.0.html</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-05</guid>
+    </item>
+    <item>
+      <title>RayNeo iOに新ファームウェア1.0.9.8、自分の発話字幕を非表示化可能に</title>
+      <description>RayNeo iO向けファームウェア1.0.9.8で、Live Captionsで自分の発話字幕を表示しない選択肢が追加された。</description>
+      <link>https://idevice.com/rayneo-io-update-adds-an-option-to-hide-your-own-speech-in-live-captions</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-06</guid>
+    </item>
+    <item>
+      <title>inclusionAI、124B拡散系モデルLLaDA3.0-Air-Previewを公開</title>
+      <description>inclusionAIが総124B・活性約5.5Bの拡散系視覚言語モデルLLaDA3.0-Air-PreviewをMITライセンスで公開した。</description>
+      <link>https://supercrzy.com/news/ant-says-its-124b-model-drafts-tokens-3-27x-faster</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-07</guid>
+    </item>
+    <item>
+      <title>Uni-Merge-Qwen3.5-9B-Embodied-9in1公開、公式GGUF付き</title>
+      <description>Qwen3.5-9B系の専門家9体を統合したUni-Merge-Qwen3.5-9B-Embodied-9in1が、公式GGUF Q4_K_M付きで公開された。</description>
+      <link>https://localmodelwatch.tsuchitsuchi.com/en/2026/12/30/unimerge-qwen3-5-9b-embodied-9in1/</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-08</guid>
+    </item>
+    <item>
+      <title>GIGABYTE AI TOP ATOMに統合メモリ64GB版が発売</title>
+      <description>GIGABYTEがローカルAI向け小型デスクトップAI TOP ATOMに統合メモリ64GB版を追加し発売した。</description>
+      <link>https://finscans.com/news/2026/12/30/gigabyte-launches-64gb-ai-top-atom-desktop-system-for-ai</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-09</guid>
+    </item>
+    <item>
+      <title>Mibro Ciora発表、厚さ6.6mmで89.99ドル</title>
+      <description>厚さ6.6mmの薄型スマートウォッチMibro Cioraが発表され、89.99ドルで販売開始した。</description>
+      <link>https://executivefeatured.com/story/mibro-introduces-ciora-an-ultra-slim-smartwatch-blending-everyday-style-wellness-and-safet-9033</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-10</guid>
+    </item>
+    <item>
+      <title>iQIBLA Faith &amp; Health Ring、CES 2027で初公開へ予告</title>
+      <description>iQIBLAが健康計測機能を備えたFaith &amp; Health RingをCES 2027で初公開し、2027年内に発売予定と予告した。</description>
+      <link>https://techmagazine.io/news/iqibla-brings-faith-and-health-together-at-ces-2027/</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-11</guid>
+    </item>
+    <item>
+      <title>Campfire Audio Solaris: Eclipse、香港で発売 HK$11,680</title>
+      <description>Campfire Audioの有線イヤホンSolaris: Eclipseが香港でHK$11,680で発売された。</description>
+      <link>https://www.techritual.com/2026/12/30/616673/</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-12</guid>
+    </item>
+    <item>
+      <title>Xiaomi TV Soundbar Cinema Edition、中国で掲載 1,999元</title>
+      <description>2.1ch・ピーク300WのXiaomi TV Soundbar Cinema Editionが中国で1,999元で掲載された。</description>
+      <link>https://www.gizmochina.com/2026/12/29/xiaomi-tv-soundbar-cinema-edition-launched-specs-price/</link>
+      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2026-12-31-13</guid>
+    </item>
+  </channel>
 </rss>
