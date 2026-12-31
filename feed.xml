@@ -1,100 +1,94 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
-    <description>ガジェットニュース by レオパ</description>
+    <description>毎朝のガジェットニュースダイジェスト</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:25:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:16:53 +0900</lastBuildDate>
     <item>
-      <title>vivo Y700 Pro Max、12,300mAh半固体電池で1月5日発表へ公式予告</title>
-      <description>vivoが12,300mAhの第2世代半固体電池などを備えたY700 Pro Maxを2027年1月5日に発表すると公式予告した。</description>
-      <link>https://www.ithome.com/1/049/466.htm</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-01</guid>
+      <title>Huawei nova 17 超能版、12,100mAh電池で1月5日発表・予約開始</title>
+      <link>https://www.notebookcheck.net/Huawei-confirms-12-100-mAh-battery-for-budget-phone-ahead-of-launch.1492624.0.html</link>
+      <description>Huaweiがnova 17 超能版（Super Edition）を公式予告し中国で予約を開始。12,100mAhの「巨鯨」電池を搭載し、1月5日のシリーズ発表で残りの仕様が公開される。</description>
+      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-01-01</guid>
     </item>
     <item>
-      <title>Honor Pad X10 Note、中国で販売開始 1,899元から</title>
-      <description>7.5型120Hz・9,000mAh・デュアルSIM 5Gで通話対応のHonor Pad X10 Noteが中国で1,899元から販売開始した。</description>
-      <link>https://www.smartphone.ua/en/news/tags/new-products-in-stores/</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-02</guid>
+      <title>OPPO Pad 6 F Lite Edition、欧州3か国で販売開始</title>
+      <link>https://www.notebookcheck.net/Oppo-s-new-affordable-12-6-inch-tablet-with-11-000-mAh-battery-and-stylus-support-gets-wider-release.1492764.0.html</link>
+      <description>OPPO Pad 6 F Lite Editionが英国・フランス・ドイツで販売開始。12.6型LCDと11,000mAh電池を備え、価格は英国£319／仏独€379。</description>
+      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-01-02</guid>
     </item>
     <item>
-      <title>Samsung Galaxy Book 7／7 Proの基板名が貿易データに出現、Nova Lake示唆か</title>
-      <description>Samsungの次世代ノートGalaxy Book 7／7 Proとみられる基板識別子が貿易データに現れ、Intel Nova Lake搭載が推測されている。</description>
-      <link>https://siliconblackout.com/news/samsung-galaxy-book-7-leak-points-to-intel-nova-lake-processors/</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-03</guid>
+      <title>Intel Core Ultra 9 4950H（Nova Lake-H）のベンチマークが出現</title>
+      <link>https://wccftech.com/intel-16-core-ultra-9-4950h-cpu-surfaces-on-geekbench/</link>
+      <description>Intel未発表のCore Ultra 9 4950HがGeekbenchに登録され、16コア・最大5.23GHz、単一2,676／複合16,766を記録。Dellの未発表モバイルワークステーションで計測された。</description>
+      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-01-03</guid>
     </item>
     <item>
-      <title>Metalio E4 Plus、4.7型297ppiのポケットE Inkリーダーが119.99ドルで販売中</title>
-      <description>4.7型E Ink・約100gのポケットリーダーMetalio E4 Plusが119.99ドルで販売され、専門メディアで報じられた。</description>
-      <link>https://goodereader.com/blog/electronic-readers/metalio-e4-plus-is-a-pocket-sized-e-reader/</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-04</guid>
+      <title>OneXPlayer 3 EVA初号機限定版、中国で予約開始</title>
+      <link>https://thecorepulse.cc/en/news/2026-12/onexplayer-3-evangelion-unit-01-limited-edition-panther-lake-price-specs</link>
+      <description>OneXPlayer 3のエヴァンゲリオン初号機限定版が中国で予約開始。価格12,999元、Arc G3 Extremeと85Wh電池、32GBメモリ＋2TB SSDを搭載する。</description>
+      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-01-05</guid>
     </item>
     <item>
-      <title>KT Pocket KT-R3、Snapdragon 8 Gen 2搭載でクラウドファンディング開始</title>
-      <description>Snapdragon 8 Gen 2と4.5型画面を備えた携帯ゲーム機KT-R3のクラウドファンディングが始まり、完成品は1,599元からとなっている。</description>
-      <link>https://www.notebookcheck.net/Gaming-handheld-gets-Snapdragon-8-Gen-2-upgrade-New-mainboard-costs-about-180.1492352.0.html</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-05</guid>
+      <title>Gobi Sense、1月6日に予約開始と判明</title>
+      <link>https://idevice.com/gobi-sense-smart-glasses-open-for-preorder-january-6-and-need-a-9-99-monthly-pla</link>
+      <description>表示なし・記録特化のスマートグラスGobi Senseが2027年1月6日に予約開始。月額$9.99のサブスク必須で、出荷は2027年夏・米国のみ予定。</description>
+      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-01-06</guid>
     </item>
     <item>
-      <title>RayNeo iOに新ファームウェア1.0.9.8、自分の発話字幕を非表示化可能に</title>
-      <description>RayNeo iO向けファームウェア1.0.9.8で、Live Captionsで自分の発話字幕を表示しない選択肢が追加された。</description>
-      <link>https://idevice.com/rayneo-io-update-adds-an-option-to-hide-your-own-speech-in-live-captions</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-06</guid>
+      <title>inclusionAI、エージェント安全判定モデルSingGuard-RSI-4Bを公開</title>
+      <link>https://localmodelwatch.tsuchitsuchi.com/en/2026/12/31/singguard-rsi-4b-released/</link>
+      <description>inclusionAIがエージェントの次の行動のポリシー違反を1回のフォワードで確率判定する4B系モデルSingGuard-RSI-4BをApache-2.0で公開した。</description>
+      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-01-07</guid>
     </item>
     <item>
-      <title>inclusionAI、124B拡散系モデルLLaDA3.0-Air-Previewを公開</title>
-      <description>inclusionAIが総124B・活性約5.5Bの拡散系視覚言語モデルLLaDA3.0-Air-PreviewをMITライセンスで公開した。</description>
-      <link>https://supercrzy.com/news/ant-says-its-124b-model-drafts-tokens-3-27x-faster</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-07</guid>
+      <title>Accio-Lab、画面操作エージェント向けSkyCUA-27Bを公開</title>
+      <link>https://bitwidth.ai/articles/hugging-face-daily-digest-dec-31-2026</link>
+      <description>Accio-Labがデスクトップ画面操作エージェント向けの27B視覚言語モデルSkyCUA-27Bと学習データセットSkyCUA-DataをApache-2.0で公開した。</description>
+      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-01-08</guid>
     </item>
     <item>
-      <title>Uni-Merge-Qwen3.5-9B-Embodied-9in1公開、公式GGUF付き</title>
-      <description>Qwen3.5-9B系の専門家9体を統合したUni-Merge-Qwen3.5-9B-Embodied-9in1が、公式GGUF Q4_K_M付きで公開された。</description>
-      <link>https://localmodelwatch.tsuchitsuchi.com/en/2026/12/30/unimerge-qwen3-5-9b-embodied-9in1/</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-08</guid>
+      <title>TOPC A-TSシリーズ、Zen 5搭載Mini-ITX MoDTマザーボード発売</title>
+      <link>https://medium.com/@topcniubi666/small-form-factor-big-possibilities-meet-the-topc-a-ts-series-da9cc9183e6a</link>
+      <description>TOPCがモバイル向けZen 5を搭載するMini-ITXのMoDTマザーボードA-TSシリーズを発売。32GB LPDDR5X-8000オンボードと最大50 TOPSのNPUを備える。</description>
+      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-01-09</guid>
     </item>
     <item>
-      <title>GIGABYTE AI TOP ATOMに統合メモリ64GB版が発売</title>
-      <description>GIGABYTEがローカルAI向け小型デスクトップAI TOP ATOMに統合メモリ64GB版を追加し発売した。</description>
-      <link>https://finscans.com/news/2026/12/30/gigabyte-launches-64gb-ai-top-atom-desktop-system-for-ai</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-09</guid>
+      <title>nubia WATCH GT Pro、中国で販売開始</title>
+      <link>https://www.notebookcheck.net/New-Nubia-smartwatch-with-1-43-inch-AMOLED-display-and-up-to-30-days-of-battery-life-goes-on-sale.1492627.0.html</link>
+      <description>nubia WATCH GT Proが中国で販売開始。1.43型AMOLEDと最大30日駆動の450mAh電池を備え、活動価格は649元。</description>
+      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-01-10</guid>
     </item>
     <item>
-      <title>Mibro Ciora発表、厚さ6.6mmで89.99ドル</title>
-      <description>厚さ6.6mmの薄型スマートウォッチMibro Cioraが発表され、89.99ドルで販売開始した。</description>
-      <link>https://executivefeatured.com/story/mibro-introduces-ciora-an-ultra-slim-smartwatch-blending-everyday-style-wellness-and-safet-9033</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-10</guid>
+      <title>スマートリングNatura Interface、公式サイトで注文開始</title>
+      <link>https://neaion.com/blog/ai-ring-news</link>
+      <description>AIスマートリングNatura Interfaceが公式サイトで注文開始。価格$179で、2027年2月の全世界向け出荷が予定されている。</description>
+      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-01-11</guid>
     </item>
     <item>
-      <title>iQIBLA Faith &amp; Health Ring、CES 2027で初公開へ予告</title>
-      <description>iQIBLAが健康計測機能を備えたFaith &amp; Health RingをCES 2027で初公開し、2027年内に発売予定と予告した。</description>
-      <link>https://techmagazine.io/news/iqibla-brings-faith-and-health-together-at-ces-2027/</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-11</guid>
+      <title>QCY Crossky C50 Pro、中国で販売開始</title>
+      <link>https://www.smartphone.ua/en/news/tags/headsets/</link>
+      <description>QCYのオープンイヤーイヤホンCrossky C50 Proが中国で販売開始。LDAC対応でケース併用合計45時間駆動、価格は239元。</description>
+      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-01-12</guid>
     </item>
     <item>
-      <title>Campfire Audio Solaris: Eclipse、香港で発売 HK$11,680</title>
-      <description>Campfire Audioの有線イヤホンSolaris: Eclipseが香港でHK$11,680で発売された。</description>
-      <link>https://www.techritual.com/2026/12/30/616673/</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-12</guid>
+      <title>Hanin A-GEN Pro、子ども向け音声AI 3DプリンターをCES 2027で出展</title>
+      <link>https://hotplatepress.com/news/hanin-a-gen-pro-ces-2027/</link>
+      <description>Haninが子ども向け音声AI 3DプリンターA-GEN ProをCES 2027で初披露すると発表。声で話しかけると対話しながら印刷可能な3Dモデルに変換する仕組みをうたう。</description>
+      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-01-13</guid>
     </item>
-    <item>
-      <title>Xiaomi TV Soundbar Cinema Edition、中国で掲載 1,999元</title>
-      <description>2.1ch・ピーク300WのXiaomi TV Soundbar Cinema Editionが中国で1,999元で掲載された。</description>
-      <link>https://www.gizmochina.com/2026/12/29/xiaomi-tv-soundbar-cinema-edition-launched-specs-price/</link>
-      <pubDate>Thu, 31 Dec 2026 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2026-12-31-13</guid>
-    </item>
-  <item><title>視界に地図や会話の字幕をフルカラー表示 重さ55gのAIグラスが登場へ</title><description>中国のRokidは、両眼にフルカラーで情報を表示できる新型AIグラス「Rokid Color」をCES 2027に出展する。重さは鼻パッドを除いて55g。地図や会話の字幕などを視界に重ねて表示できる。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465267/?rss</link><pubDate>Thu, 31 Dec 2026 19:00:00 +0900</pubDate><guid isPermaLink="false">wire-f25bde1b2f87</guid></item><item><title>「イイトコドリ」卒業でアイドルとして完全燃焼。桜木美緒が7th DVDで家庭教師に！</title><description>アイドルグループ「イイトコドリ」で活躍した桜木美緒（さくらぎ・みお）さんが、7th DVD「むっちりベイビーの誘惑」の発売記念イベントを12月20日、ソフマップAKIBA アミューズメント館で開催した。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465167/?rss</link><pubDate>Thu, 31 Dec 2026 19:00:00 +0900</pubDate><guid isPermaLink="false">wire-2d083abaecca</guid></item><item><title>Claudeが知らぬ間にPCの情報を収集 ウイルス対策ソフトやVPNの利用状況まで</title><description>米Anthropicは、Claudeのデスクトップアプリで利用者に事前に知らせず端末情報を収集していた。不正利用対策のテストだったと説明し、該当機能を削除した。AIサービスに求められる透明性を考える。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465259/?rss</link><pubDate>Thu, 31 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-3c35cb1fdd07</guid></item><item><title>「AIの曲は3曲ぐらい聴くとわかっちゃう」TMNETWORKが語る音作りの本質、iPhone Duo、38年ぶりの紅白</title><description>38年ぶりに紅白出場するTMNETWORKと、公開収録を企画したKDDI担当者のインタビューです。16chテープ時代からの音作りやAI楽曲に抱く違和感、iPhone Duoの印象、「Get Wild」1億回再生への思いを語ります。配信全盛期… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465195/?rss</link><pubDate>Thu, 31 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-c36dcee6d264</guid></item><item><title>3年ぶりにキター！ ビアードパパの「焼きチョコシュー」、ザクザク生地も中身もチョコ</title><description>ビアードパパは、2027年1月6日から1月31日までの期間限定で「焼きチョコシュー」を販売します。ファン待望！3年ぶりに復活 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464894/?rss</link><pubDate>Thu, 31 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-3a587c95a40c</guid></item><item><title>プロジェクターに「興味がなかった」俺も欲しくなった。超短焦点で“100インチの大画面”を楽しめる注目モデル</title><description>超短焦点4Kプロジェクター「AWOL Aetherion」の3モデルを数字で解説します。壁から約15.8cmで100インチを映せる手軽さやDolby Vision・HDR10+両対応が魅力です。設置前に測るべき約48cmの距離や、34万円安… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464203/?rss</link><pubDate>Thu, 31 Dec 2026 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-e669b8bf1493</guid></item><item><title>スマホなのに1万2000mAh！ モバイルバッテリーにもなるOPPOの新機種が登場</title><description>OPPOは中国で、1万2000mAhの大容量バッテリーを搭載した新型スマホ「A7 Ultra」を発売した。ほかの機器に最大27Wで給電でき、寒冷地での電池持ちにも配慮した。価格は約7万4000円から。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465266/?rss</link><pubDate>Thu, 31 Dec 2026 17:00:00 +0900</pubDate><guid isPermaLink="false">wire-e774df09a13d</guid></item><item><title>自動ブレーキの逆？ 追突されそうになると自動で加速するEVが登場へ</title><description>中国のEVメーカーNIOは、後続車に追突される危険を検知すると自動で前方に加速する安全支援機能を発表した。停止中から時速100kmまで対応し、前方に安全な空間がある場合に限り、後続車の制動距離を稼ぐ。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465261/?rss</link><pubDate>Thu, 31 Dec 2026 17:00:00 +0900</pubDate><guid isPermaLink="false">wire-6a29b05dda45</guid></item><item><title>小説の新人賞に応募殺到、前年比33％増 生成AI時代に「人間が書いた」が付加価値になる？</title><description>第63回文藝賞の応募総数は、前年より約33％多い過去最多の2607作に上った。生成AIが小説の執筆を手助けする時代、作品を選ぶ側もAIを活用するのか。選考のあり方と人間の想像力の価値について考える。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465258/?rss</link><pubDate>Thu, 31 Dec 2026 17:00:00 +0900</pubDate><guid isPermaLink="false">wire-803165a69baa</guid></item><item><title>この機能、この仕組みにそそられる！ テクノロジー1点買いのガジェット</title><description>ガジェットを選ぶ基準は人それぞれだが、そこに搭載されている技術そのものに関心があるという人もいるはず。この特集では、最近発売された身につけられる、体に当てて使える製品から、編集部注目の技術を搭載したもの、光るコンセプトを備えた製品を6製品ピ… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465197/?rss</link><pubDate>Thu, 31 Dec 2026 17:00:00 +0900</pubDate><guid isPermaLink="false">wire-05c50e9fe075</guid></item><item><title>GoogleのAI「Gemini」のコードが盗まれた 何がどこまで流出したのか</title><description>Googleは、AI「Gemini」の2モデルのコードが盗まれたと発表した。学習済みのパラメーターが含まれるかは不明だ。AIの開発競争が激化するなか、技術の流出や犯罪への悪用をどう防ぐべきかを考える。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465256/?rss</link><pubDate>Thu, 31 Dec 2026 16:00:00 +0900</pubDate><guid isPermaLink="false">wire-1a23e09eb9ba</guid></item><item><title>Nothingからまさかの「光らないスマホ」登場 約4万2000円の最廉価モデル</title><description>Nothingはインドで約4万2000円のスマートフォン「Phone (4c)」を発表した。背面の発光機能「Glyph」を省き、5200mAhの電池を搭載。最大2TBのmicroSDカードに対応する。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465265/?rss</link><pubDate>Thu, 31 Dec 2026 15:00:00 +0900</pubDate><guid isPermaLink="false">wire-1217d4cac229</guid></item></channel>
+  </channel>
 </rss>
