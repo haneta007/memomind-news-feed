@@ -1,93 +1,80 @@
-<?xml version="1.0" encoding="utf-8"?><rss version="2.0">
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
   <channel>
     <title>ガジェットニュース by レオパ</title>
     <link>https://github.com/haneta007/memomind-news-feed</link>
     <description>毎朝のガジェットニュースダイジェスト</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:25:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:17:07 +0900</lastBuildDate>
     <item>
-      <title>Huawei nova 17 超能版、12,100mAh電池で1月5日発表・予約開始</title>
-      <link>https://www.notebookcheck.net/Huawei-confirms-12-100-mAh-battery-for-budget-phone-ahead-of-launch.1492624.0.html</link>
-      <description>Huaweiがnova 17 超能版（Super Edition）を公式予告し中国で予約を開始。12,100mAhの「巨鯨」電池を搭載し、1月5日のシリーズ発表で残りの仕様が公開される。</description>
-      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2027-01-01-01</guid>
+      <title>OPPO A7c エジプトで発売、7,000mAh・4Gエントリー機</title>
+      <link>https://www.oppo.com/en/smartphones/series-a/a7c/specs/</link>
+      <description>OPPOのエントリー機A7cがエジプトで発売され、7,000mAhバッテリーと120Hz表示を備える一方、5Gには対応しない。</description>
+      <pubDate>Sat, 02 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-02-01</guid>
     </item>
     <item>
-      <title>OPPO Pad 6 F Lite Edition、欧州3か国で販売開始</title>
-      <link>https://www.notebookcheck.net/Oppo-s-new-affordable-12-6-inch-tablet-with-11-000-mAh-battery-and-stylus-support-gets-wider-release.1492764.0.html</link>
-      <description>OPPO Pad 6 F Lite Editionが英国・フランス・ドイツで販売開始。12.6型LCDと11,000mAh電池を備え、価格は英国£319／仏独€379。</description>
-      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2027-01-01-02</guid>
+      <title>AGM PAD P2 Active（Android 17版）国内予約開始、予約特価¥44,892</title>
+      <link>https://news.3rd-in.co.jp/article/c5811db6-0375-11f2-929c-9ca3ba09c411</link>
+      <description>タフネスタブレットPAD P2 ActiveがAndroid 17搭載版として国内予約を開始したが、物理RAMは従来版の8GBから6GBに減っている。</description>
+      <pubDate>Sat, 02 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-02-02</guid>
     </item>
     <item>
-      <title>Intel Core Ultra 9 4950H（Nova Lake-H）のベンチマークが出現</title>
-      <link>https://wccftech.com/intel-16-core-ultra-9-4950h-cpu-surfaces-on-geekbench/</link>
-      <description>Intel未発表のCore Ultra 9 4950HがGeekbenchに登録され、16コア・最大5.23GHz、単一2,676／複合16,766を記録。Dellの未発表モバイルワークステーションで計測された。</description>
-      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2027-01-01-03</guid>
+      <title>MSI Katana 18 HX A14WX 公式サイト掲載、18型・RTX 5070構成あり</title>
+      <link>https://byteplugs.com/msi-katana-18-hx-a14w-rtx-5070-display-options-price/</link>
+      <description>MSIの普及価格帯ゲーミングノートKatanaに18インチモデルが公式サイトへ掲載され、RTX 5050／5060／5070 Laptop GPUの構成が用意される。</description>
+      <pubDate>Sat, 02 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-02-03</guid>
     </item>
     <item>
-      <title>OneXPlayer 3 EVA初号機限定版、中国で予約開始</title>
-      <link>https://thecorepulse.cc/en/news/2026-12/onexplayer-3-evangelion-unit-01-limited-edition-panther-lake-price-specs</link>
-      <description>OneXPlayer 3のエヴァンゲリオン初号機限定版が中国で予約開始。価格12,999元、Arc G3 Extremeと85Wh電池、32GBメモリ＋2TB SSDを搭載する。</description>
-      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2027-01-01-05</guid>
+      <title>Lenovo Legion Go Beam 分解写真で Snapdragon G2 Gen 1＋8GB判明</title>
+      <link>https://droidfeats.com/legion-go-beam-teardown-leak-chip/</link>
+      <description>Lenovoの未発表Android携帯ゲーム機とされるLegion Go Beamの分解写真から、Snapdragon G2 Gen 1と8GBメモリの搭載が判明した。</description>
+      <pubDate>Sat, 02 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-02-05</guid>
     </item>
     <item>
-      <title>Gobi Sense、1月6日に予約開始と判明</title>
-      <link>https://idevice.com/gobi-sense-smart-glasses-open-for-preorder-january-6-and-need-a-9-99-monthly-pla</link>
-      <description>表示なし・記録特化のスマートグラスGobi Senseが2027年1月6日に予約開始。月額$9.99のサブスク必須で、出荷は2027年夏・米国のみ予定。</description>
-      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2027-01-01-06</guid>
+      <title>RayNeo iO+ CES 2027出展確定、発売は2027年春予定</title>
+      <link>https://vr.org/articles/rayneo-io-plus-full-color-glasses-ces-2027-price</link>
+      <description>両眼フルカラー表示のAIグラスRayNeo iO+がCES 2027で実機展示されることが確定し、製品詳細の発表は1月6日予定。</description>
+      <pubDate>Sat, 02 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-02-06</guid>
     </item>
     <item>
-      <title>inclusionAI、エージェント安全判定モデルSingGuard-RSI-4Bを公開</title>
-      <link>https://localmodelwatch.tsuchitsuchi.com/en/2026/12/31/singguard-rsi-4b-released/</link>
-      <description>inclusionAIがエージェントの次の行動のポリシー違反を1回のフォワードで確率判定する4B系モデルSingGuard-RSI-4BをApache-2.0で公開した。</description>
-      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2027-01-01-07</guid>
+      <title>Xing4.1-Flash オープンウェイト公開、285B-A17B MoE・Apache-2.0</title>
+      <link>https://syncroma.com/en-xing4-1-flash-china-telecom-ascend-910c-open-weights/</link>
+      <description>中国テレコム系の大規模MoE Xing4.1-FlashがApache-2.0でオープンウェイト公開され、285B総パラメータ／17Bアクティブと1Mコンテキストを備える。</description>
+      <pubDate>Sat, 02 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-02-07</guid>
     </item>
     <item>
-      <title>Accio-Lab、画面操作エージェント向けSkyCUA-27Bを公開</title>
-      <link>https://bitwidth.ai/articles/hugging-face-daily-digest-dec-31-2026</link>
-      <description>Accio-Labがデスクトップ画面操作エージェント向けの27B視覚言語モデルSkyCUA-27Bと学習データセットSkyCUA-DataをApache-2.0で公開した。</description>
-      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2027-01-01-08</guid>
+      <title>Qwen-Image-3.5 発表、API専用・1K 1枚 $0.012</title>
+      <link>https://signal-ai.jp/articles/2026-12-31-qwen-image-35</link>
+      <description>Qwenの画像生成・編集モデル新版Qwen-Image-3.5が発表され、API専用で100回超の連続編集と参照画像最大10枚に対応する。</description>
+      <pubDate>Sat, 02 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-02-08</guid>
     </item>
     <item>
-      <title>TOPC A-TSシリーズ、Zen 5搭載Mini-ITX MoDTマザーボード発売</title>
-      <link>https://medium.com/@topcniubi666/small-form-factor-big-possibilities-meet-the-topc-a-ts-series-da9cc9183e6a</link>
-      <description>TOPCがモバイル向けZen 5を搭載するMini-ITXのMoDTマザーボードA-TSシリーズを発売。32GB LPDDR5X-8000オンボードと最大50 TOPSのNPUを備える。</description>
-      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2027-01-01-09</guid>
+      <title>Samsung Galaxy Fit4 フルスペック＋価格リーク、€69〜72説</title>
+      <link>https://www.gadgets360.com/wearables/news/samsung-galaxy-fit-4-price-specifications-features-launch-timeline-leak-12534040</link>
+      <description>Galaxy Fitシリーズの新バンドFit4の全容がリークされ、Fit3から画面・バッテリー・メモリが強化され価格は据え置き圏とされる。</description>
+      <pubDate>Sat, 02 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-02-10</guid>
     </item>
     <item>
-      <title>nubia WATCH GT Pro、中国で販売開始</title>
-      <link>https://www.notebookcheck.net/New-Nubia-smartwatch-with-1-43-inch-AMOLED-display-and-up-to-30-days-of-battery-life-goes-on-sale.1492627.0.html</link>
-      <description>nubia WATCH GT Proが中国で販売開始。1.43型AMOLEDと最大30日駆動の450mAh電池を備え、活動価格は649元。</description>
-      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2027-01-01-10</guid>
+      <title>TOZO AI Open-Ear Smart Earbuds CES 2027初披露予告</title>
+      <link>https://investor.wedbush.com/wedbush/article/accwirecq-2026-12-30-tozo-teases-ai-powered-open-ear-earbuds-and-aivu-opensight-developer-initiative-ahead-of-ces-2027</link>
+      <description>TOZOがAI機能を前面に出したイヤーカフ型オープンイヤーイヤホンをCES 2027で初披露すると発表した。</description>
+      <pubDate>Sat, 02 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-02-12</guid>
     </item>
     <item>
-      <title>スマートリングNatura Interface、公式サイトで注文開始</title>
-      <link>https://neaion.com/blog/ai-ring-news</link>
-      <description>AIスマートリングNatura Interfaceが公式サイトで注文開始。価格$179で、2027年2月の全世界向け出荷が予定されている。</description>
-      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2027-01-01-11</guid>
+      <title>Pocketalk Z／X／Catch オフライン翻訳機3機種発表</title>
+      <link>https://www.prnewswire.com/news-releases/pocketalk-returns-to-ces-with-three-new-translation-devices-302976158.html</link>
+      <description>ポケトークが完全オフライン翻訳対応のZを含む3機種を発表し、CES 2027のJapan Pavilionで展示される。</description>
+      <pubDate>Sat, 02 Jan 2027 06:45:00 +0900</pubDate>
+      <guid isPermaLink="false">2027-01-02-13</guid>
     </item>
-    <item>
-      <title>QCY Crossky C50 Pro、中国で販売開始</title>
-      <link>https://www.smartphone.ua/en/news/tags/headsets/</link>
-      <description>QCYのオープンイヤーイヤホンCrossky C50 Proが中国で販売開始。LDAC対応でケース併用合計45時間駆動、価格は239元。</description>
-      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2027-01-01-12</guid>
-    </item>
-    <item>
-      <title>Hanin A-GEN Pro、子ども向け音声AI 3DプリンターをCES 2027で出展</title>
-      <link>https://hotplatepress.com/news/hanin-a-gen-pro-ces-2027/</link>
-      <description>Haninが子ども向け音声AI 3DプリンターA-GEN ProをCES 2027で初披露すると発表。声で話しかけると対話しながら印刷可能な3Dモデルに変換する仕組みをうたう。</description>
-      <pubDate>Fri, 01 Jan 2027 06:45:00 +0900</pubDate>
-      <guid isPermaLink="false">2027-01-01-13</guid>
-    </item>
-  <item><title>もうデジカメでいいのでは？ ファーウェイ、約60万円のカメラ付き折りたたみスマホ</title><description>ファーウェイは、折りたたみスマホ「Mate X8」と外付けカメラ「睿影 Z10」のセットを中国で発売した。価格は約59万5000円。カメラは1型撮像センサーを搭載し、光学10倍の連続ズームに対応する。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465359/?rss</link><pubDate>Fri, 01 Jan 2027 19:00:00 +0900</pubDate><guid isPermaLink="false">wire-83a2a7eb55e2</guid></item><item><title>中国車、米国で15年間ほぼ販売できず トランプ大統領が法案に署名</title><description>米国で中国車の輸入や販売などを原則禁止する法律が成立した。車載機器を通じたデータ流出への懸念が背景にあり、禁止期間は成立から原則15年間。米商務長官が安全保障上必要と判断すれば、5年単位で延長できる。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465356/?rss</link><pubDate>Fri, 01 Jan 2027 19:00:00 +0900</pubDate><guid isPermaLink="false">wire-dac01a93c222</guid></item><item><title>須賀美月と松下ひめのが初参加！ 2026年最後の「コスマップ撮影会 vol.32」開催</title><description>ソフマップAKIBA アミューズメント館のトークイベント「コスマップ撮影会 vol.32」が12月21日に開催され、奥寺テーラさん、愛Risさん、イノリエマさん、うなぁさん、須賀美月さん、夏夢うららさん、松下ひめのさん、みうちゃんの8人が登… [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465168/?rss</link><pubDate>Fri, 01 Jan 2027 19:00:00 +0900</pubDate><guid isPermaLink="false">wire-761c3fe0fe55</guid></item><item><title>私がスマートウォッチを手放して、カシオを使い始めたワケ</title><description>スマートウォッチは便利ですが、自分のように没個性な外観と頻繁な通知にイライラしている人も多いはず。デザインで選ぶデジタルウォッチとして、カシオ計算機の「CASIO CLASSIC LF-40W-1AJF」を推します！ [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/464/4464508/?rss</link><pubDate>Fri, 01 Jan 2027 18:00:00 +0900</pubDate><guid isPermaLink="false">wire-d7215c27c874</guid></item><item><title>スマホはもっと横に広くていい ALLDOCUBEが折りたたまない大画面端末を予告</title><description>ALLDOCUBEが横幅の広いスマホとみられる端末を予告した。同社は受話口を備えた7.45型タブレットも開発中。かつて「ズルトラ」の愛称で親しまれたXperia Z Ultraを思わせる1台になるか。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465358/?rss</link><pubDate>Fri, 01 Jan 2027 17:00:00 +0900</pubDate><guid isPermaLink="false">wire-3971e9049aef</guid></item><item><title>テスラのドアが外から開かない 「閉じ込め」訴え29件、米当局が調査拡大</title><description>米道路交通安全局は、テスラ車の電動ドアハンドルを巡る調査を約17万台から約370万台に拡大した。補機バッテリーの電圧低下で外からドアを開けられなくなる問題で、乗員の閉じ込めを訴える苦情は29件に上る。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465355/?rss</link><pubDate>Fri, 01 Jan 2027 17:00:00 +0900</pubDate><guid isPermaLink="false">wire-587d693c5371</guid></item><item><title>豚汁にごはんをぶっ込んだ「完全メシ」が登場！ これで栄養バランスもいいのか</title><description>日清食品は「完全メシ 豚汁メシ」（429円）を2027年1月4日に全国で発売します。ジャンクなようで、栄養バランスがいい！ [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/463/4463247/?rss</link><pubDate>Fri, 01 Jan 2027 16:00:00 +0900</pubDate><guid isPermaLink="false">wire-b0e93b05dfe9</guid></item><item><title>無料で今すぐ快適化しよう　Windows 11を使いやすくする定番アプリ特集！</title><description>メモリー効率向上など改善が続いているWindows 11。しかし、普段使いの操作で不満を感じやすい部分はまだまだある。毎日使うOSだからこそ、徹底的に無料アプリでカスタマイズしよう。 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465285/?rss</link><pubDate>Fri, 01 Jan 2027 15:00:00 +0900</pubDate><guid isPermaLink="false">wire-f17a57abfba9</guid></item><item><title>探索ホラーが、ボス戦で2ボタンの音ゲーに変わる。『Aiya Desire』をSteamで発売</title><description>探索ホラーが、ボス戦で2ボタンの音ゲーに変わる。『Aiya Desire』をSteamで発売 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465339/?rss</link><pubDate>Fri, 01 Jan 2027 13:00:00 +0900</pubDate><guid isPermaLink="false">wire-0a7b0031756c</guid></item><item><title>【Amazon スマイルSale 初売り】33製品を通常価格から10%～35％OFFで販売</title><description>【Amazon スマイルSale 初売り】33製品を通常価格から10%～35％OFFで販売 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465345/?rss</link><pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate><guid isPermaLink="false">wire-4cda30f0eeb4</guid></item><item><title>【年頭所感】Akamaiの「超分散プラットフォーム」が支えるAI時代のビジネス変革</title><description>【年頭所感】Akamaiの「超分散プラットフォーム」が支えるAI時代のビジネス変革 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465344/?rss</link><pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate><guid isPermaLink="false">wire-75fdcc18f8ed</guid></item><item><title>ナレソメがコスパ重視の新ブランド「ナレソメLight」を2027年1月1日に提供開始</title><description>ナレソメがコスパ重視の新ブランド「ナレソメLight」を2027年1月1日に提供開始 [ASCII.jp]</description><link>https://ascii.jp/elem/000/004/465/4465341/?rss</link><pubDate>Fri, 01 Jan 2027 12:00:00 +0900</pubDate><guid isPermaLink="false">wire-4270ac9452ea</guid></item></channel>
+  </channel>
 </rss>
